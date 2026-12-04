@@ -7,11 +7,11 @@
     "해체감리",
     "석면감리"
   ],
-  "updated_at": "2026-12-04T13:41:28+09:00",
+  "updated_at": "2026-12-05T04:20:22+09:00",
   "status": "ready",
   "source": "조달청 나라장터 입찰공고정보서비스",
-  "query_window": "2026-11-29 ~ 2026-12-04",
-  "total_matches": 125,
+  "query_window": "2026-11-30 ~ 2026-12-05",
+  "total_matches": 127,
   "items": [
     {
       "id": "R26BK01857395-000",
@@ -655,105 +655,8 @@
       }
     },
     {
-      "id": "R26BK01865343-000",
-      "number": "R26BK01865343",
-      "order": "000",
-      "category": "석면감리",
-      "registration_deadline": null,
-      "submission_deadline": null,
-      "competition_type": null,
-      "workload_status": "과업·기간 원문 확인 필요",
-      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
-      "attachments": [
-        {
-          "name": "[공고문]용남초등학교 본관, 별관 석면해체제거공사 감리용역.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865343&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
-        },
-        {
-          "name": "(시설1과-8784 (첨부)) 과업지시서(용남초등학교 본관, 별관 석면해체제거공사 감리용역).hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865343&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
-        },
-        {
-          "name": "[용역비산출서]용남초등학교 본관, 별관 석면해체제거공사 감리용역.xlsx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865343&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
-        },
-        {
-          "name": "[공고문]용남초등학교 본관, 별관 석면해체제거공사 감리용역.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865343&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
-        }
-      ],
-      "base_amount": 14220000,
-      "floor_rate": null,
-      "raw_qualification": {
-        "industry": "",
-        "participation_region": "",
-        "limited_region": "",
-        "joint_venture": "(없음)공동수급불허",
-        "pq": ""
-      },
-      "title": "용남초등학교 본관, 별관 석면해체제거공사 감리용역 수의계약 안내 공고",
-      "agency": "경상남도교육청 경상남도창원교육지원청",
-      "notice_at": "2026-11-30 16:45:10",
-      "deadline": "2026-12-04 14:00:00",
-      "budget": "14220000",
-      "budget_type": "배정예산",
-      "region": "정보 미확인",
-      "contract": "수의계약",
-      "method": "전자입찰",
-      "priority": "제외",
-      "reasons": [
-        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
-        "석면감리 관련 공고명",
-        "석면해체작업 감리인 지정·등록·배치 자격 원문 확인",
-        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
-      ],
-      "eligibility": "원문 확인 필요",
-      "performance": "업체 감리실적 필수·배점 여부 미확인",
-      "staffing": "석면해체작업 감리인 지정·배치조건 원문 확인",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865343&bidPbancOrd=000",
-      "document_analysis": {
-        "status": "일부 텍스트 자동 추출",
-        "files": [
-          {
-            "name": "[공고문]용남초등학교 본관, 별관 석면해체제거공사 감리용역.hwp",
-            "format": "HWP",
-            "status": "본문 추출됨"
-          }
-        ],
-        "evidence": {
-          "region_clause": "적제출과 계약 방식 가. 견적서에 산출내역서를 첨부하지 않는 총액 견적으로 국가종합전자조달시스템(G2B)을 이용하여 2인 이상으로부터 견적서를 제출받는 수의계약 대상입니다. 나. 지역제한(경상남도 창원시) 대상 용역입니다. 다. 해당 용역은 전자계약, 청렴서약제 시행 대상 용역입니다. 라. 해당 용역은 공동계약은 불허합니다. 3. 견적제출 참가 자격 가. 지방자치단체를 당사자로 하는 계약에 관한 법률 시행령」 제13조, 같은 법 시행규칙 제14조의 규정에 따른 자격 요건을 갖추고, 「석면안전관리법」제30조의2에 의거 석면해체작업감리인(7472)으로 등록된 업체로서 같은법 시행령 제42조제1항 관련 「별표 3의2」의 자격을 갖추고, ‘석면해체작업",
-          "license_clause": "捤獥 汤捯 湰灧 湰灧 漠杳 경상남도창원교육지원청 공고 제2026-925호 용남초등학교 본관, 별관 석면해체제거공사 감리용역 수의계약 안내 공고 견적제출에 참가하고자 하는 자는 공고문과 물량내역서, 최신법령 등을 반드시 열람하여 그 내용을 충분히 알아야 합니다. 관련 내용을 잘 알지 못해 발생한 책임은 견적제출자에게 있습니다. - 다 음 - Ⅰ. 수의계약 안내공고 및 관련서류 Ⅱ. 국가종합전자조달시스템 전자입찰특별유의서(조달청 고시) Ⅲ. 지방자치단체 입찰 및 계약 집행기준(행정안전부 예규) Ⅳ. 지방자치단체 입찰시 낙찰자 결정기준(행정안전부 예규) 氠瑢 氠瑢 < 해당 계약은 청렴서약제가 적용됩니다 > ◈「지방계약법」 제6조의2에 따른 청렴계약을 위반하여 아래의 행위를 하는 경우 입찰․낙찰을 취소하거나 계약을 해제․해지하는 등의 불이익을 받을 수 있습니다. ◦ 입찰․낙찰, 계약체결 또는 계약이행 과정(준공 이후 포함)에서 관계 공무원에게 직․간접적으로 금품․향응 등(친인척 등에 대한 부정한 취업 제공 포함)의 부당한 이익을 제공하는 경우 ◦ 특정인의 낙찰을 위한 담합 등 ",
-          "staffing_clause": "같은법 시행령 제42조제1항 관련 「별표 3의2」의 자격을 갖추고, ‘석면해체작업 감리인 기준’ 「별표1」의 교육을 이수받은 고급감리원 이상 소속된 업체이어야 합니다. * 고용노동부 고시 「석면해체작업감리인 기준」에 의거 아래의 어느 하나에 해당하는 자는 해당 석면해체·제거작업 감리인이 될 수 없습니다. ① 해당 건축물이나 설비에 대한 석면해체·제거작업을 수행하는 자 ② 해당 건축물이나 설비에 대하여 석면조사를 실시한 기관 ③ 「산업안전보건법」 제28조 및 같은법 시행규칙 제38조제1항에 따라 당해 석면해체·제거 사업장의 석면 비산 정도를 측정하는 기관(이하‘석면 비산 정도 측정기관’이라 한다) ④ 「산업안전보건법」제124조 및 같은법 시행규칙 제184조에 따라 당해 석면해체·제거작업에 대한 공기",
-          "base_evidence": "남초등학교 용역기간 착수일로부터 40일간 용역개요 汤捯 과업지시서 참고 기초금액 추정가격 부가가치세 14,220,000원 12,927,273원 1,292,727원 ※ 면세사업자 또는 영세율을 적용받는 사업자는 반드시 부가가치세를 포함한 가격으로 투찰하여야 하며, 최종 계약 시에는 부가가치세를 제외하는 금액으로 계약을 체",
-          "score_clause": "기준에 미달하는 자 ※ 기술자 보유현황의 심사는 「낙찰자결정기준」제1장 입찰참가자격 사전심사기준 제5절 “4”의 그밖에 해당공사 수행능력상 결격여부, 제2장의2 기술·학술연구 용역 적격심사 세부기준 <별표>의 기술인력 평가방법을 준용한다. 이때 ‘입찰공고일’은 ‘안내공고일’로 ‘적격심사서류 제출마감일’은 ‘견적서 제출마감일’로 본다. ⑤ 견적서 제출 마감일 기준 최근 3개월 이내에 해당 지방자치단체의 입찰 ․ 계약 및 그 이행과 관"
-        }
-      },
-      "eligibility_status": "참가 불가",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음",
-        "공고문 서울 외 지역제한: 경상남도 창원시",
-        "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
-      ],
-      "eligibility_missing": [
-        "업체 실적 필수조건 및 배점",
-        "석면해체작업 감리인 지정·등록 요건"
-      ],
-      "price_analysis": {
-        "status": "계산 불가",
-        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
-        "base_amount": null,
-        "floor_rate": null,
-        "adjustment_rate": null
-      },
-      "region_assessment": {
-        "status": "excluded",
-        "evidence": "공고문 서울 외 지역제한: 경상남도 창원시",
-        "verified": true
-      }
-    },
-    {
-      "id": "R26BK01875641-000",
-      "number": "R26BK01875641",
+      "id": "R26BK01880425-000",
+      "number": "R26BK01880425",
       "order": "000",
       "category": "설계공모",
       "registration_deadline": null,
@@ -763,16 +666,20 @@
       "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
       "attachments": [
         {
-          "name": "건축설계공모 지침서(부산구화학교).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01875641&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+          "name": "공고문[국가식품클러스터 근로자 기숙사 건립 설계공모].hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880425&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
         },
         {
-          "name": "사전기획보고서(부산구화학교).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01875641&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+          "name": "공고문[국가식품클러스터 근로자 기숙사 건립 설계공모].pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880425&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
         },
         {
-          "name": "부산구화학교 설계용역 과업지시서.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01875641&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+          "name": "공모지침서(국가식품클러스터 근로자 기숙사 건립).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880425&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+        },
+        {
+          "name": "과업지시서(국가식품클러스터 근로자 기숙사 건립).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880425&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
         }
       ],
       "base_amount": null,
@@ -781,18 +688,18 @@
         "industry": "",
         "participation_region": "",
         "limited_region": "",
-        "joint_venture": "(없음)공동수급불허",
+        "joint_venture": "(수기)공동이행",
         "pq": ""
       },
-      "title": "부산구화학교 설계공모 운영 위탁 용역",
-      "agency": "부산광역시교육청 부산구화학교",
-      "notice_at": "2026-12-03 09:40:58",
-      "deadline": "2026-12-04 14:00:00",
-      "budget": "11022600",
+      "title": "국가식품클러스터 근로자 기숙사 건립 설계공모",
+      "agency": "전북특별자치도 익산시",
+      "notice_at": "2026-12-04 14:28:11",
+      "deadline": "",
+      "budget": "819852000",
       "budget_type": "배정예산",
       "region": "정보 미확인",
       "contract": "수의계약",
-      "method": "전자시담",
+      "method": "직찰",
       "priority": "지역 확인 우선",
       "reasons": [
         "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
@@ -802,104 +709,29 @@
       "eligibility": "원문 확인 필요",
       "performance": "설계실적 보유현황 및 필수·배점 조건 미확인 (감리실적과 별도)",
       "staffing": "설계 참여인력·협업 분야 자격 확인",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875641&bidPbancOrd=000",
-      "document_analysis": {
-        "status": "첨부 자동 분석 실패 — 원문 직접 확인 필요",
-        "files": [
-          {
-            "name": "건축설계공모 지침서(부산구화학교).pdf",
-            "status": "다운로드 불가 (ValueError)"
-          }
-        ],
-        "evidence": {}
-      },
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880425&bidPbancOrd=000",
       "eligibility_status": "자격 확인 필요",
       "eligibility_evidence": [
         "지역제한 정보가 API에 없음"
       ],
       "eligibility_missing": [
         "서울 업체 참가 가능 지역",
-        "건축사사무소 등록 및 협업 분야 자격",
         "업체 실적 필수조건 및 배점",
         "설계 참여인력·협업 분야·과업기간"
       ],
-      "price_analysis": {
-        "status": "계산 불가",
-        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
-        "base_amount": null,
-        "floor_rate": null,
-        "adjustment_rate": null
-      },
-      "region_assessment": {
-        "status": "unknown",
-        "evidence": "지역제한 정보가 API에 없음",
-        "verified": false
-      }
-    },
-    {
-      "id": "R26BK01858123-000",
-      "number": "R26BK01858123",
-      "order": "000",
-      "category": "건축감리",
-      "registration_deadline": null,
-      "submission_deadline": null,
-      "competition_type": null,
-      "workload_status": "과업·기간 원문 확인 필요",
-      "collaboration_status": "추가 분야 자격·분담 확인 필요",
-      "attachments": [
-        {
-          "name": "학교시설지원과) 과업지시서(경기고 외 2교(개일초, 경기여고) 내진보강 및 기타공사 건축감리용역).hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01858123&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
-        }
-      ],
-      "base_amount": null,
-      "floor_rate": null,
-      "raw_qualification": {
-        "industry": "",
-        "participation_region": "",
-        "limited_region": "",
-        "joint_venture": "(없음)공동수급불허",
-        "pq": ""
-      },
-      "title": "경기고 외 2교(개일초, 경기여고) 내진보강 및 기타공사 건축감리용역",
-      "agency": "서울특별시교육청 서울특별시강남서초교육지원청",
-      "notice_at": "2026-12-03 12:21:56",
-      "deadline": "2026-12-04 18:00:00",
-      "budget": "20399000",
-      "budget_type": "배정예산",
-      "region": "정보 미확인",
-      "contract": "수의계약",
-      "method": "전자시담",
-      "priority": "지역 확인 우선",
-      "reasons": [
-        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
-        "건축감리 관련 공고명",
-        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
-      ],
-      "eligibility": "원문 확인 필요",
-      "performance": "업체 감리실적 필수·배점 여부 미확인",
-      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858123&bidPbancOrd=000",
-      "eligibility_status": "자격 확인 필요",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음"
-      ],
-      "eligibility_missing": [
-        "서울 업체 참가 가능 지역",
-        "건축사사무소/감리자 등록 자격",
-        "업체 실적 필수조건 및 배점",
-        "감리원 등급/배치기간/경력"
-      ],
       "document_analysis": {
         "status": "일부 텍스트 자동 추출",
         "files": [
           {
-            "name": "학교시설지원과) 과업지시서(경기고 외 2교(개일초, 경기여고) 내진보강 및 기타공사 건축감리용역).hwp",
-            "format": "HWP",
+            "name": "공고문[국가식품클러스터 근로자 기숙사 건립 설계공모].hwpx",
+            "format": "HWPX/DOCX",
             "status": "본문 추출됨"
           }
         ],
-        "evidence": {}
+        "evidence": {
+          "license_clause": "모 자격 가. 공고일 현재 「 건축사법」 제7조에 의한 건축사 자격을 소지 하고, 같은 법 제23조에 의거 건축사사무소의 개설 신고를 마친 업체로서 관계 법령에 결격사유가 없는 자 나. 공동응모 시 공동응모자 모두 위의 가항의 자격 조건을 모두 갖추어야 하며, 과반수의 비율을 가진 응모자 1인을 대표자로 선정하여야 함. [단, 공동 응모시 2개사를 초과할 수 없으며 응모신청서 등록 후에는 공동응모를 변경할 수 없음(공동응모협정서 제출)] 다. 외국 건축사 면허(자격) 취득 업체는 위 가항의 건축사사무소 개설자와 공동이행 방식으로 참여 가능(주계약자는 국내건축사로 함) 라. 설계 공모 당선자는 용역 계약 시와 계약 완료 시까지 건축, 기계, 전기, 소방, 통신 분야를 포함하여 설계 하여야 하며, 해당 분야 설계 자격이 없는 경우 다음의",
+          "score_clause": "원회 명단 설계공모 지침서 참조) 나. 심사방법은 설계공모심사위원회에서 작품을 심사하며, 심사기준, 심사방법, 실격 및 감점기준 등은 ‘설계공모 지침서’ 참조 8. 입상작 선정 및 시상 가. 심사는 「건축설계공모 운영지침(국토교통부고시 제2026-532호)」를 따르며, 평가 방식은 심사위원의 충분한 토론을 거쳐 투표제를 원칙으로 한다. 단, 필요한 경우에는 심사위원회의 의결을 통해 평가방식을 변경(채점제 또는 투표제와 혼합방식 등)"
+        }
       },
       "price_analysis": {
         "status": "계산 불가",
@@ -915,19 +747,31 @@
       }
     },
     {
-      "id": "R26BK01858162-000",
-      "number": "R26BK01858162",
-      "order": "000",
-      "category": "건축감리",
+      "id": "R26BK01880425-001",
+      "number": "R26BK01880425",
+      "order": "001",
+      "category": "설계공모",
       "registration_deadline": null,
       "submission_deadline": null,
-      "competition_type": null,
-      "workload_status": "과업·기간 원문 확인 필요",
+      "competition_type": "일반·기타 공모",
+      "workload_status": "제출물·설계비·면적·기간 원문 확인 필요",
       "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
       "attachments": [
         {
-          "name": "학교시설지원과) 과업지시서(서초중, 대현초 건축감리용역).hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01858162&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+          "name": "공고문[국가식품클러스터 근로자 기숙사 건립 설계공모].hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880425&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=05"
+        },
+        {
+          "name": "공고문[국가식품클러스터 근로자 기숙사 건립 설계공모].pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880425&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=05"
+        },
+        {
+          "name": "공모지침서(국가식품클러스터 근로자 기숙사 건립).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880425&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=05"
+        },
+        {
+          "name": "과업지시서(국가식품클러스터 근로자 기숙사 건립).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880425&bidPbancOrd=001&fileType=&fileSeq=4&prcmBsneSeCd=05"
         }
       ],
       "base_amount": null,
@@ -936,514 +780,51 @@
         "industry": "",
         "participation_region": "",
         "limited_region": "",
-        "joint_venture": "(없음)공동수급불허",
+        "joint_venture": "(수기)공동이행",
         "pq": ""
       },
-      "title": "서초중 외 1교(대현초) 통합형 시설개선 및 기타공사 건축감리용역",
-      "agency": "서울특별시교육청 서울특별시강남서초교육지원청",
-      "notice_at": "2026-12-03 11:07:48",
-      "deadline": "2026-12-04 18:00:00",
-      "budget": "16060000",
+      "title": "국가식품클러스터 근로자 기숙사 건립 설계공모",
+      "agency": "전북특별자치도 익산시",
+      "notice_at": "2026-12-04 14:46:40",
+      "deadline": "",
+      "budget": "819852000",
       "budget_type": "배정예산",
       "region": "정보 미확인",
       "contract": "수의계약",
-      "method": "전자시담",
+      "method": "직찰",
       "priority": "지역 확인 우선",
       "reasons": [
         "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
-        "건축감리 관련 공고명",
-        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
-      ],
-      "eligibility": "원문 확인 필요",
-      "performance": "업체 감리실적 필수·배점 여부 미확인",
-      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858162&bidPbancOrd=000",
-      "document_analysis": {
-        "status": "일부 텍스트 자동 추출",
-        "files": [
-          {
-            "name": "학교시설지원과) 과업지시서(서초중, 대현초 건축감리용역).hwp",
-            "format": "HWP",
-            "status": "본문 추출됨"
-          }
-        ],
-        "evidence": {}
-      },
-      "eligibility_status": "자격 확인 필요",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음"
-      ],
-      "eligibility_missing": [
-        "서울 업체 참가 가능 지역",
-        "건축사사무소/감리자 등록 자격",
-        "업체 실적 필수조건 및 배점",
-        "감리원 등급/배치기간/경력"
-      ],
-      "price_analysis": {
-        "status": "계산 불가",
-        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
-        "base_amount": null,
-        "floor_rate": null,
-        "adjustment_rate": null
-      },
-      "region_assessment": {
-        "status": "unknown",
-        "evidence": "지역제한 정보가 API에 없음",
-        "verified": false
-      }
-    },
-    {
-      "id": "R26BK01858167-000",
-      "number": "R26BK01858167",
-      "order": "000",
-      "category": "설계용역",
-      "registration_deadline": null,
-      "submission_deadline": null,
-      "competition_type": null,
-      "workload_status": "과업·기간 원문 확인 필요",
-      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
-      "attachments": [
-        {
-          "name": "학교시설지원과) 붙임3. 과업지시서(서초중).hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01858167&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
-        }
-      ],
-      "base_amount": null,
-      "floor_rate": null,
-      "raw_qualification": {
-        "industry": "",
-        "participation_region": "",
-        "limited_region": "",
-        "joint_venture": "(없음)공동수급불허",
-        "pq": ""
-      },
-      "title": "서초중 체육관 및 급식실 증축공사 설계의도 구현용역",
-      "agency": "서울특별시교육청 서울특별시강남서초교육지원청",
-      "notice_at": "2026-12-03 11:05:50",
-      "deadline": "2026-12-04 18:00:00",
-      "budget": "9716000",
-      "budget_type": "배정예산",
-      "region": "정보 미확인",
-      "contract": "수의계약",
-      "method": "전자시담",
-      "priority": "지역 확인 우선",
-      "reasons": [
-        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
-        "설계용역 관련 공고명",
+        "설계공모 관련 공고명",
         "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
       ],
       "eligibility": "원문 확인 필요",
       "performance": "설계실적 보유현황 및 필수·배점 조건 미확인 (감리실적과 별도)",
       "staffing": "설계 참여인력·협업 분야 자격 확인",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858167&bidPbancOrd=000",
-      "document_analysis": {
-        "status": "일부 텍스트 자동 추출",
-        "files": [
-          {
-            "name": "학교시설지원과) 붙임3. 과업지시서(서초중).hwp",
-            "format": "HWP",
-            "status": "본문 추출됨"
-          }
-        ],
-        "evidence": {}
-      },
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880425&bidPbancOrd=001",
       "eligibility_status": "자격 확인 필요",
       "eligibility_evidence": [
         "지역제한 정보가 API에 없음"
       ],
       "eligibility_missing": [
         "서울 업체 참가 가능 지역",
-        "건축사사무소 등록 및 협업 분야 자격",
         "업체 실적 필수조건 및 배점",
         "설계 참여인력·협업 분야·과업기간"
       ],
-      "price_analysis": {
-        "status": "계산 불가",
-        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
-        "base_amount": null,
-        "floor_rate": null,
-        "adjustment_rate": null
-      },
-      "region_assessment": {
-        "status": "unknown",
-        "evidence": "지역제한 정보가 API에 없음",
-        "verified": false
-      }
-    },
-    {
-      "id": "R26BK01863642-000",
-      "number": "R26BK01863642",
-      "order": "000",
-      "category": "건축감리",
-      "registration_deadline": null,
-      "submission_deadline": null,
-      "competition_type": null,
-      "workload_status": "과업·기간 원문 확인 필요",
-      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
-      "attachments": [
-        {
-          "name": "학교시설지원과) 과업지시서[신중초 외1교(서울고) 건축감리].hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01863642&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
-        }
-      ],
-      "base_amount": null,
-      "floor_rate": null,
-      "raw_qualification": {
-        "industry": "",
-        "participation_region": "",
-        "limited_region": "",
-        "joint_venture": "(없음)공동수급불허",
-        "pq": ""
-      },
-      "title": "신중초 외 1교(서울고) 교육시설환경개선공사 건축감리용역",
-      "agency": "서울특별시교육청 서울특별시강남서초교육지원청",
-      "notice_at": "2026-12-03 10:09:22",
-      "deadline": "2026-12-04 18:00:00",
-      "budget": "40491000",
-      "budget_type": "배정예산",
-      "region": "정보 미확인",
-      "contract": "수의계약",
-      "method": "전자시담",
-      "priority": "지역 확인 우선",
-      "reasons": [
-        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
-        "건축감리 관련 공고명",
-        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
-      ],
-      "eligibility": "원문 확인 필요",
-      "performance": "업체 감리실적 필수·배점 여부 미확인",
-      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863642&bidPbancOrd=000",
       "document_analysis": {
         "status": "일부 텍스트 자동 추출",
         "files": [
           {
-            "name": "학교시설지원과) 과업지시서[신중초 외1교(서울고) 건축감리].hwp",
-            "format": "HWP",
+            "name": "공고문[국가식품클러스터 근로자 기숙사 건립 설계공모].hwpx",
+            "format": "HWPX/DOCX",
             "status": "본문 추출됨"
           }
         ],
         "evidence": {
-          "license_clause": "본 공사는 건축사법 제2조 제2호의 규정에 의거 공사특성상의 부실시공을 방지하고자 건축사법에 의해 등록된 건축사사무소 건축분야의 건축사보 1인을 전체 공사기간 동안 배치(비상주) ▢ 용역기간 ❍ 착수일로부터 150일 ※ 본공사 기간 변경 시 감리용역 기간도 변경 ▢ 수행절차 ❍ 계약상대자는 감리용역의 시작부터 준공까지 과업지시서, 감리용역 입찰안내서, 지방자치단체를 당사자로 하는 계약에 관한 법률 및 발주자가 제공하는 각종 절차서 등에 따라 업무를 성실히 이행하여야 한다. ❍ 계약상대자는 발주처의 과업지시 사항에 대하여 충실히 의무를 이행한다. ❍ 감리원은 기성검사, 설계변경, 준공검사 등 발주처에 서류 제출 시 사전 검토서를 제출하여야 하며, 발주기관 및 현장에서 지원요청 시 행정적, 기술적 검토를 지원하여야 한다. ▢ 과업의 범위"
+          "license_clause": "모 자격 가. 공고일 현재 「 건축사법」 제7조에 의한 건축사 자격을 소지 하고, 같은 법 제23조에 의거 건축사사무소의 개설 신고를 마친 업체로서 관계 법령에 결격사유가 없는 자 나. 공동응모 시 공동응모자 모두 위의 가항의 자격 조건을 모두 갖추어야 하며, 과반수의 비율을 가진 응모자 1인을 대표자로 선정하여야 함. [단, 공동 응모시 2개사를 초과할 수 없으며 응모신청서 등록 후에는 공동응모를 변경할 수 없음(공동응모협정서 제출)] 다. 외국 건축사 면허(자격) 취득 업체는 위 가항의 건축사사무소 개설자와 공동이행 방식으로 참여 가능(주계약자는 국내건축사로 함) 라. 설계 공모 당선자는 용역 계약 시와 계약 완료 시까지 건축, 기계, 전기, 소방, 통신 분야를 포함하여 설계 하여야 하며, 해당 분야 설계 자격이 없는 경우 다음의",
+          "score_clause": "원회 명단 설계공모 지침서 참조) 나. 심사방법은 설계공모심사위원회에서 작품을 심사하며, 심사기준, 심사방법, 실격 및 감점기준 등은 ‘설계공모 지침서’ 참조 8. 입상작 선정 및 시상 가. 심사는 「건축설계공모 운영지침(국토교통부고시 제2026-532호)」를 따르며, 평가 방식은 심사위원의 충분한 토론을 거쳐 투표제를 원칙으로 한다. 단, 필요한 경우에는 심사위원회의 의결을 통해 평가방식을 변경(채점제 또는 투표제와 혼합방식 등)"
         }
       },
-      "eligibility_status": "자격 확인 필요",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음"
-      ],
-      "eligibility_missing": [
-        "서울 업체 참가 가능 지역",
-        "업체 실적 필수조건 및 배점",
-        "감리원 등급/배치기간/경력"
-      ],
-      "price_analysis": {
-        "status": "계산 불가",
-        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
-        "base_amount": null,
-        "floor_rate": null,
-        "adjustment_rate": null
-      },
-      "region_assessment": {
-        "status": "unknown",
-        "evidence": "지역제한 정보가 API에 없음",
-        "verified": false
-      }
-    },
-    {
-      "id": "R26BK01863654-000",
-      "number": "R26BK01863654",
-      "order": "000",
-      "category": "건축감리",
-      "registration_deadline": null,
-      "submission_deadline": null,
-      "competition_type": null,
-      "workload_status": "과업·기간 원문 확인 필요",
-      "collaboration_status": "추가 분야 자격·분담 확인 필요",
-      "attachments": [
-        {
-          "name": "학교시설지원과) 과업지시서(대명중 외1교).hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01863654&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
-        }
-      ],
-      "base_amount": null,
-      "floor_rate": null,
-      "raw_qualification": {
-        "industry": "",
-        "participation_region": "",
-        "limited_region": "",
-        "joint_venture": "(없음)공동수급불허",
-        "pq": ""
-      },
-      "title": "대명중 외 1교(서일초) 내진보강, 화장실개선공사 및 기타공사 건축감리용역",
-      "agency": "서울특별시교육청 서울특별시강남서초교육지원청",
-      "notice_at": "2026-12-03 09:27:43",
-      "deadline": "2026-12-04 18:00:00",
-      "budget": "19074000",
-      "budget_type": "배정예산",
-      "region": "정보 미확인",
-      "contract": "수의계약",
-      "method": "전자시담",
-      "priority": "지역 확인 우선",
-      "reasons": [
-        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
-        "건축감리 관련 공고명",
-        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
-      ],
-      "eligibility": "원문 확인 필요",
-      "performance": "업체 감리실적 필수·배점 여부 미확인",
-      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863654&bidPbancOrd=000",
-      "document_analysis": {
-        "status": "일부 텍스트 자동 추출",
-        "files": [
-          {
-            "name": "학교시설지원과) 과업지시서(대명중 외1교).hwp",
-            "format": "HWP",
-            "status": "본문 추출됨"
-          }
-        ],
-        "evidence": {}
-      },
-      "eligibility_status": "자격 확인 필요",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음"
-      ],
-      "eligibility_missing": [
-        "서울 업체 참가 가능 지역",
-        "건축사사무소/감리자 등록 자격",
-        "업체 실적 필수조건 및 배점",
-        "감리원 등급/배치기간/경력"
-      ],
-      "price_analysis": {
-        "status": "계산 불가",
-        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
-        "base_amount": null,
-        "floor_rate": null,
-        "adjustment_rate": null
-      },
-      "region_assessment": {
-        "status": "unknown",
-        "evidence": "지역제한 정보가 API에 없음",
-        "verified": false
-      }
-    },
-    {
-      "id": "R26BK01863655-000",
-      "number": "R26BK01863655",
-      "order": "000",
-      "category": "건축감리",
-      "registration_deadline": null,
-      "submission_deadline": null,
-      "competition_type": null,
-      "workload_status": "과업·기간 원문 확인 필요",
-      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
-      "attachments": [
-        {
-          "name": "학교시설지원과) 과업지시서(대왕중 외1교).hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01863655&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
-        }
-      ],
-      "base_amount": null,
-      "floor_rate": null,
-      "raw_qualification": {
-        "industry": "",
-        "participation_region": "",
-        "limited_region": "",
-        "joint_venture": "(없음)공동수급불허",
-        "pq": ""
-      },
-      "title": "대왕중 외 1교(양재고) 화장실개선공사 및 기타공사 건축감리용역",
-      "agency": "서울특별시교육청 서울특별시강남서초교육지원청",
-      "notice_at": "2026-12-03 09:22:28",
-      "deadline": "2026-12-04 18:00:00",
-      "budget": "27600000",
-      "budget_type": "배정예산",
-      "region": "정보 미확인",
-      "contract": "수의계약",
-      "method": "전자시담",
-      "priority": "지역 확인 우선",
-      "reasons": [
-        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
-        "건축감리 관련 공고명",
-        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
-      ],
-      "eligibility": "원문 확인 필요",
-      "performance": "업체 감리실적 필수·배점 여부 미확인",
-      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863655&bidPbancOrd=000",
-      "document_analysis": {
-        "status": "일부 텍스트 자동 추출",
-        "files": [
-          {
-            "name": "학교시설지원과) 과업지시서(대왕중 외1교).hwp",
-            "format": "HWP",
-            "status": "본문 추출됨"
-          }
-        ],
-        "evidence": {}
-      },
-      "eligibility_status": "자격 확인 필요",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음"
-      ],
-      "eligibility_missing": [
-        "서울 업체 참가 가능 지역",
-        "건축사사무소/감리자 등록 자격",
-        "업체 실적 필수조건 및 배점",
-        "감리원 등급/배치기간/경력"
-      ],
-      "price_analysis": {
-        "status": "계산 불가",
-        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
-        "base_amount": null,
-        "floor_rate": null,
-        "adjustment_rate": null
-      },
-      "region_assessment": {
-        "status": "unknown",
-        "evidence": "지역제한 정보가 API에 없음",
-        "verified": false
-      }
-    },
-    {
-      "id": "R26BK01863656-000",
-      "number": "R26BK01863656",
-      "order": "000",
-      "category": "건축감리",
-      "registration_deadline": null,
-      "submission_deadline": null,
-      "competition_type": null,
-      "workload_status": "과업·기간 원문 확인 필요",
-      "collaboration_status": "추가 분야 자격·분담 확인 필요",
-      "attachments": [
-        {
-          "name": "학교시설지원과) 기술감리 과업지시서(대명중).hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01863656&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
-        }
-      ],
-      "base_amount": null,
-      "floor_rate": null,
-      "raw_qualification": {
-        "industry": "",
-        "participation_region": "",
-        "limited_region": "",
-        "joint_venture": "(없음)공동수급불허",
-        "pq": ""
-      },
-      "title": "대명중 교사동 내진보강공사 구조감리용역",
-      "agency": "서울특별시교육청 서울특별시강남서초교육지원청",
-      "notice_at": "2026-12-03 09:17:35",
-      "deadline": "2026-12-04 18:00:00",
-      "budget": "18655000",
-      "budget_type": "배정예산",
-      "region": "정보 미확인",
-      "contract": "수의계약",
-      "method": "전자시담",
-      "priority": "지역 확인 우선",
-      "reasons": [
-        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
-        "건축감리 관련 공고명",
-        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
-      ],
-      "eligibility": "원문 확인 필요",
-      "performance": "업체 감리실적 필수·배점 여부 미확인",
-      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863656&bidPbancOrd=000",
-      "document_analysis": {
-        "status": "일부 텍스트 자동 추출",
-        "files": [
-          {
-            "name": "학교시설지원과) 기술감리 과업지시서(대명중).hwp",
-            "format": "HWP",
-            "status": "본문 추출됨"
-          }
-        ],
-        "evidence": {}
-      },
-      "eligibility_status": "자격 확인 필요",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음"
-      ],
-      "eligibility_missing": [
-        "서울 업체 참가 가능 지역",
-        "건축사사무소/감리자 등록 자격",
-        "업체 실적 필수조건 및 배점",
-        "감리원 등급/배치기간/경력"
-      ],
-      "price_analysis": {
-        "status": "계산 불가",
-        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
-        "base_amount": null,
-        "floor_rate": null,
-        "adjustment_rate": null
-      },
-      "region_assessment": {
-        "status": "unknown",
-        "evidence": "지역제한 정보가 API에 없음",
-        "verified": false
-      }
-    },
-    {
-      "id": "R26BK01875938-000",
-      "number": "R26BK01875938",
-      "order": "000",
-      "category": "석면감리",
-      "registration_deadline": null,
-      "submission_deadline": null,
-      "competition_type": null,
-      "workload_status": "과업·기간 원문 확인 필요",
-      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
-      "attachments": [
-        {
-          "name": "학교시설지원과) 감리용역 과업지시서(영희초).hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01875938&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
-        }
-      ],
-      "base_amount": null,
-      "floor_rate": null,
-      "raw_qualification": {
-        "industry": "",
-        "participation_region": "",
-        "limited_region": "",
-        "joint_venture": "(없음)공동수급불허",
-        "pq": ""
-      },
-      "title": "영희초 석면해체제거공사 감리용역",
-      "agency": "서울특별시교육청 서울특별시강남서초교육지원청",
-      "notice_at": "2026-12-03 10:31:06",
-      "deadline": "2026-12-04 18:00:00",
-      "budget": "10301000",
-      "budget_type": "배정예산",
-      "region": "정보 미확인",
-      "contract": "수의계약",
-      "method": "전자시담",
-      "priority": "지역 확인 우선",
-      "reasons": [
-        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
-        "석면감리 관련 공고명",
-        "석면해체작업 감리인 지정·등록·배치 자격 원문 확인",
-        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
-      ],
-      "eligibility": "원문 확인 필요",
-      "performance": "업체 감리실적 필수·배점 여부 미확인",
-      "staffing": "석면해체작업 감리인 지정·배치조건 원문 확인",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875938&bidPbancOrd=000",
-      "document_analysis": {
-        "status": "첨부 자동 분석 실패 — 원문 직접 확인 필요",
-        "files": [],
-        "evidence": {}
-      },
-      "eligibility_status": "자격 확인 필요",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음"
-      ],
-      "eligibility_missing": [
-        "서울 업체 참가 가능 지역",
-        "건축사사무소/감리자 등록 자격",
-        "업체 실적 필수조건 및 배점",
-        "감리원 등급/배치기간/경력",
-        "석면해체작업 감리인 지정·등록 요건"
-      ],
       "price_analysis": {
         "status": "계산 불가",
         "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
@@ -2558,6 +1939,73 @@
       }
     },
     {
+      "id": "R26BK01877083-000",
+      "number": "R26BK01877083",
+      "order": "000",
+      "category": "설계용역",
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "competition_type": null,
+      "workload_status": "과업·기간 원문 확인 필요",
+      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
+      "attachments": [],
+      "base_amount": null,
+      "floor_rate": null,
+      "raw_qualification": {
+        "industry": "",
+        "participation_region": "",
+        "limited_region": "",
+        "joint_venture": "(없음)공동수급불허",
+        "pq": ""
+      },
+      "title": "중부수도사업소 휴게실 및 회의공간 환경개선공사 설계용역",
+      "agency": "서울특별시 서울아리수본부 중부수도사업소",
+      "notice_at": "2026-12-04 15:17:50",
+      "deadline": "2026-12-07 10:00:00",
+      "budget": "18721000",
+      "budget_type": "배정예산",
+      "region": "정보 미확인",
+      "contract": "수의계약",
+      "method": "전자시담",
+      "priority": "지역 확인 우선",
+      "reasons": [
+        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
+        "설계용역 관련 공고명",
+        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
+      ],
+      "eligibility": "원문 확인 필요",
+      "performance": "설계실적 보유현황 및 필수·배점 조건 미확인 (감리실적과 별도)",
+      "staffing": "설계 참여인력·협업 분야 자격 확인",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877083&bidPbancOrd=000",
+      "eligibility_status": "자격 확인 필요",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음"
+      ],
+      "eligibility_missing": [
+        "서울 업체 참가 가능 지역",
+        "건축사사무소 등록 및 협업 분야 자격",
+        "업체 실적 필수조건 및 배점",
+        "설계 참여인력·협업 분야·과업기간"
+      ],
+      "document_analysis": {
+        "status": "원문 첨부 URL 없음 — 직접 확인 필요",
+        "files": [],
+        "evidence": {}
+      },
+      "price_analysis": {
+        "status": "계산 불가",
+        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
+        "base_amount": null,
+        "floor_rate": null,
+        "adjustment_rate": null
+      },
+      "region_assessment": {
+        "status": "unknown",
+        "evidence": "지역제한 정보가 API에 없음",
+        "verified": false
+      }
+    },
+    {
       "id": "R26BK01870721-000",
       "number": "R26BK01870721",
       "order": "000",
@@ -2806,6 +2254,88 @@
         "감리원 등급/배치기간/경력",
         "석면해체작업 감리인 지정·등록 요건"
       ],
+      "price_analysis": {
+        "status": "계산 불가",
+        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
+        "base_amount": null,
+        "floor_rate": null,
+        "adjustment_rate": null
+      },
+      "region_assessment": {
+        "status": "unknown",
+        "evidence": "지역제한 정보가 API에 없음",
+        "verified": false
+      }
+    },
+    {
+      "id": "R26BK01881695-000",
+      "number": "R26BK01881695",
+      "order": "000",
+      "category": "건축감리",
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "competition_type": null,
+      "workload_status": "과업·기간 원문 확인 필요",
+      "collaboration_status": "추가 분야 자격·분담 확인 필요",
+      "attachments": [
+        {
+          "name": "2. 용역개요(경수중 교사동 내진보강공사 및 샌드위치패널해소 공사 기술감리용역).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881695&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+        },
+        {
+          "name": "4. 과업지시서(경수중 교사동 내진보강공사 및 샌드위치패널해소 공사 기술감리 용역).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881695&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+        }
+      ],
+      "base_amount": null,
+      "floor_rate": null,
+      "raw_qualification": {
+        "industry": "",
+        "participation_region": "",
+        "limited_region": "",
+        "joint_venture": "(없음)공동수급불허",
+        "pq": ""
+      },
+      "title": "경수중 교사동 내진보강 및 샌드위치패널해소 공사 기술감리용역",
+      "agency": "서울특별시교육청 서울특별시성동광진교육지원청",
+      "notice_at": "2026-12-04 19:22:25",
+      "deadline": "2026-12-07 15:00:00",
+      "budget": "43166000",
+      "budget_type": "배정예산",
+      "region": "정보 미확인",
+      "contract": "수의계약",
+      "method": "전자시담",
+      "priority": "지역 확인 우선",
+      "reasons": [
+        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
+        "건축감리 관련 공고명",
+        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
+      ],
+      "eligibility": "원문 확인 필요",
+      "performance": "업체 감리실적 필수·배점 여부 미확인",
+      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881695&bidPbancOrd=000",
+      "eligibility_status": "자격 확인 필요",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음"
+      ],
+      "eligibility_missing": [
+        "서울 업체 참가 가능 지역",
+        "건축사사무소/감리자 등록 자격",
+        "업체 실적 필수조건 및 배점",
+        "감리원 등급/배치기간/경력"
+      ],
+      "document_analysis": {
+        "status": "일부 텍스트 자동 추출",
+        "files": [
+          {
+            "name": "2. 용역개요(경수중 교사동 내진보강공사 및 샌드위치패널해소 공사 기술감리용역).hwp",
+            "format": "HWP",
+            "status": "본문 추출됨"
+          }
+        ],
+        "evidence": {}
+      },
       "price_analysis": {
         "status": "계산 불가",
         "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
@@ -3873,16 +3403,6 @@
       "performance": "설계실적 보유현황 및 필수·배점 조건 미확인 (감리실적과 별도)",
       "staffing": "설계 참여인력·협업 분야 자격 확인",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875306&bidPbancOrd=000",
-      "eligibility_status": "참가 불가",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음",
-        "공고문 서울 외 지역제한: 경기도",
-        "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
-      ],
-      "eligibility_missing": [
-        "업체 실적 필수조건 및 배점",
-        "설계 참여인력·협업 분야·과업기간"
-      ],
       "document_analysis": {
         "status": "일부 텍스트 자동 추출",
         "files": [
@@ -3899,6 +3419,16 @@
           "score_clause": ", 하도급자와 수기로 하도급계약을 체결하는 경우에도 시스템에 등록하겠습니다.(PQ심사 및 적격심사 시 사용계획서 준수) 하도급 대금, 노무비, 장비·자재대금 등을 하도급지킴이를 이용하여 전자적으로 지급하겠습니다.(당사 몫 외의 지급은 “인출 제한” 기능 사용) 수요기관의 하도급 대금, 노무비, 장비·자재대금의 직접 지급 또는 적정 지급 여부 확인에 적극 응하겠습니다. [ ] 예 [ ] 아니오 [ ] 해당없음 11 안전 및 보건 확보"
         }
       },
+      "eligibility_status": "참가 불가",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음",
+        "공고문 서울 외 지역제한: 경기도",
+        "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
+      ],
+      "eligibility_missing": [
+        "업체 실적 필수조건 및 배점",
+        "설계 참여인력·협업 분야·과업기간"
+      ],
       "price_analysis": {
         "status": "계산 불가",
         "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
@@ -3968,16 +3498,6 @@
       "performance": "업체 감리실적 필수·배점 여부 미확인",
       "staffing": "건축사·상주감리원 자격/기간 원문 확인",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876065&bidPbancOrd=000",
-      "eligibility_status": "자격 확인 필요",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음"
-      ],
-      "eligibility_missing": [
-        "서울 업체 참가 가능 지역",
-        "건축사사무소/감리자 등록 자격",
-        "업체 실적 필수조건 및 배점",
-        "감리원 등급/배치기간/경력"
-      ],
       "document_analysis": {
         "status": "일부 텍스트 자동 추출",
         "files": [
@@ -3989,6 +3509,16 @@
         ],
         "evidence": {}
       },
+      "eligibility_status": "자격 확인 필요",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음"
+      ],
+      "eligibility_missing": [
+        "서울 업체 참가 가능 지역",
+        "건축사사무소/감리자 등록 자격",
+        "업체 실적 필수조건 및 배점",
+        "감리원 등급/배치기간/경력"
+      ],
       "price_analysis": {
         "status": "계산 불가",
         "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
@@ -4054,16 +3584,6 @@
       "performance": "설계실적 보유현황 및 필수·배점 조건 미확인 (감리실적과 별도)",
       "staffing": "설계 참여인력·협업 분야 자격 확인",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878586&bidPbancOrd=000",
-      "eligibility_status": "참가 불가",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음",
-        "공고문 본점 소재지 서울 외 제한: 경상북도, 영주시",
-        "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
-      ],
-      "eligibility_missing": [
-        "업체 실적 필수조건 및 배점",
-        "설계 참여인력·협업 분야·과업기간"
-      ],
       "document_analysis": {
         "status": "일부 텍스트 자동 추출",
         "files": [
@@ -4080,6 +3600,16 @@
           "score_clause": "체는 계약체결시 배제사유에 대한“각서”를 업체 대표자가 서명하여 제출하여야 합니다. 나. 적격심사 제외대상입니다. 다. 견적서 제출결과 1순위업체가 2인 이상(견적가격이 동일 할 때)인 때에는 지방자치단체를 당사자로 하는 계약에 관한 법률 시행령 제48조의 규정에 따라 추첨에 의하여 낙찰자를 결정합니다. (전자조달시스템을 통한 자동추첨방식으로 낙찰자 결정) 9. 입찰에 관한 서류의 열람 ㅇ 입찰공고일로부터 입찰등록 마감일까지 우리 시"
         }
       },
+      "eligibility_status": "참가 불가",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음",
+        "공고문 본점 소재지 서울 외 제한: 경상북도, 영주시",
+        "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
+      ],
+      "eligibility_missing": [
+        "업체 실적 필수조건 및 배점",
+        "설계 참여인력·협업 분야·과업기간"
+      ],
       "price_analysis": {
         "status": "계산 불가",
         "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
@@ -4091,8 +3621,7 @@
         "status": "excluded",
         "evidence": "공고문 본점 소재지 서울 외 제한: 경상북도, 영주시",
         "verified": true
-      },
-      "base_amount_source": "공고문 텍스트 자동 추출 · 원문 확인 필요"
+      }
     },
     {
       "id": "R26BK01872927-000",
@@ -4222,15 +3751,6 @@
       "performance": "설계실적 보유현황 및 필수·배점 조건 미확인 (감리실적과 별도)",
       "staffing": "설계 참여인력·협업 분야 자격 확인",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872927&bidPbancOrd=001",
-      "eligibility_status": "자격 확인 필요",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음",
-        "공고문 서울 포함 지역제한: 서울특별시"
-      ],
-      "eligibility_missing": [
-        "업체 실적 필수조건 및 배점",
-        "설계 참여인력·협업 분야·과업기간"
-      ],
       "document_analysis": {
         "status": "일부 텍스트 자동 추출",
         "files": [
@@ -4247,6 +3767,15 @@
           "score_clause": "동 조항에 의거 차 순위 자를 계약상대자로 결정합니다. 8.3. 소액견적 대상용역으로서 적격심사는 하지 않습니다. 8.4. 동일가격 입찰 낙찰자 결정 시「국가종합전자조달시스템 전자입찰특별유의 서」제15조에 의거 나라장터 시스템을 통해 자동으로 추첨하는 방식을 적용 합니다. 8.5. 자격미달 업체가 개찰 1순위 업체일 경우라도 낙찰을 배제하고 다음 순위 의 적격업체를 낙찰자로 결정합니다. 9. 견적서제출 무효 9.1. ｢국가계약법 시"
         }
       },
+      "eligibility_status": "자격 확인 필요",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음",
+        "공고문 서울 포함 지역제한: 서울특별시"
+      ],
+      "eligibility_missing": [
+        "업체 실적 필수조건 및 배점",
+        "설계 참여인력·협업 분야·과업기간"
+      ],
       "price_analysis": {
         "status": "계산 불가",
         "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
@@ -4316,16 +3845,6 @@
       "performance": "업체 감리실적 필수·배점 여부 미확인",
       "staffing": "건축사·상주감리원 자격/기간 원문 확인",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878625&bidPbancOrd=000",
-      "eligibility_status": "자격 확인 필요",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음",
-        "지역제한 대상 지역 미확정 — 원문 직접 확인"
-      ],
-      "eligibility_missing": [
-        "서울 업체 참가 가능 지역",
-        "업체 실적 필수조건 및 배점",
-        "감리원 등급/배치기간/경력"
-      ],
       "document_analysis": {
         "status": "일부 텍스트 자동 추출",
         "files": [
@@ -4342,6 +3861,16 @@
           "score_clause": "업종등록 기준에 미달하는 자 ※ 기술자 보유현황의 심사는 「낙찰자결정기준」제2장 시설공사 적격심사 세부기준 <별지 2>의 그밖에 해당공사 수행능력상 결격여부, 제3장 기술용역 적격심사 세부기준 <별표>의 기술인력 평가방법을 준용한다. 이때 ‘입찰공고일’은 ‘안내공고일’로 ‘적격심사서류 제출마감일’은 ‘견적서 제출마감일’로 본다. ⑤ 견적서 제출 마감일 기준 최근 3개월 이내에 해당 지방자치단체의 입찰 ․ 계약 및 그 이행과 관련하여"
         }
       },
+      "eligibility_status": "자격 확인 필요",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음",
+        "지역제한 대상 지역 미확정 — 원문 직접 확인"
+      ],
+      "eligibility_missing": [
+        "서울 업체 참가 가능 지역",
+        "업체 실적 필수조건 및 배점",
+        "감리원 등급/배치기간/경력"
+      ],
       "price_analysis": {
         "status": "계산 불가",
         "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
@@ -4376,7 +3905,7 @@
         }
       ],
       "base_amount": 48105000,
-      "floor_rate": null,
+      "floor_rate": 88.0,
       "raw_qualification": {
         "industry": "",
         "participation_region": "",
@@ -4403,16 +3932,6 @@
       "performance": "설계실적 보유현황 및 필수·배점 조건 미확인 (감리실적과 별도)",
       "staffing": "설계 참여인력·협업 분야 자격 확인",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878953&bidPbancOrd=000",
-      "eligibility_status": "참가 불가",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음",
-        "공고문 서울 외 지역제한: 양구군",
-        "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
-      ],
-      "eligibility_missing": [
-        "업체 실적 필수조건 및 배점",
-        "설계 참여인력·협업 분야·과업기간"
-      ],
       "document_analysis": {
         "status": "일부 텍스트 자동 추출",
         "files": [
@@ -4430,22 +3949,31 @@
           "score_clause": "원) 2. 견적 및 계약방법 가. 총액견적, 전자견적, 지역제한(양구군)견적입니다. 나. 적격심사 비대상, 공동이행방식 불가입니다.(단독계약만 허용) 다. 본 용역은 「지방자치단체를 당사자로 하는 계약에 관한 법률」제6조의2에 따른 청렴서약제가 적용되는 용역으로서 견적제출자는 청렴서약제에 대하여 관련법령과 규정을 숙지하고 승낙하여 청렴서약서를 제출한 것으로 간주하며, 최종 낙찰자로 선정된 업체는 계약체결 시 청렴서약서를 반드시 제출하"
         }
       },
+      "eligibility_status": "참가 불가",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음",
+        "공고문 서울 외 지역제한: 양구군",
+        "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
+      ],
+      "eligibility_missing": [
+        "업체 실적 필수조건 및 배점",
+        "설계 참여인력·협업 분야·과업기간"
+      ],
       "price_analysis": {
         "status": "가정 계산 가능",
-        "reason": "기초금액에 예정가격 사정률 100%를 가정한 하한선. 실투찰 추천가는 아님",
         "base_amount": 48105000,
         "floor_rate": 88.0,
         "adjustment_rate": 100,
         "reference_floor_amount": 42332400,
         "range_99_amount": 41909076,
-        "range_101_amount": 42755724
+        "range_101_amount": 42755724,
+        "reason": "기초금액·하한율 원문 확인 필요. 사정률 100% 가정값이며 투찰추천가가 아닙니다."
       },
       "region_assessment": {
         "status": "excluded",
         "evidence": "공고문 서울 외 지역제한: 양구군",
         "verified": true
-      },
-      "base_amount_source": "공고문 텍스트 자동 추출 · 원문 확인 필요"
+      }
     },
     {
       "id": "R26BK01878963-000",
@@ -4468,7 +3996,7 @@
         }
       ],
       "base_amount": 48105000,
-      "floor_rate": null,
+      "floor_rate": 88.0,
       "raw_qualification": {
         "industry": "",
         "participation_region": "",
@@ -4495,16 +4023,6 @@
       "performance": "설계실적 보유현황 및 필수·배점 조건 미확인 (감리실적과 별도)",
       "staffing": "설계 참여인력·협업 분야 자격 확인",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878963&bidPbancOrd=000",
-      "eligibility_status": "참가 불가",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음",
-        "공고문 서울 외 지역제한: 양구군",
-        "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
-      ],
-      "eligibility_missing": [
-        "업체 실적 필수조건 및 배점",
-        "설계 참여인력·협업 분야·과업기간"
-      ],
       "document_analysis": {
         "status": "일부 텍스트 자동 추출",
         "files": [
@@ -4522,22 +4040,31 @@
           "score_clause": "원) 2. 견적 및 계약방법 가. 총액견적, 전자견적, 지역제한(양구군)견적입니다. 나. 적격심사 비대상, 공동이행방식 불가입니다.(단독계약만 허용) 다. 본 용역은 「지방자치단체를 당사자로 하는 계약에 관한 법률」제6조의2에 따른 청렴서약제가 적용되는 용역으로서 견적제출자는 청렴서약제에 대하여 관련법령과 규정을 숙지하고 승낙하여 청렴서약서를 제출한 것으로 간주하며, 최종 낙찰자로 선정된 업체는 계약체결 시 청렴서약서를 반드시 제출하"
         }
       },
+      "eligibility_status": "참가 불가",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음",
+        "공고문 서울 외 지역제한: 양구군",
+        "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
+      ],
+      "eligibility_missing": [
+        "업체 실적 필수조건 및 배점",
+        "설계 참여인력·협업 분야·과업기간"
+      ],
       "price_analysis": {
         "status": "가정 계산 가능",
-        "reason": "기초금액에 예정가격 사정률 100%를 가정한 하한선. 실투찰 추천가는 아님",
         "base_amount": 48105000,
         "floor_rate": 88.0,
         "adjustment_rate": 100,
         "reference_floor_amount": 42332400,
         "range_99_amount": 41909076,
-        "range_101_amount": 42755724
+        "range_101_amount": 42755724,
+        "reason": "기초금액·하한율 원문 확인 필요. 사정률 100% 가정값이며 투찰추천가가 아닙니다."
       },
       "region_assessment": {
         "status": "excluded",
         "evidence": "공고문 서울 외 지역제한: 양구군",
         "verified": true
-      },
-      "base_amount_source": "공고문 텍스트 자동 추출 · 원문 확인 필요"
+      }
     },
     {
       "id": "R26BK01878963-001",
@@ -4560,7 +4087,7 @@
         }
       ],
       "base_amount": 93100000,
-      "floor_rate": null,
+      "floor_rate": 88.0,
       "raw_qualification": {
         "industry": "",
         "participation_region": "",
@@ -4587,16 +4114,6 @@
       "performance": "설계실적 보유현황 및 필수·배점 조건 미확인 (감리실적과 별도)",
       "staffing": "설계 참여인력·협업 분야 자격 확인",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878963&bidPbancOrd=001",
-      "eligibility_status": "참가 불가",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음",
-        "공고문 서울 외 지역제한: 양구군",
-        "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
-      ],
-      "eligibility_missing": [
-        "업체 실적 필수조건 및 배점",
-        "설계 참여인력·협업 분야·과업기간"
-      ],
       "document_analysis": {
         "status": "일부 텍스트 자동 추출",
         "files": [
@@ -4614,22 +4131,31 @@
           "score_clause": "원) 2. 견적 및 계약방법 가. 총액견적, 전자견적, 지역제한(양구군)견적입니다. 나. 적격심사 비대상, 공동이행방식 불가입니다.(단독계약만 허용) 다. 본 용역은 「지방자치단체를 당사자로 하는 계약에 관한 법률」제6조의2에 따른 청렴서약제가 적용되는 용역으로서 견적제출자는 청렴서약제에 대하여 관련법령과 규정을 숙지하고 승낙하여 청렴서약서를 제출한 것으로 간주하며, 최종 낙찰자로 선정된 업체는 계약체결 시 청렴서약서를 반드시 제출하"
         }
       },
+      "eligibility_status": "참가 불가",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음",
+        "공고문 서울 외 지역제한: 양구군",
+        "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
+      ],
+      "eligibility_missing": [
+        "업체 실적 필수조건 및 배점",
+        "설계 참여인력·협업 분야·과업기간"
+      ],
       "price_analysis": {
         "status": "가정 계산 가능",
-        "reason": "기초금액에 예정가격 사정률 100%를 가정한 하한선. 실투찰 추천가는 아님",
         "base_amount": 93100000,
         "floor_rate": 88.0,
         "adjustment_rate": 100,
         "reference_floor_amount": 81928000,
         "range_99_amount": 81108720,
-        "range_101_amount": 82747280
+        "range_101_amount": 82747280,
+        "reason": "기초금액·하한율 원문 확인 필요. 사정률 100% 가정값이며 투찰추천가가 아닙니다."
       },
       "region_assessment": {
         "status": "excluded",
         "evidence": "공고문 서울 외 지역제한: 양구군",
         "verified": true
-      },
-      "base_amount_source": "공고문 텍스트 자동 추출 · 원문 확인 필요"
+      }
     },
     {
       "id": "R26BK01879105-000",
@@ -4687,16 +4213,6 @@
       "performance": "업체 감리실적 필수·배점 여부 미확인",
       "staffing": "건축사·상주감리원 자격/기간 원문 확인",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879105&bidPbancOrd=000",
-      "eligibility_status": "참가 불가",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음",
-        "공고문 서울 외 지역제한: 인천광역시",
-        "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
-      ],
-      "eligibility_missing": [
-        "업체 실적 필수조건 및 배점",
-        "감리원 등급/배치기간/경력"
-      ],
       "document_analysis": {
         "status": "일부 텍스트 자동 추출",
         "files": [
@@ -4712,6 +4228,16 @@
           "base_evidence": "11:00 개찰장소 汤捯 인천광역시남부교육지원청 입찰집행관PC 추정금액 기초금액(A+B) 추정가격(A) 부가가치세(B) 소계 浵╦ 17,740,909 浵ࡦ 원 浵╦ 1,774,091원 浵ࡦ 浵╦ 19,515,000원 浵ࡦ 19,515,000원 계속비 추정연부액 2026년 추정연부액: 금0원 2027년 추정연부액: 금19"
         }
       },
+      "eligibility_status": "참가 불가",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음",
+        "공고문 서울 외 지역제한: 인천광역시",
+        "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
+      ],
+      "eligibility_missing": [
+        "업체 실적 필수조건 및 배점",
+        "감리원 등급/배치기간/경력"
+      ],
       "price_analysis": {
         "status": "계산 불가",
         "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
@@ -4781,16 +4307,6 @@
       "performance": "업체 감리실적 필수·배점 여부 미확인",
       "staffing": "건축사·상주감리원 자격/기간 원문 확인",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879632&bidPbancOrd=000",
-      "eligibility_status": "자격 확인 필요",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음",
-        "지역제한 대상 지역 미확정 — 원문 직접 확인"
-      ],
-      "eligibility_missing": [
-        "서울 업체 참가 가능 지역",
-        "업체 실적 필수조건 및 배점",
-        "감리원 등급/배치기간/경력"
-      ],
       "document_analysis": {
         "status": "일부 텍스트 자동 추출",
         "files": [
@@ -4807,102 +4323,13 @@
           "score_clause": "기준에 미달하는 자 ※ 기술자 보유현황의 심사는 「낙찰자결정기준」제1장 입찰참가자격 사전심사기준 제5절 “4”의 그밖에 해당공사 수행능력상 결격여부, 제2장의2 기술·학술연구 용역 적격심사 세부기준 <별표>의 기술인력 평가방법을 준용한다. 이때 ‘입찰공고일’은 ‘안내공고일’로 ‘적격심사서류 제출마감일’은 ‘견적서 제출마감일’로 본다. ⑤ 견적서 제출 마감일 기준 최근 3개월 이내에 해당 지방자치단체의 입찰 ․ 계약 및 그 이행과 관"
         }
       },
-      "price_analysis": {
-        "status": "계산 불가",
-        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
-        "base_amount": null,
-        "floor_rate": null,
-        "adjustment_rate": null
-      },
-      "region_assessment": {
-        "status": "unknown",
-        "evidence": "지역제한 정보가 API에 없음",
-        "verified": false
-      }
-    },
-    {
-      "id": "R26BK01842301-000",
-      "number": "R26BK01842301",
-      "order": "000",
-      "category": "건축감리",
-      "registration_deadline": null,
-      "submission_deadline": null,
-      "competition_type": null,
-      "workload_status": "과업·기간 원문 확인 필요",
-      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
-      "attachments": [
-        {
-          "name": "기술용역 집행계획 및 입찰 재공고문(청소년 복지시설 건립공사 감독권한대행 등 건설사업관리용역)_게시용.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01842301&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
-        },
-        {
-          "name": "기술용역 집행계획 및 입찰 재공고문(청소년 복지시설 건립공사 감독권한대행 등 건설사업관리용역)_게시용.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01842301&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
-        },
-        {
-          "name": "과업지시서(동구 청소년 복지시설 건립공사 건설사업관리용역(감독권한대행)).hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01842301&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
-        },
-        {
-          "name": "사업수행능력 세부평가기준(청소년 복지시설 건립공사 건설사업관리용역(감독권한대행))(변경).hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01842301&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
-        },
-        {
-          "name": "사업수행능력 평가서 작성안내(동구 청소년 복지시설 건립공사 건설사업관리용역(감독권한대행)).hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01842301&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=05"
-        },
-        {
-          "name": "배치계획표(안)(청소년 복지시설 건립공사 건설사업관리용역(감독권한대행)).hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01842301&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=05"
-        },
-        {
-          "name": "설계내역서(청소년 복지시설 건립공사 감독권한대행 등 건설사업관리용역).xlsx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01842301&bidPbancOrd=000&fileType=&fileSeq=7&prcmBsneSeCd=05"
-        },
-        {
-          "name": "주요 심사내용(청소년 복지시설 건립공사 감독권한대행 등 건설사업관리용역).hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01842301&bidPbancOrd=000&fileType=&fileSeq=8&prcmBsneSeCd=05"
-        }
-      ],
-      "base_amount": null,
-      "floor_rate": null,
-      "raw_qualification": {
-        "industry": "",
-        "participation_region": "",
-        "limited_region": "",
-        "joint_venture": "(전자)혼합방식",
-        "pq": "수기"
-      },
-      "title": "청소년 복지시설 건립공사 감독권한대행 등 건설사업관리 용역 사업수행능력평가서(PQ) 제출안내 및 전자입찰 재공고(긴급)",
-      "agency": "울산광역시 동구",
-      "notice_at": "2026-11-19 18:05:01",
-      "deadline": "2026-12-04 14:00:00",
-      "budget": "300179000",
-      "budget_type": "배정예산",
-      "region": "정보 미확인",
-      "contract": "일반경쟁",
-      "method": "전자입찰",
-      "priority": "지역 확인 우선",
-      "reasons": [
-        "건축감리 관련 공고명",
-        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
-      ],
-      "eligibility": "원문 확인 필요",
-      "performance": "업체 감리실적 필수·배점 여부 미확인",
-      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01842301&bidPbancOrd=000",
-      "document_analysis": {
-        "status": "첨부 자동 분석 실패 — 원문 직접 확인 필요",
-        "files": [],
-        "evidence": {}
-      },
       "eligibility_status": "자격 확인 필요",
       "eligibility_evidence": [
-        "지역제한 정보가 API에 없음"
+        "지역제한 정보가 API에 없음",
+        "지역제한 대상 지역 미확정 — 원문 직접 확인"
       ],
       "eligibility_missing": [
         "서울 업체 참가 가능 지역",
-        "건축사사무소/감리자 등록 자격",
         "업체 실적 필수조건 및 배점",
         "감리원 등급/배치기간/경력"
       ],
@@ -4920,27 +4347,31 @@
       }
     },
     {
-      "id": "R26BK01859489-000",
-      "number": "R26BK01859489",
+      "id": "R26BK01880541-000",
+      "number": "R26BK01880541",
       "order": "000",
-      "category": "석면감리",
+      "category": "설계용역",
       "registration_deadline": null,
       "submission_deadline": null,
       "competition_type": null,
       "workload_status": "과업·기간 원문 확인 필요",
-      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
+      "collaboration_status": "추가 분야 자격·분담 확인 필요",
       "attachments": [
         {
-          "name": "공고서-묵계초등학교청암분교장 석면철거 감리용역.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01859489&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+          "name": "[공고문] 행신고 급식실 증축공사 설계용역(장기계속).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880541&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
         },
         {
-          "name": "공고서-묵계초등학교청암분교장 석면철거 감리용역.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01859489&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+          "name": "[공고문] 행신고 급식실 증축공사 설계용역(장기계속).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880541&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
         },
         {
-          "name": "과업지시서(묵계초등학교청암분교장 석면 철거 감리용역).hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01859489&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+          "name": "[붙임 2] 과업지시서(행신고 급식실 증축공사 설계용역(장기계속)).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880541&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+        },
+        {
+          "name": "[붙임 3] 설계용역비 산출내역서(행신고 급식실 증축공사 설계용역(장기계속))_공고용.cell",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880541&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
         }
       ],
       "base_amount": null,
@@ -4952,11 +4383,197 @@
         "joint_venture": "(없음)공동수급불허",
         "pq": ""
       },
-      "title": "묵계초등학교청암분교장 석면 철거 감리용역 수의계약 안내공고",
-      "agency": "경상남도교육청 경상남도하동교육지원청",
-      "notice_at": "2026-11-27 11:34:23",
-      "deadline": "2026-12-04 14:00:00",
-      "budget": "5905000",
+      "title": "행신고 급식실 증축공사 설계용역(장기계속)",
+      "agency": "경기도교육청 경기도고양교육지원청",
+      "notice_at": "2026-12-04 15:25:06",
+      "deadline": "2026-12-10 10:00:00",
+      "budget": "69780700",
+      "budget_type": "배정예산",
+      "region": "정보 미확인",
+      "contract": "수의계약",
+      "method": "전자입찰",
+      "priority": "제외",
+      "reasons": [
+        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
+        "설계용역 관련 공고명",
+        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
+      ],
+      "eligibility": "원문 확인 필요",
+      "performance": "설계실적 보유현황 및 필수·배점 조건 미확인 (감리실적과 별도)",
+      "staffing": "설계 참여인력·협업 분야 자격 확인",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880541&bidPbancOrd=000",
+      "eligibility_status": "참가 불가",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음",
+        "공고문 서울 외 지역제한: 고양시",
+        "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
+      ],
+      "eligibility_missing": [
+        "업체 실적 필수조건 및 배점",
+        "설계 참여인력·협업 분야·과업기간"
+      ],
+      "document_analysis": {
+        "status": "일부 텍스트 자동 추출",
+        "files": [
+          {
+            "name": "[공고문] 행신고 급식실 증축공사 설계용역(장기계속).hwp",
+            "format": "HWP",
+            "status": "본문 추출됨"
+          }
+        ],
+        "evidence": {
+          "region_clause": "협의 후 결정 ※ 과업지시서를 반드시 확인 후 제출하시기 바랍니다. 2. 견적서 제출 및 계약 방식 ○ 견적서에 산출내역서를 첨부하지 않는 총액 견적서 제출 대상 용역입니다. ○ 지역제한(고양시) 견적 제출입니다. ○ 본 용역은 국가종합전자조달시스템(G2B)을 이용한 전자입찰, 전자계약 및 전자청구를 실시합니다. ○ 손해배상책임보험(공제) 가입 대상 용역입니다. ○ 본 용역은 청렴계약제 시행 대상 용역입니다. ○ 본 용역은 장기계속 차수 계약 용역입니다. ※ 본 용역 「지방계약법 시행령」 제78조에 따른 장기계속 용역으로서, 예산 범위 내에서 1차 용역을 계약하고, 이후의 계약은 예산확보 후 낙찰 금액에서 1차 계약 금액을 공제한 금액으로 체결",
+          "license_clause": "기업자 우선조달계약 제외 용역입니다. ○ 정당한 자격을 갖춘 계약상대자가 계약을 체결하지 않을 시 소액수의 참가자격 배제처분대상이 되며, 계약이행 도중 정당한 이유 없이 포기 시 부정당제재 처분을 받을 수 있습니다. 3. 견적서 제출 참가자격 ○ 안내공고일 전일부터 계약체결일까지 법인등기부상 본점 소재지(개인사업자인 경우에는 사업자등록증 또는 관련 법령에 따른 허가·인가·면허·등록·신고 등에 관련된 서류에 기재된 사업장의 소재지)를 경기도 고양시에 둔 자이어야 합니다. ○ 「지방자치단체를 당사자로 하는 계약에 관한 법률 시행령」 제13조 및 같은 법 시행규칙 제14조의 규정에 따른 요건을 갖춰야 합니다. ○ 「건축사법」 제7조에 의한 건축사 면허를 소지하고 같은 법 제23조에 따른 건축사사무소 개설·등록을 필한 업체이어야 합니다.",
+          "base_evidence": "배제사유에 해당되지 않는 자를 계약상대자로 결정합니다. ○ 예정가격은 기초금액의 ±3% 범위 내에서 복수예비가격 15개를 작성하여 이중 가장 많이 추첨된 4개를 산술평균한 금액을 예정가격으로 결정합니다. ○ 낙찰이 될 수 있는 동일한 가격으로 견적 제출한 자가 2인 이상인 경우에는 국가종합전자조달시스템 자동추첨프로그램",
+          "score_clause": ", 하도급자와 수기로 하도급계약을 체결하는 경우에도 시스템에 등록하겠습니다.(PQ심사 및 적격심사 시 사용계획서 준수) 하도급 대금, 노무비, 장비·자재대금 등을 하도급지킴이를 이용하여 전자적으로 지급하겠습니다.(당사 몫 외의 지급은 “인출 제한” 기능 사용) 수요기관의 하도급 대금, 노무비, 장비·자재대금의 직접 지급 또는 적정 지급 여부 확인에 적극 응하겠습니다. [ ] 예 [ ] 아니오 [ ] 해당없음 11 안전 및 보건 확보"
+        }
+      },
+      "price_analysis": {
+        "status": "계산 불가",
+        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
+        "base_amount": null,
+        "floor_rate": null,
+        "adjustment_rate": null
+      },
+      "region_assessment": {
+        "status": "excluded",
+        "evidence": "공고문 서울 외 지역제한: 고양시",
+        "verified": true
+      }
+    },
+    {
+      "id": "R26BK01880893-000",
+      "number": "R26BK01880893",
+      "order": "000",
+      "category": "건축감리",
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "competition_type": null,
+      "workload_status": "과업·기간 원문 확인 필요",
+      "collaboration_status": "추가 분야 자격·분담 확인 필요",
+      "attachments": [
+        {
+          "name": "안내공고문(대구공업고등학교 자동차실습장 공간재구조화사업 개축 소방시설공사 감리용역).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880893&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+        },
+        {
+          "name": "과업이행요청서(대구공고 소방공사 감리용역).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880893&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+        },
+        {
+          "name": "산출내역서(대구공고 소방공사 감리용역).xlsx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880893&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+        }
+      ],
+      "base_amount": null,
+      "floor_rate": null,
+      "raw_qualification": {
+        "industry": "",
+        "participation_region": "",
+        "limited_region": "",
+        "joint_venture": "(없음)공동수급불허",
+        "pq": ""
+      },
+      "title": "대구공업고등학교 자동차실습장 공간재구조화사업 개축 소방시설공사 감리용역",
+      "agency": "대구광역시교육청",
+      "notice_at": "2026-12-04 15:44:26",
+      "deadline": "2026-12-10 10:00:00",
+      "budget": "21719000",
+      "budget_type": "배정예산",
+      "region": "정보 미확인",
+      "contract": "수의계약",
+      "method": "전자입찰",
+      "priority": "제외",
+      "reasons": [
+        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
+        "건축감리 관련 공고명",
+        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
+      ],
+      "eligibility": "원문 확인 필요",
+      "performance": "업체 감리실적 필수·배점 여부 미확인",
+      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880893&bidPbancOrd=000",
+      "eligibility_status": "참가 불가",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음",
+        "공고문 서울 외 지역제한: 대구광역시",
+        "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
+      ],
+      "eligibility_missing": [
+        "업체 실적 필수조건 및 배점",
+        "감리원 등급/배치기간/경력"
+      ],
+      "document_analysis": {
+        "status": "일부 텍스트 자동 추출",
+        "files": [
+          {
+            "name": "안내공고문(대구공업고등학교 자동차실습장 공간재구조화사업 개축 소방시설공사 감리용역).pdf",
+            "format": "PDF",
+            "status": "본문 추출됨"
+          }
+        ],
+        "evidence": {
+          "region_clause": "가. 국가종합전자조달시스템을 이용하여 2인 이상으로부터 견적서를 제출받는 소액 수의계약 및 전자계약 대상입니다. 나. 견적서에 산출내역서를 첨부하지 않는 총액 견적입니다. 다. 지역제한(대구광역시) 대상 용역입니다. 라. 청렴계약제 시행 대상 용역입니다. 마. 손해배상책임보험 가입 대상용역입니다. 바. 본 용역은 공동도급이 허용되지 않습니다. 3. 3. 3. 3. 3. 3. 3. 견적서 견적서 견적서 견적서 견적서 견적서 견적서 제출기간제출기간제출기간제출기간제출기간제출기간제출기간3. 견적서 제출기간 o 2026년 12월 8일 10:00부터 ∼ 12월 10일 10:00까지 4. 4. 4. 4. 4. 4. 4. 개찰일시 개찰일시 개찰일시 개찰일시",
+          "license_clause": "니다. 낙찰자 결정을 취소하거나 계약의 해제 또는 해지 3개월 이상 2년 이하의 기간 동안 부정당업자 입찰 참가자격 제한 부정당업자 입찰 참가자격 제재 후 6개월 간 대구광역시교육청 및 산하기관과의 수의계 약 추가 제한 ᆞ홈페이지: http://www.dge.go.kr > 참여마당 > 신고센터 > 부패신고센터 ᆞ스마트폰 활용 신고: 스마트폰으로 QR코드 인식 > 부패신고센터 ᆞ전화: 대구광역시교육청 감사관실(053-231-0102~0108) QR코드 - 2- 1. 1. 1. 1. 1. 1. 1. 견적에 견적에 견적에 견적에 견적에 견적에 견적에 부치는 부치는 부치는 부치는 부치는 부치는 부치는 사항사항사항사항사항사항사항1. 견적에 부치는 사항 가. 용역명 : 대구공업고등학교 자동차실습장 공간재구조화사업 개축 소방시설공사 감리용역 나",
+          "base_evidence": "사 준공일까지 마. 용역금액 (단위 : 원) 용역추정금액 (A=C+D) 기초금액 (B=C+D) 추정가격(C) 부가세(D) 비 고 21,719,000 21,719,000 19,744,545 1,974,455 손해배상 공제비 포함 2. 2. 2. 2. 2. 2. 2. 견적제출 견적제출 견적제출 견적제출 견적제출 견적제출 견",
+          "score_clause": "등록 기준에 미달하는 자 ※ 기술자보유현황의 심사는「낙찰자결정기준」제1장 입찰참가자격 사전심사기준 제5절 “4”의 그밖에 해당공사 수행능력상 결격여부, 제2장의2 기술·학술연구 용역 적격심사 세부기준 <별표>의 기술인력 평가방법을 준용 한다. 이때 ‘입찰공고일’은 ‘안내공고일’로 ‘적격심사서류 제출마감일’은 ‘견적서 제출마감일’로 본다. ⑤ 견적서 제출 마감일 기준 최근 3개월 이내에 해당 지방자치단체의 입찰․ 계약 및 그 이행과 관"
+        }
+      },
+      "price_analysis": {
+        "status": "계산 불가",
+        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
+        "base_amount": null,
+        "floor_rate": null,
+        "adjustment_rate": null
+      },
+      "region_assessment": {
+        "status": "excluded",
+        "evidence": "공고문 서울 외 지역제한: 대구광역시",
+        "verified": true
+      }
+    },
+    {
+      "id": "R26BK01881604-000",
+      "number": "R26BK01881604",
+      "order": "000",
+      "category": "석면감리",
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "competition_type": null,
+      "workload_status": "과업·기간 원문 확인 필요",
+      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
+      "attachments": [
+        {
+          "name": "1. 공고문_서운중 외 2교(인혜학교, 서운고) 석면철거공사 감리용역.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881604&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+        },
+        {
+          "name": "1. 공고문_서운중 외 2교(인혜학교, 서운고) 석면철거공사 감리용역.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881604&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+        },
+        {
+          "name": "2. 내역서_서운중 외 2교(인혜학교, 서운고) 석면철거공사 감리용역.xlsx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881604&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+        },
+        {
+          "name": "3. 과업지시서_서운중 외 2교(인혜학교, 서운고) 석면철거공사 감리용역.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881604&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
+        }
+      ],
+      "base_amount": null,
+      "floor_rate": null,
+      "raw_qualification": {
+        "industry": "",
+        "participation_region": "",
+        "limited_region": "",
+        "joint_venture": "(없음)공동수급불허",
+        "pq": ""
+      },
+      "title": "서운중 외 2교(인혜학교, 서운고) 석면철거공사 감리용역",
+      "agency": "인천광역시교육청 인천광역시북부교육지원청",
+      "notice_at": "2026-12-04 19:14:36",
+      "deadline": "2026-12-10 10:00:00",
+      "budget": "26564000",
       "budget_type": "배정예산",
       "region": "정보 미확인",
       "contract": "수의계약",
@@ -4971,33 +4588,34 @@
       "eligibility": "원문 확인 필요",
       "performance": "업체 감리실적 필수·배점 여부 미확인",
       "staffing": "석면해체작업 감리인 지정·배치조건 원문 확인",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859489&bidPbancOrd=000",
-      "document_analysis": {
-        "status": "일부 텍스트 자동 추출",
-        "files": [
-          {
-            "name": "공고서-묵계초등학교청암분교장 석면철거 감리용역.hwpx",
-            "format": "HWPX/DOCX",
-            "status": "본문 추출됨"
-          }
-        ],
-        "evidence": {
-          "region_clause": "계약방식 가. 국가종합전자조달시스템(G2B)을 이용하여 2인 이상으로부터 견적서를 제출받는 수의계약 대상입니다. 나. 견적서에 산출내역서를 첨부하지 않는 총액 견적 입니다. 다. 지역제한(경상남도 하동군, 진주시, 사천시, 남해군) 대상 용역입니다. 라. 해당 용역은 전자계약, 청렴서약제 시행 대상 용역입니다. 3. 견적제출 참가 자격 가. 「지방자치단체를 당사자로 하는 계약에 관한 법률 시행령」 제13조, 같은 법 시행규칙 제14조의 규정에 따른 자격 요건을 갖추고 , 「석면안전관리법」제30조2에 의한 석면해체작업감리인 (업종코드 7472) 을 등록 한 업체로서, 같은법 시행령 제42조제1항 관련「별표3의2 」의 자격을 갖추고,“석면해체작업",
-          "license_clause": "활용 신고: 스마트폰으로 아래의 QR코드를 스캔하면 신고창이 열립니다. ☎ 공고 관련 기타문의 연락처 • 입찰참가자격등록 등 국가종합전자조달시스템 이용에 관한 사항: 조달청(☎1588-0800) •공고, 개찰 및 계약에 관한 사항: 하동교육지원청 계약담당(☎055-880-1972) •과업내용에 관한 사항: 하동교육지원청 시설담당( ☎055-880-1983) [유의사항] ※ 본 공고와 관련하여 공고문과 규격서(첨부서류 일체)의 내용이 서로 다른 경우에는 공고문이 우선 적용됩니다. ※ 공고문에 정한 각종 규정은 개정될 수 있으며, 바뀔 경우 개정규정 부칙의 시행일(또는 적용례)에 따라 개정 규정을 적용할 수 있습니다. 1. 견적에 부치는 사항 단위:원 용 역 명 묵계초등학교청암분교장 석면 철거 감리용역 용 역 현 장 경상남도 하동군 청학",
-          "staffing_clause": ", 같은법 시행령 제42조제1항 관련「별표3의2 」의 자격을 갖추고,“석면해체작업 감리인 기준”「별표1」의 교육을 이수 받은 고급감리원 이상 소속4된 업체이어야 합니다. * 고용노동부 고시 「석면해체작업감리인 기준」에 의거 아래의 어느 하나에 해당하는 자는 해당 석면해체·제거작업 감리인이 될 수 없습니다. ① 해당 건축물이나 설비에 대한 석면해체·제거작업을 수행하는 자 ② 해당 건축물이나 설비에 대하여 석면조사를 실시한 기관 ③ 「산업안전보건법」 제28조 및 같은법 시행규칙 제38조제1항에 따라 당해 석면해체·제거 사업장의 석면 비산 정도를 측정하는 기관(이하‘석면 비산 정도 측정기관’이라 한다) ④ 「산업안전보건법」제124조 및 같은법 시행규칙 제184조에 따라 당해 석면해체·제거작업에 대한 공기",
-          "base_evidence": "찰 및 계약 집행기준“(행정안전부예규) 제2장 예정가격 작성요령에 따라 기초금액의 ± 3% 금액의 범위내에서 서로 다른 15개의 복수예비가격이 작성되고, 견적제출자 전원이 2개씩 추첨한 결과에 따라 가장 많이 선택된 4개의 복수예비가격을 산술 평균한 금액으로 결정됩니다. 라. 계약상대자가 정당한 이유 없이 계약에 응하지"
-        }
-      },
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881604&bidPbancOrd=000",
       "eligibility_status": "참가 불가",
       "eligibility_evidence": [
         "지역제한 정보가 API에 없음",
-        "공고문 서울 외 지역제한: 경상남도 하동군, 진주시, 사천시, 남해군",
+        "공고문 서울 외 지역제한: 인천광역시",
         "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
       ],
       "eligibility_missing": [
         "업체 실적 필수조건 및 배점",
         "석면해체작업 감리인 지정·등록 요건"
       ],
+      "document_analysis": {
+        "status": "일부 텍스트 자동 추출",
+        "files": [
+          {
+            "name": "1. 공고문_서운중 외 2교(인혜학교, 서운고) 석면철거공사 감리용역.pdf",
+            "format": "PDF",
+            "status": "본문 추출됨"
+          }
+        ],
+        "evidence": {
+          "region_clause": "견적제출입니다. 나. 총액 견적제출 대상 용역입니다. 다. 청렴계약 대상 용역입니다. 라. 공동도급을 허용하지 않습니다. 마. 손해배상보험 또는 공제 가입대상 용역입니다. 바. 지역제한(인천광역시) 대상 용역입니다. 사. 계약체결은 국가종합전자조달시스템(G2B)에서 전자계약으로 체결합니다. 아. 본 용역은 「공직자의 이해충돌 방지법」에 따른 수의계약 체결 제한에 해당하는 용역으로, 견적 제출자는 수의계약체결 제한 여부에 대하여 관련 법령과 규정을 숙지하고 ‘수의계약 체결 제한 여부 확인서’ 작성에 동의한 것으로 간주하며, 수의계약 체결 제한 확인사항에 제시된 특수관계에 해당되는 경우, 낙찰자에서 제외되고 차순위자가 낙찰될 수 있습니다. 자.",
+          "license_clause": "견적제출 안내 공고문 2. 국가종합전자조달시스템 전자입찰특별유의서(조달청 고시) 3. 국가종합전자조달시스템 입찰참가자격등록규정(조달청 고시) 4. 지방자치단체 입찰 및 계약 집행기준(행정안전부 예규) 5. 기타 지방계약법령, 공사관련 법령, 예규, 고시 등 【유의사항】 본 공고문에 정한 각종 규정은 개정될 수 있으며, 개정될 경우 개정규정 부칙의 시행일(또는 적용례)에 따라 개정 규정의 적용 여부가 결정될 수 있습니다. 〈 본 계약은 청렴계약제가 적용됩니다. 〉 본 계약은 지방자치단체를 당사자로 하는 계약에 관한 법률 제6조의2에 따른 청렴계약제가 적용되는 공사입니다. 견적제출자는 반드시 견적제출 시 아래의 청렴계약서에 관한 내용을 숙지․승낙하여야 하며, 동 내용을 위반한 경우 발주기관의 조치에 대하여 어떠한 이의도 제기할 수 없습니다",
+          "staffing_clause": "에 의한 “석면해체작업감리인” 등록 업체 중 「석면해체작업감리인 기준」 제3조에 따른 지정 제한 사유에 해당하지 않고 감리원 배치기준을 충족하는 업체이어야 합니다. ※ 석면해체작업감리인 기준에 의거 다음 각 호의 어느 하나에 해당하는 자는 해당 석면해체〮 제거 작업의 감리인이 될 수 없습니다. ① 해당 건축물이나 설비에 대한 석면해체·제거작업을 수행하는 자 ② 해당 건축물이나 설비에 대하여 석면조사를 실시한 기관 ③ 법 제28조 및 같은법 시행규칙 제38조제1항에 따라 당해 석면해체·제거 사업장의 석면 비산 정도를 측정하는 기관 ④ 「산업안전보건법」제124조 및 같은법 시행규칙 제184조에 따라 당해 석면해체·제거작업에 대한 공기 중 석면농도를 측정하는 자가 소속된 석면조사기관 또는 작업환경측정기",
+          "base_evidence": "26. 12. 10.(목) 11:00 개찰장소 발주기관 입찰집행관 PC 기초금액 추정금액 추정가격 부가가치세 26,564,000원 26,564,000원 24,149,091원 2,414,909원 문의 - 사업내용: 인천북부교육지원청 교육시설과 (☎ 032-510-1545) - 공고내용: 인천북부교육지원청 복지재정과 (☎",
+          "score_clause": "른 업종등록 기준에 미달하는 자 ※ 기술자보유현황의 심사는「낙찰자결정기준」제2장 시설공사 적격심사 세부기준 <별지 2>의 그밖에 해당공사 수행능력상 결격여부, 제3장 기술용역 적격심사 세부기준 <별표>의 기술인력 평가방법을 준용한다. 이때 ‘입찰공고일’은 ‘안내공고일’로 ‘적격심사서류 제출마감일’은 ‘견적서 제출마감일’로 본다. ⑤ 견적서 제출 마감일 기준 최근 3개월 이내에 해당 지방자치단체의 입찰․ 계약 및 그 이행과 관련하여 1"
+        }
+      },
       "price_analysis": {
         "status": "계산 불가",
         "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
@@ -5007,9 +4625,205 @@
       },
       "region_assessment": {
         "status": "excluded",
-        "evidence": "공고문 서울 외 지역제한: 경상남도 하동군, 진주시, 사천시, 남해군",
+        "evidence": "공고문 서울 외 지역제한: 인천광역시",
         "verified": true
       }
+    },
+    {
+      "id": "R26BK01881796-000",
+      "number": "R26BK01881796",
+      "order": "000",
+      "category": "설계용역",
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "competition_type": null,
+      "workload_status": "과업·기간 원문 확인 필요",
+      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
+      "attachments": [
+        {
+          "name": "공고문(지성정(국궁장) 이전사업 기본 및 실시설계용역(건축)).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881796&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+        },
+        {
+          "name": "지성정(국궁장) 이전사업 기본 및 실시설계용역(건축) 과업지시서.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881796&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+        },
+        {
+          "name": "지성정(국궁장) 이전사업 기본 및 실시설계용역(건축) 내역서(심사반영).xlsx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881796&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+        },
+        {
+          "name": "공고문(지성정(국궁장) 이전사업 기본 및 실시설계용역(건축)).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881796&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
+        }
+      ],
+      "base_amount": 102960000,
+      "floor_rate": null,
+      "raw_qualification": {
+        "industry": "",
+        "participation_region": "",
+        "limited_region": "",
+        "joint_venture": "(전자)분담이행",
+        "pq": ""
+      },
+      "title": "지성정(국궁장) 이전사업 기본 및 실시설계용역(건축)",
+      "agency": "충청남도 서산시",
+      "notice_at": "2026-12-04 21:15:49",
+      "deadline": "2026-12-10 10:00:00",
+      "budget": "102960000",
+      "budget_type": "배정예산",
+      "region": "정보 미확인",
+      "contract": "수의계약",
+      "method": "전자입찰",
+      "priority": "제외",
+      "reasons": [
+        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
+        "설계용역 관련 공고명",
+        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
+      ],
+      "eligibility": "원문 확인 필요",
+      "performance": "설계실적 보유현황 및 필수·배점 조건 미확인 (감리실적과 별도)",
+      "staffing": "설계 참여인력·협업 분야 자격 확인",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881796&bidPbancOrd=000",
+      "eligibility_status": "참가 불가",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음",
+        "공고문 본점 소재지 서울 외 제한: 충청남도, 서산시",
+        "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
+      ],
+      "eligibility_missing": [
+        "업체 실적 필수조건 및 배점",
+        "설계 참여인력·협업 분야·과업기간"
+      ],
+      "document_analysis": {
+        "status": "일부 텍스트 자동 추출",
+        "files": [
+          {
+            "name": "공고문(지성정(국궁장) 이전사업 기본 및 실시설계용역(건축)).hwpx",
+            "format": "HWPX/DOCX",
+            "status": "본문 추출됨"
+          }
+        ],
+        "evidence": {
+          "region_clause": "로 하는 계약에 관한 법률 시행령 제13조 및 동법 시행규칙 제14조의 규정에 의한 참가자격을 갖추고, 입찰공고일 전일부터 입찰일까지(낙찰자의 경우 계약 체결일까지) 법인등기부상 본점소재지(개인 사업자인 경우에는 사업자등록증 또는 관련 법령에 따른 허가·인가·면허·등록·신고 등에 관련된 서류에 기재된 사업장의 소재지)가 충청남도에 서산시에 위치한 업체 이어야 하며 다음 요건을 모두 갖추어야 합니다. 1) 「건축사법」제7조 규정에 의한 건축사 면허 를 소지하고, 같은 법 제23조 규정에 의한 건축사사무소[4817]를 개설 신고 한 업체 2) 「전력기술관리법」 제14조에 의한 종합설계[1105] 또는 전문설계1종[1106] 을 등록한 업체 또는 기술",
+          "license_clause": "○ 지방자치단체를 당사자로 하는 계약에 관한 법률 시행령 제13조 및 동법 시행규칙 제14조의 규정에 의한 참가자격을 갖추고, 입찰공고일 전일부터 입찰일까지(낙찰자의 경우 계약 체결일까지) 법인등기부상 본점소재지(개인 사업자인 경우에는 사업자등록증 또는 관련 법령에 따른 허가·인가·면허·등록·신고 등에 관련된 서류에 기재된 사업장의 소재지)가 충청남도에 서산시에 위치한 업체 이어야 하며 다음 요건을 모두 갖추어야 합니다. 1) 「건축사법」제7조 규정에 의한 건축사 면허 를 소지하고, 같은 법 제23조 규정에 의한 건축사사무소[4817]를 개설 신고 한 업체 2) 「전력기술관리법」 제14조에 의한 종합설계[1105] 또는 전문설계1종[1106] 을 등록한 업체 또는 기술사법 제6조 규정에 의하여 기술사사무소(건축전기설비) [1358]",
+          "base_evidence": "기본 및 실시설계(건축) 1식 ○ 용역기간: 착수일로부터 240일 ○ 기초금액: 금102,960,000원 ※ 부가세 및 손해배상공제료 포함 ○ 입찰서 제출기간 : 2026. 12. 8.(화) 10:00 ~ 2026. 12. 10.(목) 10:00 ○ 개찰일시 및 장소: 2026. 12. 10.(목) 11:00 입찰집행",
+          "score_clause": "하 는 모든 책임은 입찰참가자 에게 있습니다. 2. 견적(입찰)서 제출방법 ○ 총액입찰, 적격심사 비대상, 전자입찰 입니다. ○ 전자입찰서 제출 후 조달청 전자입찰시스템의 웹송신함에서 전자입찰서 제출여부를 반드시 확인하여야 합니다. 3. 견적제출 자격 ○ 지방자치단체를 당사자로 하는 계약에 관한 법률 시행령 제13조 및 동법 시행규칙 제14조의 규정에 의한 참가자격을 갖추고, 입찰공고일 전일부터 입찰일까지(낙찰자의 경우 계약 체결일까"
+        }
+      },
+      "price_analysis": {
+        "status": "계산 불가",
+        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
+        "base_amount": null,
+        "floor_rate": null,
+        "adjustment_rate": null
+      },
+      "region_assessment": {
+        "status": "excluded",
+        "evidence": "공고문 본점 소재지 서울 외 제한: 충청남도, 서산시",
+        "verified": true
+      },
+      "base_amount_source": "공고문 텍스트 자동 추출 · 원문 확인 필요"
+    },
+    {
+      "id": "R26BK01881536-000",
+      "number": "R26BK01881536",
+      "order": "000",
+      "category": "건축감리",
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "competition_type": null,
+      "workload_status": "과업·기간 원문 확인 필요",
+      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
+      "attachments": [
+        {
+          "name": "공고문_[장마 행복문화복합센터 건립공사 건축감리용역].hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881536&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+        },
+        {
+          "name": "공고문_[장마 행복문화복합센터 건립공사 건축감리용역].pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881536&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+        },
+        {
+          "name": "과업지시서(장마 행복문화복합센터 건립공사 건축감리).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881536&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+        },
+        {
+          "name": "계약심사내역서(장마 행복문화복합센터 건립공사 건축감리용역).xlsx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881536&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
+        }
+      ],
+      "base_amount": 42489000,
+      "floor_rate": null,
+      "raw_qualification": {
+        "industry": "",
+        "participation_region": "",
+        "limited_region": "",
+        "joint_venture": "(없음)공동수급불허",
+        "pq": ""
+      },
+      "title": "장마 행복문화복합센터 건립공사 건축감리용역",
+      "agency": "경상남도 창녕군",
+      "notice_at": "2026-12-04 17:59:06",
+      "deadline": "2026-12-10 12:00:00",
+      "budget": "42489000",
+      "budget_type": "배정예산",
+      "region": "정보 미확인",
+      "contract": "수의계약",
+      "method": "전자입찰",
+      "priority": "지역 확인 우선",
+      "reasons": [
+        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
+        "건축감리 관련 공고명",
+        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
+      ],
+      "eligibility": "원문 확인 필요",
+      "performance": "업체 감리실적 필수·배점 여부 미확인",
+      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881536&bidPbancOrd=000",
+      "eligibility_status": "자격 확인 필요",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음",
+        "지역제한 대상 지역 미확정 — 원문 직접 확인"
+      ],
+      "eligibility_missing": [
+        "서울 업체 참가 가능 지역",
+        "업체 실적 필수조건 및 배점",
+        "감리원 등급/배치기간/경력"
+      ],
+      "document_analysis": {
+        "status": "일부 텍스트 자동 추출",
+        "files": [
+          {
+            "name": "공고문_[장마 행복문화복합센터 건립공사 건축감리용역].hwpx",
+            "format": "HWPX/DOCX",
+            "status": "본문 추출됨"
+          }
+        ],
+        "evidence": {
+          "region_clause": "조 및 같은 법 시행 규칙 제14조의 자격을 갖추고, 나. 「건축사법」 제7조 및 제23조 규정에 따른 건축사사무소 를 등록한 업체로서 입찰공고일 전일부터 입찰일까지 법인등기부상 본점 소재지 [개인사업자인 경우에는 사업자등록증 또는 관련 법령에 따른 허가·신고·면허·등록·신고 등 관련 서류에 기재된 사업장의 소재지, 신규사업자( 법인인 경우 법인 등기일, 개인사업자인 경우 사업자등록일 기준)인 경우 입찰공고일 이후를 포함]가 창녕군 에 있어야 하며, 입찰 참가자는 입찰서 제출 마감일 (적격심사 대상자는 적격심사서류 제출일, 낙찰자는 계약 체결일)까지 해당 입찰 참가 자격을 계속 유지하여야 합니다. ※ 「중소기업제품 구매촉진 및 판로지원에 관한 법률",
+          "license_clause": "17:30 - ‘낙찰하한선 미달’ 또는 ‘예정가격 초과’로 인한 유찰시 재입찰 실시(별도통보 없음) 2. 입찰참가자격 가. 「지방자치단체를 당사자로 하는 계약에 관한 법률 시행령」제13조 및 같은 법 시행 규칙 제14조의 자격을 갖추고, 나. 「건축사법」 제7조 및 제23조 규정에 따른 건축사사무소 를 등록한 업체로서 입찰공고일 전일부터 입찰일까지 법인등기부상 본점 소재지 [개인사업자인 경우에는 사업자등록증 또는 관련 법령에 따른 허가·신고·면허·등록·신고 등 관련 서류에 기재된 사업장의 소재지, 신규사업자( 법인인 경우 법인 등기일, 개인사업자인 경우 사업자등록일 기준)인 경우 입찰공고일 이후를 포함]가 창녕군 에 있어야 하며, 입찰 참가자는 입찰서 제출 마감일 (적격심사 대상자는 적격심사서류 제출일, 낙찰자는 계약 체결일)까지 해",
+          "floor_evidence": "번호 중 가장 많이 선택된 4개의 복수예비가격을 산술평균한 금액으로 결정됩니다. 나. 낙찰자 결정은“가”항의 예정가격에 대한 낙찰하한율(88%) 이상의 금액으로 입찰한 자 중 최저가격으로 입찰한 자로 결정하며, 최저가격 입찰자가 2인 이상일 경우에는 추첨으로 결정합니다. 다. 개찰결과 1순위 업체는 자격증빙서류",
+          "base_evidence": "사 감리 1식 라. 용역기간: 착수일로부터 395일간(13개월간) 마. 기초금액: 금42,489,000원(부가가치세 포함) 바. 전자입찰 진행일정 개시일시 마감일시 개찰일시 개찰장소 2026.12.4.(금) 18:00 2026.12.10.(목) 12:00 2026.12.10.(목) 13:00 창녕군 입찰집행관 PC ※",
+          "score_clause": "입찰공고일 이후를 포함]가 창녕군 에 있어야 하며, 입찰 참가자는 입찰서 제출 마감일 (적격심사 대상자는 적격심사서류 제출일, 낙찰자는 계약 체결일)까지 해당 입찰 참가 자격을 계속 유지하여야 합니다. ※ 「중소기업제품 구매촉진 및 판로지원에 관한 법률 시행령」제2조의 3 (중소기업자와의 우선조달계약에 대한 예외) 4호에 따라 중소기업자와의 우선조달 제외 용역임. 다. 조달청 전자입찰 이용자등록을 필한 업체이어야 합니다. 라. 지방"
+        }
+      },
+      "price_analysis": {
+        "status": "가정 계산 가능",
+        "reason": "기초금액에 예정가격 사정률 100%를 가정한 하한선. 실투찰 추천가는 아님",
+        "base_amount": 42489000,
+        "floor_rate": 88.0,
+        "adjustment_rate": 100,
+        "reference_floor_amount": 37390320,
+        "range_99_amount": 37016417,
+        "range_101_amount": 37764223
+      },
+      "region_assessment": {
+        "status": "unknown",
+        "evidence": "지역제한 정보가 API에 없음",
+        "verified": false
+      },
+      "base_amount_source": "공고문 텍스트 자동 추출 · 원문 확인 필요"
     },
     {
       "id": "R26BK01831789-000",
@@ -7258,16 +7072,6 @@
       "performance": "업체 감리실적 필수·배점 여부 미확인",
       "staffing": "건축사·상주감리원 자격/기간 원문 확인",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863975&bidPbancOrd=000",
-      "eligibility_status": "참가 불가",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음",
-        "공고문 본점 소재지 서울 외 제한: 대구광역시",
-        "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
-      ],
-      "eligibility_missing": [
-        "업체 실적 필수조건 및 배점",
-        "감리원 등급/배치기간/경력"
-      ],
       "document_analysis": {
         "status": "일부 텍스트 자동 추출",
         "files": [
@@ -7285,6 +7089,16 @@
           "score_clause": "계과로 오시면 개찰진행과정을 입회 하실 수 있습니다. ※ 개찰 후 낙찰하한율 미달 등으로 적격심사 대상자가 없는 경우 당일 재입찰을 실시할 수 있으며, 별도 통보하지 않습니다. 미확인으로 인한 불이익은 입찰 참여자에게 있으 므로 반드시 개찰 결과를 주의 깊게 확인하시기 바랍니다. - 3- 5. 공동수급협정서 제출 가. 공동수급협정서는 사업수행능력 평가서 제출 시 제출한 내용대로 조 달청 전자입찰 홈페이지의 전자입찰시스템을 이용하여 국"
         }
       },
+      "eligibility_status": "참가 불가",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음",
+        "공고문 본점 소재지 서울 외 제한: 대구광역시",
+        "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
+      ],
+      "eligibility_missing": [
+        "업체 실적 필수조건 및 배점",
+        "감리원 등급/배치기간/경력"
+      ],
       "price_analysis": {
         "status": "계산 불가",
         "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
@@ -7296,8 +7110,7 @@
         "status": "excluded",
         "evidence": "공고문 본점 소재지 서울 외 제한: 대구광역시",
         "verified": true
-      },
-      "base_amount_source": "공고문 텍스트 자동 추출 · 원문 확인 필요"
+      }
     },
     {
       "id": "R26BK01871140-000",
@@ -8057,6 +7870,11 @@
       "performance": "설계실적 보유현황 및 필수·배점 조건 미확인 (감리실적과 별도)",
       "staffing": "설계 참여인력·협업 분야 자격 확인",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878176&bidPbancOrd=000",
+      "document_analysis": {
+        "status": "첨부 자동 분석 실패 — 원문 직접 확인 필요",
+        "files": [],
+        "evidence": {}
+      },
       "eligibility_status": "자격 확인 필요",
       "eligibility_evidence": [
         "지역제한 정보가 API에 없음"
@@ -8067,11 +7885,6 @@
         "업체 실적 필수조건 및 배점",
         "설계 참여인력·협업 분야·과업기간"
       ],
-      "document_analysis": {
-        "status": "첨부 자동 분석 실패 — 원문 직접 확인 필요",
-        "files": [],
-        "evidence": {}
-      },
       "price_analysis": {
         "status": "계산 불가",
         "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
@@ -8132,6 +7945,93 @@
       "performance": "업체 감리실적 필수·배점 여부 미확인",
       "staffing": "건축사·상주감리원 자격/기간 원문 확인",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878921&bidPbancOrd=000",
+      "document_analysis": {
+        "status": "첨부 자동 분석 실패 — 원문 직접 확인 필요",
+        "files": [],
+        "evidence": {}
+      },
+      "eligibility_status": "자격 확인 필요",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음"
+      ],
+      "eligibility_missing": [
+        "서울 업체 참가 가능 지역",
+        "건축사사무소/감리자 등록 자격",
+        "업체 실적 필수조건 및 배점",
+        "감리원 등급/배치기간/경력"
+      ],
+      "price_analysis": {
+        "status": "계산 불가",
+        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
+        "base_amount": null,
+        "floor_rate": null,
+        "adjustment_rate": null
+      },
+      "region_assessment": {
+        "status": "unknown",
+        "evidence": "지역제한 정보가 API에 없음",
+        "verified": false
+      }
+    },
+    {
+      "id": "R26BK01880389-000",
+      "number": "R26BK01880389",
+      "order": "000",
+      "category": "건축감리",
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "competition_type": null,
+      "workload_status": "과업·기간 원문 확인 필요",
+      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
+      "attachments": [
+        {
+          "name": "감리원 배치계획표.xlsx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880389&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+        },
+        {
+          "name": "공고문(가평군 노인회관 건립사업 건축공사 상주감리용역).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880389&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+        },
+        {
+          "name": "과업지시서(가평군 노인회관 건립사업 건축공사 상주감리용역).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880389&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+        },
+        {
+          "name": "설계내역서(가평군 노인회관 건립사업 건축공사 상주감리용역).xlsx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880389&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
+        },
+        {
+          "name": "공고문(가평군 노인회관 건립사업 건축공사 상주감리용역).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880389&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=05"
+        }
+      ],
+      "base_amount": null,
+      "floor_rate": null,
+      "raw_qualification": {
+        "industry": "",
+        "participation_region": "",
+        "limited_region": "",
+        "joint_venture": "(전자)공동이행",
+        "pq": ""
+      },
+      "title": "가평군 노인회관 건립사업 건축공사 상주감리용역(긴급)",
+      "agency": "경기도 가평군",
+      "notice_at": "2026-12-04 19:34:17",
+      "deadline": "2026-12-10 10:00:00",
+      "budget": "450440000",
+      "budget_type": "배정예산",
+      "region": "정보 미확인",
+      "contract": "일반경쟁",
+      "method": "전자입찰",
+      "priority": "지역 확인 우선",
+      "reasons": [
+        "건축감리 관련 공고명",
+        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
+      ],
+      "eligibility": "원문 확인 필요",
+      "performance": "업체 감리실적 필수·배점 여부 미확인",
+      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880389&bidPbancOrd=000",
       "eligibility_status": "자격 확인 필요",
       "eligibility_evidence": [
         "지역제한 정보가 API에 없음"
@@ -8144,7 +8044,13 @@
       ],
       "document_analysis": {
         "status": "첨부 자동 분석 실패 — 원문 직접 확인 필요",
-        "files": [],
+        "files": [
+          {
+            "name": "감리원 배치계획표.xlsx",
+            "format": "HWPX/DOCX",
+            "status": "본문 추출 불가"
+          }
+        ],
         "evidence": {}
       },
       "price_analysis": {
@@ -8159,6 +8065,102 @@
         "evidence": "지역제한 정보가 API에 없음",
         "verified": false
       }
+    },
+    {
+      "id": "R26BK01880238-000",
+      "number": "R26BK01880238",
+      "order": "000",
+      "category": "건축감리",
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "competition_type": null,
+      "workload_status": "과업·기간 원문 확인 필요",
+      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
+      "attachments": [
+        {
+          "name": "공고문(서구반다비체육센터 건립공사 건설사업관리용역 및 감독권한대행 가격입찰).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880238&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+        },
+        {
+          "name": "건설사업관리기술자 배치계획표.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880238&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+        },
+        {
+          "name": "과업지시서(건설사업관리용역).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880238&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+        },
+        {
+          "name": "서구반다비체육센터 건설사업관리용역_건설 통신 소방.xlsx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880238&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
+        }
+      ],
+      "base_amount": 1466230000,
+      "floor_rate": null,
+      "raw_qualification": {
+        "industry": "",
+        "participation_region": "",
+        "limited_region": "",
+        "joint_venture": "(전자)혼합방식",
+        "pq": "수기"
+      },
+      "title": "서구반다비체육센터 건립공사 감독권한대행 등 건설사업관리용역(PQ후 가격입찰)",
+      "agency": "대전광역시 서구",
+      "notice_at": "2026-12-04 14:17:17",
+      "deadline": "2026-12-10 11:00:00",
+      "budget": "1466230000",
+      "budget_type": "배정예산",
+      "region": "정보 미확인",
+      "contract": "지명경쟁",
+      "method": "전자입찰",
+      "priority": "지역 확인 우선",
+      "reasons": [
+        "건축감리 관련 공고명",
+        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
+      ],
+      "eligibility": "원문 확인 필요",
+      "performance": "업체 감리실적 필수·배점 여부 미확인",
+      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880238&bidPbancOrd=000",
+      "eligibility_status": "자격 확인 필요",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음",
+        "지역제한 대상 지역 미확정 — 원문 직접 확인"
+      ],
+      "eligibility_missing": [
+        "서울 업체 참가 가능 지역",
+        "업체 실적 필수조건 및 배점",
+        "감리원 등급/배치기간/경력"
+      ],
+      "document_analysis": {
+        "status": "일부 텍스트 자동 추출",
+        "files": [
+          {
+            "name": "공고문(서구반다비체육센터 건립공사 건설사업관리용역 및 감독권한대행 가격입찰).pdf",
+            "format": "PDF",
+            "status": "본문 추출됨"
+          }
+        ],
+        "evidence": {
+          "region_clause": "가기준을 적용합니다. 나. 해당용역의 사업 책임 및 분야별 책임기술자 경력 평가와 경영상태에 대한 평가는 사업 수행능력평가에서 기 평가하였기에 각각의 배점한도를 부여합니다. 다. 지역업체참여도는 공동수급표준협정서 참여비율에 따른 점수를 적용 합니다. 라. 기술인력보유상황은 입찰공고일 기준으로 관련협회에서 직접 또는 전산망을 통하여 발 급받은 기술자보유증명서에 의해 평가합니다 다만 기술인력 퇴사 대보험 가입자격 상. , (4 실확인서 기준로 인하여 기술자보유현황이 업종등록기준에 미달된 자가 관련법령에 정) 한 변경신고기한을 초과하지 아니한 경우에는 적격심사서류 제출 마감일까지 업종등록 기준을 충족하여 기술자보유증명서를 제출해야 합니다. ※ 관련협",
+          "license_clause": "것으로 간주하며 계약상대자로 결정된 업, 체는 계약체결시 대표자가 날인하여 우리 구에 제출하여야 합니다. 입찰참가자격4. 가. 대전광역시 서구 공고 제 호 에 따른 사업수행능력 평가결과 2026-1958 (2026.11.6..) 적격판정 을 받은 다음 개 업체만 입찰에 참여할 수 있습니다 대표사명 가나다순9 .( ) 에이앤유씨엠건축사사무소주( ) 건축사사무소반석㈜ 건축사사무소테크뱅크㈜ 길종합건축사사무소이엔지㈜ 동서엔지니어링㈜ 에이치케이건축사사무소㈜ 유신건축종합건축사사무소㈜ 포스코에이앤씨건축사사무소㈜ 한국환경종합건축사사무소㈜ 본 가격입찰에 투찰하지 않은 업체는 재공고 시 입찰에 참가할 수 없습니다. 나 . 지방계약법 제 조의 및 지방계약법 시행령 제 조에 따라 조세포탈 등을 한 자31 5 93 로서 유죄 판결이 확정된 날부터 년이 지나",
+          "floor_evidence": ", 결정기준 제 장의 기술학술용역 적격심사세부기준에 따라2 2 ‧ 예정가격 이하로서 예정가격 대 비 입찰가격을 79.995% 낙찰하한율( )이상 최저가격 입찰자순으로 적격심사 한 결과 종합평 점 점 이상92 을 획득한 자를 낙찰자로 결정합니다. 다. 동일가격으로 입찰한 자가 인 이상인 때에는 2 지방자치단체 입찰",
+          "base_evidence": "역 과업지시서 참고* 라 용역기간 착수일로부터 개월 간 . : 19 마 기초금액 금 . : 1,466,230,000원부가가치세 손해배상보험료 포함( , ) ※ 본 계약은 이행에 수년이 걸리는 용역계약으로 장기계속계약으로 체결하며 투찰시 총용역금액을 대상으로 투찰해야합니다. 차분 계약 기간은 착공일로부터 개월 계약예정1",
+          "score_clause": "금액으로 계약을 체결합니다 . 입찰 및 계약방식2. 가. 총액입찰 전자입찰 장기계속계약 적격심사 대상입니다, , , . 나 적격심사는 기 실시한 사업수행능력 평가결과를 반영하여 평가합니다. . 청렴서약제 적용 3. 가 . 이 계약은 지방자치단체를 당사자로 하는 계약에 관한 법률 제 조의 에 따른 6 2「 」 청렴계약제가 적용됩니다 입찰자는 반드시 입찰서 제출 시 아래 청렴서약서에 관. 한 내용을 숙지 승낙하여야 하며 동 내용을 위반"
+        }
+      },
+      "price_analysis": {
+        "status": "계산 불가",
+        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
+        "base_amount": null,
+        "floor_rate": null,
+        "adjustment_rate": null
+      },
+      "region_assessment": {
+        "status": "unknown",
+        "evidence": "지역제한 정보가 API에 없음",
+        "verified": false
+      },
+      "base_amount_source": "공고문 텍스트 자동 추출 · 원문 확인 필요"
     },
     {
       "id": "R26BK01862517-000",
@@ -8365,6 +8367,11 @@
       "performance": "업체 감리실적 필수·배점 여부 미확인",
       "staffing": "건축사·상주감리원 자격/기간 원문 확인",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862517&bidPbancOrd=002",
+      "document_analysis": {
+        "status": "첨부 자동 분석 실패 — 원문 직접 확인 필요",
+        "files": [],
+        "evidence": {}
+      },
       "eligibility_status": "자격 확인 필요",
       "eligibility_evidence": [
         "지역제한 정보가 API에 없음"
@@ -8375,11 +8382,6 @@
         "업체 실적 필수조건 및 배점",
         "감리원 등급/배치기간/경력"
       ],
-      "document_analysis": {
-        "status": "첨부 자동 분석 실패 — 원문 직접 확인 필요",
-        "files": [],
-        "evidence": {}
-      },
       "price_analysis": {
         "status": "계산 불가",
         "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
@@ -9787,6 +9789,11 @@
       "performance": "업체 감리실적 필수·배점 여부 미확인",
       "staffing": "건축사·상주감리원 자격/기간 원문 확인",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877608&bidPbancOrd=000",
+      "document_analysis": {
+        "status": "첨부 자동 분석 실패 — 원문 직접 확인 필요",
+        "files": [],
+        "evidence": {}
+      },
       "eligibility_status": "자격 확인 필요",
       "eligibility_evidence": [
         "지역제한 정보가 API에 없음"
@@ -9797,11 +9804,6 @@
         "업체 실적 필수조건 및 배점",
         "감리원 등급/배치기간/경력"
       ],
-      "document_analysis": {
-        "status": "첨부 자동 분석 실패 — 원문 직접 확인 필요",
-        "files": [],
-        "evidence": {}
-      },
       "price_analysis": {
         "status": "계산 불가",
         "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
@@ -10272,6 +10274,91 @@
       }
     },
     {
+      "id": "R26BK01881581-000",
+      "number": "R26BK01881581",
+      "order": "000",
+      "category": "건축감리",
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "competition_type": null,
+      "workload_status": "과업·기간 원문 확인 필요",
+      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
+      "attachments": [
+        {
+          "name": "(최종)첨부서류(D052).zip",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881581&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+        },
+        {
+          "name": "(최종)입찰공고문(D052)-1.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881581&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+        },
+        {
+          "name": "(최종)입찰공고문(D052)-1.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881581&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+        }
+      ],
+      "base_amount": null,
+      "floor_rate": null,
+      "raw_qualification": {
+        "industry": "",
+        "participation_region": "",
+        "limited_region": "",
+        "joint_venture": "(없음)공동수급불허",
+        "pq": "전자문서"
+      },
+      "title": "26-F-관사 신축(120세대) 전리감리용역(D052)",
+      "agency": "국방부 국군재정관리단",
+      "notice_at": "2026-12-04 20:02:03",
+      "deadline": "2026-12-17 18:00:00",
+      "budget": "454524000",
+      "budget_type": "배정예산",
+      "region": "정보 미확인",
+      "contract": "일반경쟁",
+      "method": "전자입찰",
+      "priority": "지역 확인 우선",
+      "reasons": [
+        "건축감리 관련 공고명",
+        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
+      ],
+      "eligibility": "원문 확인 필요",
+      "performance": "업체 감리실적 필수·배점 여부 미확인",
+      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881581&bidPbancOrd=000",
+      "eligibility_status": "자격 확인 필요",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음"
+      ],
+      "eligibility_missing": [
+        "서울 업체 참가 가능 지역",
+        "건축사사무소/감리자 등록 자격",
+        "업체 실적 필수조건 및 배점",
+        "감리원 등급/배치기간/경력"
+      ],
+      "document_analysis": {
+        "status": "첨부 자동 분석 실패 — 원문 직접 확인 필요",
+        "files": [
+          {
+            "name": "(최종)첨부서류(D052).zip",
+            "format": "HWPX/DOCX",
+            "status": "본문 추출 불가"
+          }
+        ],
+        "evidence": {}
+      },
+      "price_analysis": {
+        "status": "계산 불가",
+        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
+        "base_amount": null,
+        "floor_rate": null,
+        "adjustment_rate": null
+      },
+      "region_assessment": {
+        "status": "unknown",
+        "evidence": "지역제한 정보가 API에 없음",
+        "verified": false
+      }
+    },
+    {
       "id": "R26BK01826035-000",
       "number": "R26BK01826035",
       "order": "000",
@@ -10549,6 +10636,95 @@
       }
     },
     {
+      "id": "R26BK01880060-000",
+      "number": "R26BK01880060",
+      "order": "000",
+      "category": "건축감리",
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "competition_type": null,
+      "workload_status": "과업·기간 원문 확인 필요",
+      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
+      "attachments": [
+        {
+          "name": "주택건설공사 감리자(건축) 모집 공고[군포10 재개발사업].hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880060&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+        },
+        {
+          "name": "총사업비 산출총괄표 및 예정공정표(건축).xlsx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880060&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+        },
+        {
+          "name": "주택건설공사 감리자(건축) 모집 공고[군포10 재개발사업].pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880060&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+        }
+      ],
+      "base_amount": null,
+      "floor_rate": null,
+      "raw_qualification": {
+        "industry": "",
+        "participation_region": "",
+        "limited_region": "",
+        "joint_venture": "(없음)공동수급불허",
+        "pq": ""
+      },
+      "title": "주택건설공사 감리자(건축) 모집 공고[군포10 재개발사업]",
+      "agency": "경기도 군포시",
+      "notice_at": "2026-12-04 15:52:44",
+      "deadline": "2026-12-23 10:00:00",
+      "budget": "10150501900",
+      "budget_type": "배정예산",
+      "region": "정보 미확인",
+      "contract": "일반경쟁",
+      "method": "전자입찰",
+      "priority": "지역 확인 우선",
+      "reasons": [
+        "건축감리 관련 공고명",
+        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
+      ],
+      "eligibility": "원문 확인 필요",
+      "performance": "업체 감리실적 필수·배점 여부 미확인",
+      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880060&bidPbancOrd=000",
+      "eligibility_status": "자격 확인 필요",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음"
+      ],
+      "eligibility_missing": [
+        "서울 업체 참가 가능 지역"
+      ],
+      "document_analysis": {
+        "status": "일부 텍스트 자동 추출",
+        "files": [
+          {
+            "name": "주택건설공사 감리자(건축) 모집 공고[군포10 재개발사업].hwpx",
+            "format": "HWPX/DOCX",
+            "status": "본문 추출됨"
+          }
+        ],
+        "evidence": {
+          "license_clause": "427-7377) 경기도 군포시 군포로 460, 5층(당동, 당동빌딩) 다. 설 계 자 : 에이앤유디자인그룹건축사사무소㈜ 대표자 최홍남 (☎.02-2047-3000) 서울특별시 송파구 충민로 52(문정동, 가든파이브 웍스4층) 라. 시 공 자 : ㈜호반건설 대표자 송종민 (☎.02-6177-0000) 서울시 서초구 양재대로2길 18(우면동, 호반파크2관) 마. 사업개요 ○ 위 치 : 경기도 군포시 당동 781번지 일원 ○ 대지면적 : 23,632.20㎡ ○ 연 면 적 : 239,386.70㎡ ○ 규 모 : 지하6층/지상49층 공동주택(아파트) 5개동, 업무시설(오피스텔) 1개동 및 판매시설 ○ 세 대 수 : 공동주택(아파트) 1,031세대, 업무시설(오피스텔) 396호 ○ 공사기간(예정) : 2027년 1월 ~ 2031년 5월(약 52",
+          "performance_clause": ") 제4조 제1항에 적합한 자 2 ) 층수가 35층 이상이거나 높이가 100미터 이상인 건축물의 감리업무 수행실적(감리자 모집 공고일 현재 수행(시공중인 것에 한함)하고 있는 것을 포함하고, 최근 5년 이내의 수행실적을 말한다)이 있는 감리자 나. 감리원 응모자격 - ｢ 주택법 시행규칙｣ 제18조 제1항 및 ｢주택건설공사 감리자지정기준 ( 국토 교통부고시 제 2024-529호, 2024.10.8.) 제4조 제2항에 해당하는 자 다. 비상주감리원 - 주택건설공사 감리자지정기준 [부표] 감리자의 사업수행능력 세부평가기준에 따름 1) 감리원 자격을 갖춘 자 중 특급건설기술자 또는 고급건설기술자 이상 2) 등급 미만은 “실격” 처리, 건축분야가 아닌 경우 경력 및 실적점수를 “0”점 처리함 라. 심사기준 : 감리원 응모자격 제한 시점과 감리자 및 감리원 심사기준의 기간계산 적용 시점은 당해",
+          "staffing_clause": "절사) ○ 기초금액 : 8,950,897천원(감리대가의 97% 적용, 부가가치세 미포함, 천원 단위 미만 절사) 3. 감리원 배치계획표(사업주체가 제출한 주요공정계획서에 의함) 가. 전체 공사기간 : 2027. 1. ~ 2031. 5.(약 52개월) ※ 상기 배치계획은 실제 착공상황에 따라 변경될 수 있음. 4. 총괄감리원 면접접수 가. 접수기간 : 2026. 12. 14.(월) 10:00 ~ 17:00 까지 (12:00~13:00 제외) 나. 접수방법 : 군포시청(군포시 청백리길 6) 5층 재개발전략과 재개발2팀 방문접수 다. 제출서류 1) 면접신청서 (별첨7 서식 작성) 2) 법인인감증명서, 사용인감계(접수일자로 기재), 총괄감리원 재직증명서 및 신분증 사본 3) 경력증명서 원본1부 라. 유의",
+          "floor_evidence": "산하여 최종 예비순위가 확정됩니다. 2) 국가종합전자조달시스템상의 개찰결과는 종합평가에 의한 우선순위가 아닌 입찰가격에 따른 낙찰 하한율 적용순위이며 낙찰하한율은 사업수행능력 배점(세대별)에 종합평점 85점이 되기위한 예정가격 대비 최소입찰가격 비율을 말함. ※ 세대별 낙찰하한율 산출표를 별첨<참고자료2>하오니 참",
+          "base_evidence": "사비의 2.24% 적용, 부가가치세 미포함, 천원 단위 미만 절사) ○ 기초금액 : 8,950,897천원(감리대가의 97% 적용, 부가가치세 미포함, 천원 단위 미만 절사) 3. 감리원 배치계획표(사업주체가 제출한 주요공정계획서에 의함) 가. 전체 공사기간 : 2027. 1. ~ 2031. 5.(약 52개월) ※ 상기",
+          "score_clause": "실격 처리) 하여야 하며, 면접에 참여하는 감리자(총괄 감리원)는 \"10. 응모자격 및 심사기준 적용시점 상의 응모자격\"을 갖춘 자여야 합니다. (부적합 시 실격처리) ※ 착오로 잘못 접수한 경우의 책임은 신청인(신청 대리인)에게 있습니다. 6) 설계도서는 면접 접수를 완료한 자에 한하여 별도 지정된 장소에서 열람할 수 있으며, 촬영 ·복사·스캔 등 일체의 복제 행위는 금지합니다. 5. 총괄감리원 면접 가. 일 시 : 2026. 1"
+        }
+      },
+      "price_analysis": {
+        "status": "계산 불가",
+        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
+        "base_amount": null,
+        "floor_rate": null,
+        "adjustment_rate": null
+      },
+      "region_assessment": {
+        "status": "unknown",
+        "evidence": "지역제한 정보가 API에 없음",
+        "verified": false
+      }
+    },
+    {
       "id": "R26BK01865615-000",
       "number": "R26BK01865615",
       "order": "000",
@@ -10686,6 +10862,85 @@
       "performance": "업체 감리실적 필수·배점 여부 미확인",
       "staffing": "건축사·상주감리원 자격/기간 원문 확인",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877778&bidPbancOrd=000",
+      "document_analysis": {
+        "status": "첨부 자동 분석 실패 — 원문 직접 확인 필요",
+        "files": [],
+        "evidence": {}
+      },
+      "eligibility_status": "자격 확인 필요",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음"
+      ],
+      "eligibility_missing": [
+        "서울 업체 참가 가능 지역",
+        "건축사사무소/감리자 등록 자격",
+        "업체 실적 필수조건 및 배점",
+        "감리원 등급/배치기간/경력"
+      ],
+      "price_analysis": {
+        "status": "계산 불가",
+        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
+        "base_amount": null,
+        "floor_rate": null,
+        "adjustment_rate": null
+      },
+      "region_assessment": {
+        "status": "unknown",
+        "evidence": "지역제한 정보가 API에 없음",
+        "verified": false
+      }
+    },
+    {
+      "id": "R26BK01880477-000",
+      "number": "R26BK01880477",
+      "order": "000",
+      "category": "건축감리",
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "competition_type": null,
+      "workload_status": "과업·기간 원문 확인 필요",
+      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
+      "attachments": [
+        {
+          "name": "감리자(건축)모집 공고[창원 복합행정타운 공동주택 (C1 C2BL) 신축공사].hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880477&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+        },
+        {
+          "name": "감리자(건축)모집 공고[창원 복합행정타운 공동주택 (C1 C2BL) 신축공사].pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880477&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+        },
+        {
+          "name": "총사업비 산출 총괄표 및 공종별 총공사비 구성 현황표  예정공정표.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880477&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+        }
+      ],
+      "base_amount": null,
+      "floor_rate": null,
+      "raw_qualification": {
+        "industry": "",
+        "participation_region": "",
+        "limited_region": "",
+        "joint_venture": "(전자)공동이행",
+        "pq": ""
+      },
+      "title": "주택건설공사 감리자(건축) 모집 공고(창원 복합행정타운 C1,C2BL 공동주택)",
+      "agency": "경상남도 창원시 도시정책국 주택정책과",
+      "notice_at": "2026-12-04 14:39:10",
+      "deadline": "2026-12-24 11:00:00",
+      "budget": "14139681600",
+      "budget_type": "배정예산",
+      "region": "정보 미확인",
+      "contract": "일반경쟁",
+      "method": "전자입찰",
+      "priority": "지역 확인 우선",
+      "reasons": [
+        "건축감리 관련 공고명",
+        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
+      ],
+      "eligibility": "원문 확인 필요",
+      "performance": "업체 감리실적 필수·배점 여부 미확인",
+      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880477&bidPbancOrd=000",
       "eligibility_status": "자격 확인 필요",
       "eligibility_evidence": [
         "지역제한 정보가 API에 없음"
@@ -10777,6 +11032,11 @@
       "performance": "업체 감리실적 필수·배점 여부 미확인",
       "staffing": "건축사·상주감리원 자격/기간 원문 확인",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876153&bidPbancOrd=000",
+      "document_analysis": {
+        "status": "첨부 자동 분석 실패 — 원문 직접 확인 필요",
+        "files": [],
+        "evidence": {}
+      },
       "eligibility_status": "자격 확인 필요",
       "eligibility_evidence": [
         "지역제한 정보가 API에 없음"
@@ -10787,11 +11047,6 @@
         "업체 실적 필수조건 및 배점",
         "감리원 등급/배치기간/경력"
       ],
-      "document_analysis": {
-        "status": "첨부 자동 분석 실패 — 원문 직접 확인 필요",
-        "files": [],
-        "evidence": {}
-      },
       "price_analysis": {
         "status": "계산 불가",
         "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
