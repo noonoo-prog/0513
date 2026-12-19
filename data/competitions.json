@@ -1,6 +1,6 @@
 {
-  "status": "error",
-  "updated_at": "2026-12-19T01:28:41.738233+09:00",
+  "status": "ready",
+  "updated_at": "2026-12-20T00:35:35.342897+09:00",
   "source": "https://www.hub.go.kr/portal/dpsMain.do",
   "items": [
     {
@@ -57,7 +57,5 @@
         "홈페이지의 참가등록 목록만 수집 · 전체 공모 목록 아님"
       ]
     }
-  ],
-  "attempted_at": "2026-12-19T18:37:14.670161+09:00",
-  "message": "외부 수집 실패 · 이전 자료 유지 (URLError)"
+  ]
 }
