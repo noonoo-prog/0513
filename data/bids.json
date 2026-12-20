@@ -7,11 +7,11 @@
     "해체감리",
     "석면감리"
   ],
-  "updated_at": "2026-12-20T00:32:39+09:00",
+  "updated_at": "2026-12-20T18:39:23+09:00",
   "status": "ready",
   "source": "조달청 나라장터 입찰공고정보서비스",
   "query_window": "2026-12-15 ~ 2026-12-20",
-  "total_matches": 96,
+  "total_matches": 94,
   "items": [
     {
       "id": "R26BK01903955-000",
@@ -80,287 +80,6 @@
         ],
         "evidence": {
           "license_clause": "와 유기적으로 연계되는 창의적이고 우수한 설계(안)을 선정하기 위함. 나. 공모방식 : 일반 설계공모 8. 참가자격 및 참가제한 1) 「지방자치단체를 당사자로 하는 계약에 관한 법률 시행령」제13조 및 같은 법 시행규칙 제14조에 의한 입찰참가 자격요건을 갖추고, 응모신청서 등록 마감일 전일까지 국가종합전자조달시스템(나라장터) 에 입찰참가자격을 등록한 업체 2) 공고일 전일 기준 법인등기부상 본점(개인사업자는 사업자등록증 등에 기재된 사업장) 소재지가 충청남도인 업체(신규사업자는 공고일 이후 등록·등기 포함) 3) 공고일 현재 「건축사법」제7조에 의한 건축사 자격을 취득하고 제18조에 따라 자격 등록 및 제23조에 따라 건축사사무소 등록을 필한 업체로서 결격사유가 없는 업체 4) 「건축사법」제23조제5항에 따라 신고한 외국건축사 면"
-        }
-      },
-      "eligibility_status": "자격 확인 필요",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음"
-      ],
-      "eligibility_missing": [
-        "서울 업체 참가 가능 지역",
-        "업체 실적 필수조건 및 배점",
-        "설계 참여인력·협업 분야·과업기간"
-      ],
-      "price_analysis": {
-        "status": "계산 불가",
-        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
-        "base_amount": null,
-        "floor_rate": null,
-        "adjustment_rate": null
-      },
-      "region_assessment": {
-        "status": "unknown",
-        "evidence": "지역제한 정보가 API에 없음",
-        "verified": false
-      }
-    },
-    {
-      "id": "R26BK01904158-000",
-      "number": "R26BK01904158",
-      "order": "000",
-      "category": "설계공모",
-      "registration_deadline": null,
-      "submission_deadline": null,
-      "competition_type": "일반·기타 공모",
-      "workload_status": "제출물·설계비·면적·기간 원문 확인 필요",
-      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
-      "attachments": [
-        {
-          "name": "공고문[신천청소년복합센터 건립공사 건축설계 공모].hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904158&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
-        },
-        {
-          "name": "공고문[신천청소년복합센터 건립공사 건축설계 공모].pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904158&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
-        },
-        {
-          "name": "설계공모 지침서.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904158&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
-        },
-        {
-          "name": "과업지시서.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904158&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
-        },
-        {
-          "name": "설계내역서.xlsx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904158&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=05"
-        },
-        {
-          "name": "심사위원 명단.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904158&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=05"
-        }
-      ],
-      "base_amount": null,
-      "floor_rate": null,
-      "raw_qualification": {
-        "industry": "",
-        "participation_region": "",
-        "limited_region": "",
-        "joint_venture": "(수기)공동이행",
-        "pq": ""
-      },
-      "title": "신천청소년복합센터 건립공사 건축설계 공모",
-      "agency": "경기도 시흥시",
-      "notice_at": "2026-12-15 08:51:27",
-      "deadline": "",
-      "budget": "582810000",
-      "budget_type": "배정예산",
-      "region": "정보 미확인",
-      "contract": "수의계약",
-      "method": "직찰",
-      "priority": "지역 확인 우선",
-      "reasons": [
-        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
-        "설계공모 관련 공고명",
-        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
-      ],
-      "eligibility": "원문 확인 필요",
-      "performance": "설계실적 보유현황 및 필수·배점 조건 미확인 (감리실적과 별도)",
-      "staffing": "설계 참여인력·협업 분야 자격 확인",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01904158&bidPbancOrd=000",
-      "document_analysis": {
-        "status": "일부 텍스트 자동 추출",
-        "files": [
-          {
-            "name": "공고문[신천청소년복합센터 건립공사 건축설계 공모].hwpx",
-            "format": "HWPX/DOCX",
-            "status": "본문 추출됨"
-          }
-        ],
-        "evidence": {
-          "license_clause": "한 일반 설계공모 3. 설계공모 응모 자격 가. 「건축사법」에 의한 건축사자격을 소지하고 같은 법에 의하여 건축사사무소 등록을 필한 자로서 건축사법 제9조의 결격사유가 없는 업체(업체 간 공동이행 방식에 의한 공동응모 가능) 나. 공고일부터 작품접수기간까지 부도 또는 도산상태에 있거나, 해당관청으로부터 취소, 휴업, 폐업, 업무정지 등 행정처분을 받은 자는 응모 및 접수할 수 없음 다. 공동응모 시 응모자 모두 “가”항, “나”항의 자격조건을 모두 갖추어야 하며, 과반수 초과의 비율을 가진 건축사를 대표자로 선정하여야 함.(단, 공동응모 시 공동도급은 2개사 이내로 제한함) 라. 건축사법시행령 제21조의2에 의한 외국건축사면허(자격) 취득업체는 상기 “가” 항, “나” 항의 건축사개설사무소개설자와 공동이행 방식으로 참여 가능(주계약자는"
-        }
-      },
-      "eligibility_status": "자격 확인 필요",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음"
-      ],
-      "eligibility_missing": [
-        "서울 업체 참가 가능 지역",
-        "업체 실적 필수조건 및 배점",
-        "설계 참여인력·협업 분야·과업기간"
-      ],
-      "price_analysis": {
-        "status": "계산 불가",
-        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
-        "base_amount": null,
-        "floor_rate": null,
-        "adjustment_rate": null
-      },
-      "region_assessment": {
-        "status": "unknown",
-        "evidence": "지역제한 정보가 API에 없음",
-        "verified": false
-      }
-    },
-    {
-      "id": "R26BK01904857-000",
-      "number": "R26BK01904857",
-      "order": "000",
-      "category": "설계공모",
-      "registration_deadline": null,
-      "submission_deadline": null,
-      "competition_type": "일반·기타 공모",
-      "workload_status": "제출물·설계비·면적·기간 원문 확인 필요",
-      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
-      "attachments": [
-        {
-          "name": "1. [공고문](집행대행)_한국반도체마이스터고등학교.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904857&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
-        },
-        {
-          "name": "1. [공고문](집행대행)_한국반도체마이스터고등학교.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904857&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
-        },
-        {
-          "name": "2. 설계공모 지침서(한국반도체마이스터고 생활관리모델링).hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904857&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
-        },
-        {
-          "name": "3. 과업지시서(한국반도체마이스터고 생활관 리모델링).hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904857&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
-        }
-      ],
-      "base_amount": null,
-      "floor_rate": null,
-      "raw_qualification": {
-        "industry": "",
-        "participation_region": "",
-        "limited_region": "",
-        "joint_venture": "(수기)공동이행",
-        "pq": ""
-      },
-      "title": "(집행대행) 한국반도체마이스터고등학교 생활관 리모델링 설계공모",
-      "agency": "경상북도교육청",
-      "notice_at": "2026-12-15 11:27:59",
-      "deadline": "",
-      "budget": "340534000",
-      "budget_type": "배정예산",
-      "region": "정보 미확인",
-      "contract": "수의계약",
-      "method": "직찰",
-      "priority": "지역 확인 우선",
-      "reasons": [
-        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
-        "설계공모 관련 공고명",
-        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
-      ],
-      "eligibility": "원문 확인 필요",
-      "performance": "설계실적 보유현황 및 필수·배점 조건 미확인 (감리실적과 별도)",
-      "staffing": "설계 참여인력·협업 분야 자격 확인",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01904857&bidPbancOrd=000",
-      "document_analysis": {
-        "status": "일부 텍스트 자동 추출",
-        "files": [
-          {
-            "name": "1. [공고문](집행대행)_한국반도체마이스터고등학교.hwp",
-            "format": "HWP",
-            "status": "본문 추출됨"
-          }
-        ],
-        "evidence": {
-          "license_clause": "며, 이를 위반할 때에는 입찰(공모안 제출)ㆍ낙찰(당선)을 취소하거나 계약을 해제ㆍ해지 및 부정당업자 입찰 참가자격 제한 등의 불이익을 감수하고, 이에 민ㆍ형사상 이의를 제기하지 않을 것임을 약정합니다. 1. 직접 또는 간접적인 사례, 증여, 금품ㆍ향응 등을 제공 또는 약속하거나 수수하지 않겠습니다. 2. 입찰가격(공모안)의 사전협의 또는 특정인의 낙찰(당선)을 위한 담합 등 입찰의 자유경쟁을 방해하는 행위나 불공정한 행위를 하지 않겠습니다. 3. 공정한 직무수행을 방해하는 알선ㆍ청탁을 통하여 입찰(공모안 제출 및 공모심사) 또는 계약과 관련된 특정 정보의 제공을 요구하거나 받는 행위를 하지 않겠습니다. ◈ 본 입찰(계약)과 관련하여 부패행위(금품․향응 요구), 불공정행위 등 이의사항이 있는 경우에는 계약부서(☎054-805-382"
-        }
-      },
-      "eligibility_status": "자격 확인 필요",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음"
-      ],
-      "eligibility_missing": [
-        "서울 업체 참가 가능 지역",
-        "업체 실적 필수조건 및 배점",
-        "설계 참여인력·협업 분야·과업기간"
-      ],
-      "price_analysis": {
-        "status": "계산 불가",
-        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
-        "base_amount": null,
-        "floor_rate": null,
-        "adjustment_rate": null
-      },
-      "region_assessment": {
-        "status": "unknown",
-        "evidence": "지역제한 정보가 API에 없음",
-        "verified": false
-      }
-    },
-    {
-      "id": "R26BK01905750-000",
-      "number": "R26BK01905750",
-      "order": "000",
-      "category": "설계공모",
-      "registration_deadline": null,
-      "submission_deadline": null,
-      "competition_type": "일반·기타 공모",
-      "workload_status": "제출물·설계비·면적·기간 원문 확인 필요",
-      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
-      "attachments": [
-        {
-          "name": "공고문(성안 라키비움 조성사업 건축설계공모).hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01905750&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
-        },
-        {
-          "name": "과업지시서(성안 라키비움 조성사업 기본 및 실시설계용역).hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01905750&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
-        },
-        {
-          "name": "공고문(성안 라키비움 조성사업 건축설계공모).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01905750&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
-        },
-        {
-          "name": "설계공모지침서(성안 라키비움 조성사업 기본 및 실시설계용역).hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01905750&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=05"
-        }
-      ],
-      "base_amount": null,
-      "floor_rate": null,
-      "raw_qualification": {
-        "industry": "",
-        "participation_region": "",
-        "limited_region": "",
-        "joint_venture": "(수기)혼합방식",
-        "pq": ""
-      },
-      "title": "성안 라키비움 조성사업 건축설계공모",
-      "agency": "충청북도 청주시",
-      "notice_at": "2026-12-15 15:11:05",
-      "deadline": "",
-      "budget": "286950000",
-      "budget_type": "배정예산",
-      "region": "정보 미확인",
-      "contract": "수의계약",
-      "method": "직찰",
-      "priority": "지역 확인 우선",
-      "reasons": [
-        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
-        "설계공모 관련 공고명",
-        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
-      ],
-      "eligibility": "원문 확인 필요",
-      "performance": "설계실적 보유현황 및 필수·배점 조건 미확인 (감리실적과 별도)",
-      "staffing": "설계 참여인력·협업 분야 자격 확인",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01905750&bidPbancOrd=000",
-      "document_analysis": {
-        "status": "일부 텍스트 자동 추출",
-        "files": [
-          {
-            "name": "공고문(성안 라키비움 조성사업 건축설계공모).hwpx",
-            "format": "HWPX/DOCX",
-            "status": "본문 추출됨"
-          }
-        ],
-        "evidence": {
-          "license_clause": "안설계공모 응모자격 1) 건축사법 제7조 규정에 의한 건축사면허를 소지하고, 같은 법 제23조 규정에 의한 건축사사무소 등록을 필한 자로서 관계법령에 결격사유가 없는 자여야한다. 2) 건축사법 시행령 제21조의2 규정에 의한 외국인건축사자격을 취득한 자로서 국내 건축사사무소 개설자와 공동이행방식으로 참여 가능한자 (단, 국내 건축사사무소 개설자를 대표자로 선임하여야하며, 모든 법적권리와 의무사항은 대표자에게 귀속됨) 3) 응모신청 등록일을 기준으로 해당 관청으로부터 등록 취소, 휴업, 폐업, 업무 정지 등 행정처분을 받은 자는 응모할 수 없음 ※ 추후 행정처분 사항(영업정지 등)이 확인될 시 응모자격 취소(공동응모자 포함) 4) 자세한 사항은 설계공모 지침서 설계공모 응모자격 참조 공모일정 · 공 고 일 : 2026. 12. 15.(화"
         }
       },
       "eligibility_status": "자격 확인 필요",
@@ -564,8 +283,8 @@
       }
     },
     {
-      "id": "R26BK01904331-000",
-      "number": "R26BK01904331",
+      "id": "R26BK01915726-000",
+      "number": "R26BK01915726",
       "order": "000",
       "category": "건축감리",
       "registration_deadline": null,
@@ -575,206 +294,8 @@
       "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
       "attachments": [
         {
-          "name": "공고문(팔포팔락 플랫폼 건립공사 건축 비상주감리용역).hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904331&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
-        },
-        {
-          "name": "공고문(팔포팔락 플랫폼 건립공사 건축 비상주감리용역).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904331&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
-        },
-        {
-          "name": "과업지시서 팔포팔락 플랫폼 건립공사 건축 비상주 감리용역.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904331&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
-        },
-        {
-          "name": "공내역서(팔포팔락 플랫폼 건립공사 건축 비상주감리용역).xlsx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904331&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
-        }
-      ],
-      "base_amount": null,
-      "floor_rate": 88.0,
-      "raw_qualification": {
-        "industry": "",
-        "participation_region": "",
-        "limited_region": "",
-        "joint_venture": "(없음)공동수급불허",
-        "pq": ""
-      },
-      "title": "팔포팔락 플랫폼 건립공사 건축 비상주 감리용역",
-      "agency": "경상남도 사천시",
-      "notice_at": "2026-12-15 09:36:05",
-      "deadline": "2026-12-21 10:00:00",
-      "budget": "74680000",
-      "budget_type": "배정예산",
-      "region": "정보 미확인",
-      "contract": "수의계약",
-      "method": "전자입찰",
-      "priority": "제외",
-      "reasons": [
-        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
-        "건축감리 관련 공고명",
-        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
-      ],
-      "eligibility": "원문 확인 필요",
-      "performance": "업체 감리실적 필수·배점 여부 미확인",
-      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01904331&bidPbancOrd=000",
-      "document_analysis": {
-        "status": "일부 텍스트 자동 추출",
-        "files": [
-          {
-            "name": "공고문(팔포팔락 플랫폼 건립공사 건축 비상주감리용역).hwpx",
-            "format": "HWPX/DOCX",
-            "status": "본문 추출됨"
-          }
-        ],
-        "evidence": {
-          "region_clause": "(낙찰자는 계약체결일까지) 법인등기부상(개인사업자인 경우에는 사업자 등록증 또는 관련 법령에 따른 허가․인가․면허․등록․신고 등에 관련된 서류에 기재된 사업장의 소재지를 말한다) 본점 소재지가 사천시 인 업체 2) 「건축사법」 제7조에 따른 건축사 면허를 소지 하고, 같은 법 제23조에 의한 건축사사무소(업종코드 :4817)를 개설하여 건축사업무신고를 필한 업체 ※ 「중소기업제품 구매촉진 및 판로지원에 관한 법률 시행령」 제2조의3 및 중소기업제품 공공구매제도 운영요령 제44조 규정에 따라 소기업, 소상공인 우선조달계약 예외가 적용되는 용역입니다. 나. ｢지방계약법｣ 제31조의5 및 같은법 시행령 제93조에 따라 ‘조세포탈 등을 한 자’로서 유죄판",
-          "license_clause": "이를 숙지하지 못한 모든 책임은 입찰참가자에게 있음을 알려드리오니 이점 유의하시기 바랍니다. 2. 견적제출 참가자격 가. 입찰공고일 현재 「지방자치단체를 당사자로 하는 계약에 관한 법률(이하 “지방계약법”이라 함) 시행령」 제13조 및 같은 법률 시행규칙 제14조에 따른 자격을 갖추고, 아래의 자격을 모두 갖춘 자 1) 입찰공고일 전일[신규사업자(법인인 경우 법인등기일, 개인사업자인 경우 사업자 등록일을 기준으로 한다)인 경우 입찰공고일 이후를 포함한다]부터 입찰일까지(낙찰자는 계약체결일까지) 법인등기부상(개인사업자인 경우에는 사업자 등록증 또는 관련 법령에 따른 허가․인가․면허․등록․신고 등에 관련된 서류에 기재된 사업장의 소재지를 말한다) 본점 소재지가 사천시 인 업체 2) 「건축사법」 제7조에 따른 건축사 면허를 소지 하고,",
-          "floor_evidence": "역 1식 발주부서 도시재생과 재생지원팀(☎055-831-3292) 입찰 및 낙찰방법 총액, 전자, 견적제출, 제한최저가낙찰 -낙찰하한율(88%) ※ 본 용역은 손해배상책임보험(공제) 가입대상 용역입니다. ※ 본 사업예산은 부가가치세가 포함된 금액이므로 입찰자가 면세사업자인 경우 입찰금액은 반드시 부가가치세를 포함",
-          "base_evidence": "(단위: 원) 용 역 명 팔포팔락 플랫폼 건립공사 건축 비상주감리용역 기초금액 74,680,000 접 수 개 시 일 시 2026. 12. 17.(수) 10:00 접 수 마 감 일 시 2026. 12. 21.(월) 10:00 추정가격 67,890,909 개 찰 일 시 2026. 12. 21.(월) 11:00 부가가치세"
-        }
-      },
-      "eligibility_status": "참가 불가",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음",
-        "공고문 본점 소재지 서울 외 제한: 사천시",
-        "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
-      ],
-      "eligibility_missing": [
-        "업체 실적 필수조건 및 배점",
-        "감리원 등급/배치기간/경력"
-      ],
-      "price_analysis": {
-        "status": "계산 불가",
-        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
-        "base_amount": null,
-        "floor_rate": null,
-        "adjustment_rate": null
-      },
-      "region_assessment": {
-        "status": "excluded",
-        "evidence": "공고문 본점 소재지 서울 외 제한: 사천시",
-        "verified": true
-      }
-    },
-    {
-      "id": "R26BK01904570-000",
-      "number": "R26BK01904570",
-      "order": "000",
-      "category": "건축감리",
-      "registration_deadline": null,
-      "submission_deadline": null,
-      "competition_type": null,
-      "workload_status": "과업·기간 원문 확인 필요",
-      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
-      "attachments": [
-        {
-          "name": "공고문(사남면 복합청사 건립사업 감리용역(건축)).hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904570&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
-        },
-        {
-          "name": "공고문(사남면 복합청사 건립사업 감리용역(건축)).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904570&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
-        },
-        {
-          "name": "261116 과업지시서(사남면 복합청사 건립사업 건축공사 비상주 감리용역).hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904570&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
-        },
-        {
-          "name": "공내역서(사남면 복합청사 건립사업 건축공사 비상주 감리용역).xlsx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904570&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
-        }
-      ],
-      "base_amount": null,
-      "floor_rate": 88.0,
-      "raw_qualification": {
-        "industry": "",
-        "participation_region": "",
-        "limited_region": "",
-        "joint_venture": "(없음)공동수급불허",
-        "pq": ""
-      },
-      "title": "사남면 복합청사 건립사업 감리용역(건축)",
-      "agency": "경상남도 사천시",
-      "notice_at": "2026-12-15 10:15:27",
-      "deadline": "2026-12-21 10:00:00",
-      "budget": "58140000",
-      "budget_type": "배정예산",
-      "region": "정보 미확인",
-      "contract": "수의계약",
-      "method": "전자입찰",
-      "priority": "제외",
-      "reasons": [
-        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
-        "건축감리 관련 공고명",
-        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
-      ],
-      "eligibility": "원문 확인 필요",
-      "performance": "업체 감리실적 필수·배점 여부 미확인",
-      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01904570&bidPbancOrd=000",
-      "document_analysis": {
-        "status": "일부 텍스트 자동 추출",
-        "files": [
-          {
-            "name": "공고문(사남면 복합청사 건립사업 감리용역(건축)).hwpx",
-            "format": "HWPX/DOCX",
-            "status": "본문 추출됨"
-          }
-        ],
-        "evidence": {
-          "region_clause": "(낙찰자는 계약체결일까지) 법인등기부상(개인사업자인 경우에는 사업자 등록증 또는 관련 법령에 따른 허가․인가․면허․등록․신고 등에 관련된 서류에 기재된 사업장의 소재지를 말한다) 본점 소재지가 사천시 인 업체 2) 「건축사법」 제7조에 따른 건축사 면허를 소지 하고, 같은 법 제23조에 의한 건축사사무소(업종코드 :4817)를 개설하여 건축사업무신고를 필한 업체 ※ 「중소기업제품 구매촉진 및 판로지원에 관한 법률 시행령」 제2조의3 및 중소기업제품 공공구매제도 운영요령 제44조 규정에 따라 소기업, 소상공인 우선조달계약 예외가 적용되는 용역입니다. 나. ｢지방계약법｣ 제31조의5 및 같은법 시행령 제93조에 따라 ‘조세포탈 등을 한 자’로서 유죄판",
-          "license_clause": "이를 숙지하지 못한 모든 책임은 입찰참가자에게 있음을 알려드리오니 이점 유의하시기 바랍니다. 2. 견적제출 참가자격 가. 입찰공고일 현재 「지방자치단체를 당사자로 하는 계약에 관한 법률(이하 “지방계약법”이라 함) 시행령」 제13조 및 같은 법률 시행규칙 제14조에 따른 자격을 갖추고, 아래의 자격을 모두 갖춘 자 1) 입찰공고일 전일[신규사업자(법인인 경우 법인등기일, 개인사업자인 경우 사업자 등록일을 기준으로 한다)인 경우 입찰공고일 이후를 포함한다]부터 입찰일까지(낙찰자는 계약체결일까지) 법인등기부상(개인사업자인 경우에는 사업자 등록증 또는 관련 법령에 따른 허가․인가․면허․등록․신고 등에 관련된 서류에 기재된 사업장의 소재지를 말한다) 본점 소재지가 사천시 인 업체 2) 「건축사법」 제7조에 따른 건축사 면허를 소지 하고,",
-          "floor_evidence": "역 1식 발주부서 도시재생과 공공건축팀(☎055-831-3290) 입찰 및 낙찰방법 총액, 전자, 견적제출, 제한최저가낙찰 -낙찰하한율(88%) ※ 본 용역은 손해배상책임보험(공제) 가입대상 용역입니다. ※ 본 사업예산은 부가가치세가 포함된 금액이므로 입찰자가 면세사업자인 경우 입찰금액은 반드시 부가가치세를 포함",
-          "base_evidence": "사항 (단위: 원) 용 역 명 사남면 복합청사 건립사업 감리용역(건축) 기초금액 58,140,000 접 수 개 시 일 시 2026. 12. 17.(수) 10:00 접 수 마 감 일 시 2026. 12. 21.(월) 10:00 추정가격 52,854,545 개 찰 일 시 2026. 12. 21.(월) 11:00 부가가치세"
-        }
-      },
-      "eligibility_status": "참가 불가",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음",
-        "공고문 본점 소재지 서울 외 제한: 사천시",
-        "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
-      ],
-      "eligibility_missing": [
-        "업체 실적 필수조건 및 배점",
-        "감리원 등급/배치기간/경력"
-      ],
-      "price_analysis": {
-        "status": "계산 불가",
-        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
-        "base_amount": null,
-        "floor_rate": null,
-        "adjustment_rate": null
-      },
-      "region_assessment": {
-        "status": "excluded",
-        "evidence": "공고문 본점 소재지 서울 외 제한: 사천시",
-        "verified": true
-      }
-    },
-    {
-      "id": "R26BK01904964-000",
-      "number": "R26BK01904964",
-      "order": "000",
-      "category": "설계용역",
-      "registration_deadline": null,
-      "submission_deadline": null,
-      "competition_type": null,
-      "workload_status": "과업·기간 원문 확인 필요",
-      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
-      "attachments": [
-        {
-          "name": "옥천 화당 마을만들기(자율개발)사업 건축공사 실시설계 (과업지시서).hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904964&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
-        },
-        {
-          "name": "용역_소액_옥천 화당 마을만들기(자율개발)사업 건축 실시설계 용역_재공고.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904964&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
-        },
-        {
-          "name": "용역_소액_옥천 화당 마을만들기(자율개발)사업 건축 실시설계 용역_재공고.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904964&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+          "name": "2. 감리용역 과업지시서(마장중 체육관 전면보수 및 다목적강당동 화장실개선공사 감리용역).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915726&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
         }
       ],
       "base_amount": null,
@@ -786,39 +307,25 @@
         "joint_venture": "(없음)공동수급불허",
         "pq": ""
       },
-      "title": "옥천 화당 마을만들기(자율개발)사업 건축 실시설계 용역",
-      "agency": "전남광주통합특별시 해남군",
-      "notice_at": "2026-12-15 11:16:20",
-      "deadline": "2026-12-21 10:00:00",
-      "budget": "46000000",
+      "title": "마장중 체육관 전면보수 및 다목적강당동 화장실개선공사 감리용역",
+      "agency": "서울특별시교육청 서울특별시성동광진교육지원청",
+      "notice_at": "2026-12-20 10:30:27",
+      "deadline": "2026-12-21 12:00:00",
+      "budget": "18319000",
       "budget_type": "배정예산",
       "region": "정보 미확인",
       "contract": "수의계약",
-      "method": "전자입찰",
+      "method": "전자시담",
       "priority": "지역 확인 우선",
       "reasons": [
         "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
-        "설계용역 관련 공고명",
+        "건축감리 관련 공고명",
         "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
       ],
       "eligibility": "원문 확인 필요",
-      "performance": "설계실적 보유현황 및 필수·배점 조건 미확인 (감리실적과 별도)",
-      "staffing": "설계 참여인력·협업 분야 자격 확인",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01904964&bidPbancOrd=000",
-      "document_analysis": {
-        "status": "일부 텍스트 자동 추출",
-        "files": [
-          {
-            "name": "옥천 화당 마을만들기(자율개발)사업 건축공사 실시설계 (과업지시서).hwpx",
-            "format": "HWPX/DOCX",
-            "status": "본문 추출됨"
-          }
-        ],
-        "evidence": {
-          "license_clause": "에는 “국가를당사자로하는계약에관한법률” 시행령 제76조에 의거 1개월 이상 2년 미만의 범위내에서 정부사업 입찰참가자격 제한의 불이익을 당할 수 있다. ⑧ 계약상대자는 본 설계 용역을 다른 설계자에게 일괄하여 하도급 할 수 없으며, 계약상대자가 하도급으로 처리할 수 있는 사항은 다음과 같다. ○ 각종 조사, 측량 및 이와 유사한 작업 ○ 토질조사와 이에 부수되는 시험 등의 작업 ⑨ 계약상대자는 위항에서 규정하고 있는 하도급으로 처리할 수 있는 사항에 대하여 하도급을 하고자 할 경우 용역감독원의 승인을 득한 후 시행하여야 한다. ⑩ 계약상대자는 용역의 일부를 하도급한 경우에도 본 설계용역에 관하여 모든 책임을 진다. 그리고 하도급 관련 업무 수행에 있어 하도급거래 공정화에 관한 법률 등 관계 법령에 규정하고 있는 사항을 준수하여야 한다.",
-          "staffing_clause": "에 관한 조사, 계획, 검토 등의 업무 2.1 설계내용 2.1.1 제반법규 검토 2.1.2 건축계획서 2.1.3 건축계획 ○ 배치계획 ○ 평면계획 - 각 실별 SPACE PROGRAM 작성 - 각 실 면적 계획 - 상호 각 실 간의 동선계획 - 각 기능별 유기적 관련성 등을 고려 ○ 입면계획 - 주요 마감재료는 지역에서 생산되는 재료를 우선 적용하며, 환경친화적 재료 사용 ○ 단면계획 - 단면설계는 각종 계기에 대한 필요단면과 각 설비간의 관계 및 유지관리를 위한 공간을 충분히 고려하여 최소한의 높이로 한다. ○ 기계설비 계획서 ○ 전기설비 계획서 - 해당 법규검토, 설계방향 및 전기설비계획서 2.2 기타사항 2.2.1 설계대상이 되는 건축물에 공사비예산을 확정하기 위해 예상공사비 제출 ○ 개략설"
-        }
-      },
+      "performance": "업체 감리실적 필수·배점 여부 미확인",
+      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915726&bidPbancOrd=000",
       "eligibility_status": "자격 확인 필요",
       "eligibility_evidence": [
         "지역제한 정보가 API에 없음"
@@ -827,372 +334,20 @@
         "서울 업체 참가 가능 지역",
         "업체 실적 필수조건 및 배점"
       ],
-      "price_analysis": {
-        "status": "계산 불가",
-        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
-        "base_amount": null,
-        "floor_rate": null,
-        "adjustment_rate": null
-      },
-      "region_assessment": {
-        "status": "unknown",
-        "evidence": "지역제한 정보가 API에 없음",
-        "verified": false
-      }
-    },
-    {
-      "id": "R26BK01898608-000",
-      "number": "R26BK01898608",
-      "order": "000",
-      "category": "건축감리",
-      "registration_deadline": null,
-      "submission_deadline": null,
-      "competition_type": null,
-      "workload_status": "과업·기간 원문 확인 필요",
-      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
-      "attachments": [
-        {
-          "name": "공고문_광명남초 교사2호동 승강기 증축 및 환경개선공사 건축사 감리용역.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01898608&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
-        },
-        {
-          "name": "수행지침서_광명남초 교사2호동 승강기 증축 및 환경개선공사 건축사 감리용역.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01898608&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
-        }
-      ],
-      "base_amount": null,
-      "floor_rate": null,
-      "raw_qualification": {
-        "industry": "",
-        "participation_region": "",
-        "limited_region": "",
-        "joint_venture": "(없음)공동수급불허",
-        "pq": ""
-      },
-      "title": "광명남초 교사2호동 승강기 증축 및 환경개선공사 건축사 감리용역",
-      "agency": "경기도교육청 경기도광명교육지원청",
-      "notice_at": "2026-12-15 15:01:16",
-      "deadline": "2026-12-21 12:00:00",
-      "budget": "26309000",
-      "budget_type": "배정예산",
-      "region": "정보 미확인",
-      "contract": "수의계약",
-      "method": "전자입찰",
-      "priority": "제외",
-      "reasons": [
-        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
-        "건축감리 관련 공고명",
-        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
-      ],
-      "eligibility": "원문 확인 필요",
-      "performance": "업체 감리실적 필수·배점 여부 미확인",
-      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01898608&bidPbancOrd=000",
       "document_analysis": {
         "status": "일부 텍스트 자동 추출",
         "files": [
           {
-            "name": "공고문_광명남초 교사2호동 승강기 증축 및 환경개선공사 건축사 감리용역.pdf",
-            "format": "PDF",
-            "status": "본문 추출됨"
-          }
-        ],
-        "evidence": {
-          "region_clause": "가치세 (B) 26,309,000 23,917,273 2,391,727 2. 견적서 제출 및 계약방식 ◦ 입찰서에 산출내역서를 첨부하지 않는 총액(견적)입찰 대상 용역입니다. ◦ 지역제한(광명시, 부천시) 대상 용역이며, 공동도급이 허용되지 않습니다. ◦ 전자입찰, 전자계약, 전자청구 대상 용역입니다. ◦ 손해배상책임보험(공제) 가입 대상 용역입니다. 3. 견적 제출 참가자격 ◦ 지방자치단체를 당사자로 하는 계약에 관한 법률 시행령 제13조 및 동법 시행규칙 제14조의 규정에 따른 요건을 갖춘 자로서, 아래 기술된 해당 면허 및 조건을 모두 갖춰야 합니다. 가. 「건축사법」제7조 규정에 의한 건축사면허를 소지하고, 동법 제23조 규정에 의한 [",
-          "license_clause": ", 전자계약, 전자청구 대상 용역입니다. ◦ 손해배상책임보험(공제) 가입 대상 용역입니다. 3. 견적 제출 참가자격 ◦ 지방자치단체를 당사자로 하는 계약에 관한 법률 시행령 제13조 및 동법 시행규칙 제14조의 규정에 따른 요건을 갖춘 자로서, 아래 기술된 해당 면허 및 조건을 모두 갖춰야 합니다. 가. 「건축사법」제7조 규정에 의한 건축사면허를 소지하고, 동법 제23조 규정에 의한 [건축사 사무소] 개설 ‧ 등록을 필한 업체 나. 견적서 제출 안내 공고일 전일부터 입찰일(낙찰자는 계약체결일)까지 법인등기부상 본점 소재지(개인사업자인 경우에는 사업자등록증 또는 관련 법령에 따른 허가·인가·면허· 등록·신고 등에 관련된 서류에 기재된 사업장의 소재지)가 광명시, 부천시 내인 업체 ◦ 견적 제출 참가자는 입찰서 제출 마감일까지 상기 입",
-          "base_evidence": "하고 참관할 수 있습니다. ◦ 예정가격은 국가종합전자조달시스템에 의하여 기초금액의 ± 3% 상당금액의 범위 내에서 서로 다른 15개의 복수예비가격을 작성하고 랜덤정렬방식에 의해 배열된 복수예비가격을 입찰참가자가 2개씩 선택하여 가장 많이 선택된 4개의 예비가격을 산술평균한 가격으로 하고, 예정가격 대비 견적가격을 88%",
-          "score_clause": ", 하도급자와 수기로 하도급계약을 체결하는 경우에도 시스템에 등록하겠습니다.(PQ심사 및 적격심사 시 사용계획서 준수) 하도급 대금, 노무비, 장비·자재대금 등을 하도급지킴이를 이용하여 전자적으로 지급하겠습니다.(당사 몫 외의 지급은 “인출 제한” 기능 사용) 수요기관의 하도급 대금, 노무비, 장비·자재대금의 직접 지급 또는 적정 지급 여 부 확인에 적극 응하겠습니다. [ ] 예 [ ] 아니오 [ ] 해당없음 11 안전 및 보건 확보"
-        }
-      },
-      "eligibility_status": "참가 불가",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음",
-        "공고문 서울 외 지역제한: 광명시, 부천시",
-        "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
-      ],
-      "eligibility_missing": [
-        "업체 실적 필수조건 및 배점",
-        "감리원 등급/배치기간/경력"
-      ],
-      "price_analysis": {
-        "status": "계산 불가",
-        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
-        "base_amount": null,
-        "floor_rate": null,
-        "adjustment_rate": null
-      },
-      "region_assessment": {
-        "status": "excluded",
-        "evidence": "공고문 서울 외 지역제한: 광명시, 부천시",
-        "verified": true
-      }
-    },
-    {
-      "id": "R26BK01901065-001",
-      "number": "R26BK01901065",
-      "order": "001",
-      "category": "설계용역",
-      "registration_deadline": null,
-      "submission_deadline": null,
-      "competition_type": null,
-      "workload_status": "과업·기간 원문 확인 필요",
-      "collaboration_status": "추가 분야 자격·분담 확인 필요",
-      "attachments": [
-        {
-          "name": "공고문_장안중 교사동 내진보강설계 및 기술감리용역.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901065&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=05"
-        },
-        {
-          "name": "공고문_장안중 교사동 내진보강설계 및 기술감리용역.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901065&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=05"
-        },
-        {
-          "name": "3. 내진보강설계 및 기술감리 용역비 산출내역서(장안중)(공고용).xlsx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901065&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=05"
-        },
-        {
-          "name": "4. 내진보강설계 및 기술감리 과업지시서(장안중).hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901065&bidPbancOrd=001&fileType=&fileSeq=4&prcmBsneSeCd=05"
-        },
-        {
-          "name": "청렴이행다짐문(분임재무관).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901065&bidPbancOrd=001&fileType=&fileSeq=5&prcmBsneSeCd=05"
-        }
-      ],
-      "base_amount": null,
-      "floor_rate": null,
-      "raw_qualification": {
-        "industry": "",
-        "participation_region": "",
-        "limited_region": "",
-        "joint_venture": "(전자)분담이행",
-        "pq": ""
-      },
-      "title": "장안중 교사동 내진보강설계 및 기술감리용역",
-      "agency": "경기도교육청 경기도성남교육지원청",
-      "notice_at": "2026-12-15 14:22:09",
-      "deadline": "2026-12-21 12:00:00",
-      "budget": "39345000",
-      "budget_type": "배정예산",
-      "region": "정보 미확인",
-      "contract": "수의계약",
-      "method": "전자입찰",
-      "priority": "지역 확인 우선",
-      "reasons": [
-        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
-        "설계용역 관련 공고명",
-        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
-      ],
-      "eligibility": "원문 확인 필요",
-      "performance": "설계실적 보유현황 및 필수·배점 조건 미확인 (감리실적과 별도)",
-      "staffing": "설계 참여인력·협업 분야 자격 확인",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01901065&bidPbancOrd=001",
-      "document_analysis": {
-        "status": "일부 텍스트 자동 추출",
-        "files": [
-          {
-            "name": "공고문_장안중 교사동 내진보강설계 및 기술감리용역.hwpx",
+            "name": "2. 감리용역 과업지시서(마장중 체육관 전면보수 및 다목적강당동 화장실개선공사 감리용역).hwpx",
             "format": "HWPX/DOCX",
             "status": "본문 추출됨"
           }
         ],
         "evidence": {
-          "region_clause": "◦ 지방자치단체를 당사자로 하는 계약에 관한 법률 시행령 제13조에 따른 요건을 갖춘 자로서, 아래의 면허(허가·신고·등록) 등의 자격요건을 갖추고 , 입찰공고일 전일부터 본사(주된 영업소)의 소재지가 경기도 내인 업체 가. 기술사법 제6조에 의한 기술사사무소(구조) 또는 엔지니어링산업진흥법 제21조 및 동법 시행령 제33조 규정에 따라 엔지니어링사업(구조) 을 등록하고 건축구조기술사를 보유 하고, 나. 건축사법 제7조에 따라 건축사 면허를 소지 하고 동법 제23조에 따른 건축사사무소 개설 ·등록 을 한 자 ※ 입찰참가자는 입찰일(낙찰자는 계약체결일)까지 당해 자격을 계속 유지하여야 함 ※ 개찰 후 낙찰자는 위 참가자격의 관련한 서류를 제출하여야",
-          "license_clause": "공공 구매제도 운영요령 제44조에 따라 중소기업자 우선조달계약 제외 용역입니다. 3. 견적(입찰)서 제출 참가자격 ◦ 지방자치단체를 당사자로 하는 계약에 관한 법률 시행령 제13조에 따른 요건을 갖춘 자로서, 아래의 면허(허가·신고·등록) 등의 자격요건을 갖추고 , 입찰공고일 전일부터 본사(주된 영업소)의 소재지가 경기도 내인 업체 가. 기술사법 제6조에 의한 기술사사무소(구조) 또는 엔지니어링산업진흥법 제21조 및 동법 시행령 제33조 규정에 따라 엔지니어링사업(구조) 을 등록하고 건축구조기술사를 보유 하고, 나. 건축사법 제7조에 따라 건축사 면허를 소지 하고 동법 제23조에 따른 건축사사무소 개설 ·등록 을 한 자 ※ 입찰참가자는 입찰일(낙찰자는 계약체결일)까지 당해 자격을 계속 유지하여야 함 ※ 개찰 후 낙찰자는 위 참가자",
-          "base_evidence": "C) ◦ 본 견적(입찰)서는 지방자치단체 입찰 및 계약 집행기준에 의거 기초금액 ±3%내의 복수예비 가격 15개중 추첨된 4개를 산술평균한 예정가격의 88%이상 견적(입찰)서 제출자중 최저가 제출자 를 낙찰자로 선정합니다. ◦ 동일가격 견적서를 제출한 자가 2인 이상인 경우 국가종합전자조달시스템 전자입찰특별 유의서에 의"
+          "license_clause": ": 건축사보 이상(비상주 감리) 6. 감리자의 용어정의 감리자라 함은 우리청과 계약한 당 공사 감리용역의 건축사사무소 대표(건축사면허를 소지한자) 또는 우리청과 계약한 감리용역업체(건축사사무소)에 재직하고 건축사보 이상의 자격을 소지한자를 칭한다. 7. 감리자의 업무 [각 항목별 세부내용은 건축법 제19조 및 건축법시행규칙 제19조의 2에 따른다.] 가. 공사시공자가 설계도서에 따라 적합하게 시공하는지 여부의 확인 나. 공사시공자가 사용하는 건축자재가 관계법령에 의한 기준에 적합한 건축자재인지 여부의 확인 다. 건축물 및 대지가 관계법령에 적합하도록 공사시공자 및 건축주를 지도 라. 시공계획 및 공사관리의 적정여부의 확인 마. 공사현장에서의 안전관리의 지도 바. 공정표의 검토 사. 상세시공도면의 검토ㆍ확인 아. 구조물의 위치와 규격의",
+          "staffing_clause": "A3 반책, 원도, CD2부 A1:각2 A3:각2 부 원도 각 1부(A1,A3) 포함, 현장대리인 및 감리원(책임 및 분야별 상주감리원) 날인 포함 A3 3부는 기본도면만 제출 3.준공내역서 A4 좌철 횡, 최종 및 5차 각2 부 4.시방서 A4 상철, 각2 부 설계변경분 포함 5.구조계산서 A4 상철 각2 부 6.품질시험 및 검사성과표 A4 각2 부 시험성적표 포함 총괄표, 공종별 7.반입 및 사용 자재 검측서 A4 각2 부 1부는 사본, 사용자재 품질, 품명 에 관한 서류 8.관급자재 수불 부 및 정산서 A4 각2 부 송장 별도 첨부 9.인허가 관계철 및 검사필증 A4 각2 부 1부는 사본 10.시설물 인수 인계서 A4 각2 부 시공사, 학교측 날인 감리사, 교육청 입회 날인 11.준공검사조서"
         }
       },
-      "eligibility_status": "자격 확인 필요",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음",
-        "지역제한 대상 지역 미확정 — 원문 직접 확인"
-      ],
-      "eligibility_missing": [
-        "서울 업체 참가 가능 지역",
-        "업체 실적 필수조건 및 배점",
-        "설계 참여인력·협업 분야·과업기간"
-      ],
-      "price_analysis": {
-        "status": "계산 불가",
-        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
-        "base_amount": null,
-        "floor_rate": null,
-        "adjustment_rate": null
-      },
-      "region_assessment": {
-        "status": "unknown",
-        "evidence": "지역제한 정보가 API에 없음",
-        "verified": false
-      }
-    },
-    {
-      "id": "R26BK01904265-000",
-      "number": "R26BK01904265",
-      "order": "000",
-      "category": "건축감리",
-      "registration_deadline": null,
-      "submission_deadline": null,
-      "competition_type": null,
-      "workload_status": "과업·기간 원문 확인 필요",
-      "collaboration_status": "추가 분야 자격·분담 확인 필요",
-      "attachments": [
-        {
-          "name": "청렴실천 선언문 (계약)_공고용.jpg",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904265&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
-        },
-        {
-          "name": "1. 공고문_성남장안초 전기실 샌드위치패널 공사 외 1건(성남여중 본관 샌드위치패널 공사) 건축사 감리 용역.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904265&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
-        },
-        {
-          "name": "1. 공고문_성남장안초 전기실 샌드위치패널 공사 외 1건(성남여중 본관 샌드위치패널 공사) 건축사 감리 용역.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904265&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
-        },
-        {
-          "name": "2. 산출내역서(성남장안초 외1교(성남여중)샌드위치패널 개선공사).xls",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904265&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
-        },
-        {
-          "name": "3. 과업지시서(성남장안초 외1교(성남여중)샌드위치패널 개선공사).hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904265&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=05"
-        }
-      ],
-      "base_amount": null,
-      "floor_rate": null,
-      "raw_qualification": {
-        "industry": "",
-        "participation_region": "",
-        "limited_region": "",
-        "joint_venture": "(없음)공동수급불허",
-        "pq": ""
-      },
-      "title": "성남장안초 전기실 샌드위치패널 공사 외 1건(성남여중 본관 샌드위치패널 공사) 건축사 감리 용역",
-      "agency": "경기도교육청 경기도성남교육지원청",
-      "notice_at": "2026-12-15 15:08:40",
-      "deadline": "2026-12-21 12:00:00",
-      "budget": "1576000",
-      "budget_type": "배정예산",
-      "region": "정보 미확인",
-      "contract": "수의계약",
-      "method": "전자입찰",
-      "priority": "지역 확인 우선",
-      "reasons": [
-        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
-        "건축감리 관련 공고명",
-        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
-      ],
-      "eligibility": "원문 확인 필요",
-      "performance": "업체 감리실적 필수·배점 여부 미확인",
-      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01904265&bidPbancOrd=000",
-      "document_analysis": {
-        "status": "첨부 자동 분석 실패 — 원문 직접 확인 필요",
-        "files": [
-          {
-            "name": "청렴실천 선언문 (계약)_공고용.jpg",
-            "format": "지원하지 않는 첨부 형식",
-            "status": "본문 추출 불가"
-          }
-        ],
-        "evidence": {}
-      },
-      "eligibility_status": "자격 확인 필요",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음"
-      ],
-      "eligibility_missing": [
-        "서울 업체 참가 가능 지역",
-        "건축사사무소/감리자 등록 자격",
-        "업체 실적 필수조건 및 배점",
-        "감리원 등급/배치기간/경력"
-      ],
-      "price_analysis": {
-        "status": "계산 불가",
-        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
-        "base_amount": null,
-        "floor_rate": null,
-        "adjustment_rate": null
-      },
-      "region_assessment": {
-        "status": "unknown",
-        "evidence": "지역제한 정보가 API에 없음",
-        "verified": false
-      }
-    },
-    {
-      "id": "R26BK01903689-000",
-      "number": "R26BK01903689",
-      "order": "000",
-      "category": "설계용역",
-      "registration_deadline": null,
-      "submission_deadline": null,
-      "competition_type": null,
-      "workload_status": "과업·기간 원문 확인 필요",
-      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
-      "attachments": [
-        {
-          "name": "붙임 4. 함양지소 사옥신축 실시설계 과업지시서.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01903689&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
-        },
-        {
-          "name": "40. 공고문(함양지소 사옥 신축공사 세부설계 용역).hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01903689&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
-        },
-        {
-          "name": "40. 공고문(함양지소 사옥 신축공사 세부설계 용역).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01903689&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
-        }
-      ],
-      "base_amount": null,
-      "floor_rate": null,
-      "raw_qualification": {
-        "industry": "",
-        "participation_region": "",
-        "limited_region": "",
-        "joint_venture": "(전자)분담이행",
-        "pq": ""
-      },
-      "title": "함양지소 사옥 신축공사 세부설계 용역",
-      "agency": "한국농어촌공사 경남지역본부 거창.함양지사",
-      "notice_at": "2026-12-15 15:24:42",
-      "deadline": "2026-12-21 14:00:00",
-      "budget": "72058000",
-      "budget_type": "배정예산",
-      "region": "정보 미확인",
-      "contract": "수의계약",
-      "method": "전자입찰",
-      "priority": "지역 확인 우선",
-      "reasons": [
-        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
-        "설계용역 관련 공고명",
-        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
-      ],
-      "eligibility": "원문 확인 필요",
-      "performance": "설계실적 보유현황 및 필수·배점 조건 미확인 (감리실적과 별도)",
-      "staffing": "설계 참여인력·협업 분야 자격 확인",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01903689&bidPbancOrd=000",
-      "document_analysis": {
-        "status": "일부 텍스트 자동 추출",
-        "files": [
-          {
-            "name": "붙임 4. 함양지소 사옥신축 실시설계 과업지시서.hwp",
-            "format": "HWP",
-            "status": "본문 추출됨"
-          }
-        ],
-        "evidence": {
-          "staffing_clause": ") 건축계획설계 가) 재료, 장비선정에 따른 개략 공사비 나) 제반법규검토, 인허가절차 파악 다) 설계구상안 라) 설계개요, 배치계획, 평면계획, 입면계획, 단면계획, 외장재료 비교분석 마) 투시도 바) 도면(배치도, 대지 종ㆍ횡단면도, 평면도, 입면도(2면이상), 단면도(종ㆍ횡단면도)) 사) 심의도서 1-2) 구조계획설계 가) 구조계획개요 나) 기본구조적용 시스템 및 대안, 경제적 타당성 검토 다) 심의도서 2-1) 건축중간설계 가) 일반사항 (1) 공사용 시방서(초안) (2) 설계 적용기준에 따른 개략공사비를 산정, 적용 (3) 공사개요, 건축물규모, 용도별 면적, 주차장규모, 배치계획, 주차계획, 평ㆍ입단면 계획 (4) 관련사항에 따른 법규검토 나) 도면 (1) 도면 목록표, 안내도, 구적도"
-        }
-      },
-      "eligibility_status": "자격 확인 필요",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음"
-      ],
-      "eligibility_missing": [
-        "서울 업체 참가 가능 지역",
-        "건축사사무소 등록 및 협업 분야 자격",
-        "업체 실적 필수조건 및 배점"
-      ],
       "price_analysis": {
         "status": "계산 불가",
         "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
@@ -3144,6 +2299,283 @@
       }
     },
     {
+      "id": "R26BK01904331-000",
+      "number": "R26BK01904331",
+      "order": "000",
+      "category": "건축감리",
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "competition_type": null,
+      "workload_status": "과업·기간 원문 확인 필요",
+      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
+      "attachments": [
+        {
+          "name": "공고문(팔포팔락 플랫폼 건립공사 건축 비상주감리용역).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904331&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+        },
+        {
+          "name": "공고문(팔포팔락 플랫폼 건립공사 건축 비상주감리용역).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904331&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+        },
+        {
+          "name": "과업지시서 팔포팔락 플랫폼 건립공사 건축 비상주 감리용역.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904331&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+        },
+        {
+          "name": "공내역서(팔포팔락 플랫폼 건립공사 건축 비상주감리용역).xlsx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904331&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
+        }
+      ],
+      "base_amount": null,
+      "floor_rate": 88.0,
+      "raw_qualification": {
+        "industry": "",
+        "participation_region": "",
+        "limited_region": "",
+        "joint_venture": "(없음)공동수급불허",
+        "pq": ""
+      },
+      "title": "팔포팔락 플랫폼 건립공사 건축 비상주 감리용역",
+      "agency": "경상남도 사천시",
+      "notice_at": "2026-12-15 09:36:05",
+      "deadline": "2026-12-21 10:00:00",
+      "budget": "74680000",
+      "budget_type": "배정예산",
+      "region": "정보 미확인",
+      "contract": "수의계약",
+      "method": "전자입찰",
+      "priority": "제외",
+      "reasons": [
+        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
+        "건축감리 관련 공고명",
+        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
+      ],
+      "eligibility": "원문 확인 필요",
+      "performance": "업체 감리실적 필수·배점 여부 미확인",
+      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01904331&bidPbancOrd=000",
+      "document_analysis": {
+        "status": "일부 텍스트 자동 추출",
+        "files": [
+          {
+            "name": "공고문(팔포팔락 플랫폼 건립공사 건축 비상주감리용역).hwpx",
+            "format": "HWPX/DOCX",
+            "status": "본문 추출됨"
+          }
+        ],
+        "evidence": {
+          "region_clause": "(낙찰자는 계약체결일까지) 법인등기부상(개인사업자인 경우에는 사업자 등록증 또는 관련 법령에 따른 허가․인가․면허․등록․신고 등에 관련된 서류에 기재된 사업장의 소재지를 말한다) 본점 소재지가 사천시 인 업체 2) 「건축사법」 제7조에 따른 건축사 면허를 소지 하고, 같은 법 제23조에 의한 건축사사무소(업종코드 :4817)를 개설하여 건축사업무신고를 필한 업체 ※ 「중소기업제품 구매촉진 및 판로지원에 관한 법률 시행령」 제2조의3 및 중소기업제품 공공구매제도 운영요령 제44조 규정에 따라 소기업, 소상공인 우선조달계약 예외가 적용되는 용역입니다. 나. ｢지방계약법｣ 제31조의5 및 같은법 시행령 제93조에 따라 ‘조세포탈 등을 한 자’로서 유죄판",
+          "license_clause": "이를 숙지하지 못한 모든 책임은 입찰참가자에게 있음을 알려드리오니 이점 유의하시기 바랍니다. 2. 견적제출 참가자격 가. 입찰공고일 현재 「지방자치단체를 당사자로 하는 계약에 관한 법률(이하 “지방계약법”이라 함) 시행령」 제13조 및 같은 법률 시행규칙 제14조에 따른 자격을 갖추고, 아래의 자격을 모두 갖춘 자 1) 입찰공고일 전일[신규사업자(법인인 경우 법인등기일, 개인사업자인 경우 사업자 등록일을 기준으로 한다)인 경우 입찰공고일 이후를 포함한다]부터 입찰일까지(낙찰자는 계약체결일까지) 법인등기부상(개인사업자인 경우에는 사업자 등록증 또는 관련 법령에 따른 허가․인가․면허․등록․신고 등에 관련된 서류에 기재된 사업장의 소재지를 말한다) 본점 소재지가 사천시 인 업체 2) 「건축사법」 제7조에 따른 건축사 면허를 소지 하고,",
+          "floor_evidence": "역 1식 발주부서 도시재생과 재생지원팀(☎055-831-3292) 입찰 및 낙찰방법 총액, 전자, 견적제출, 제한최저가낙찰 -낙찰하한율(88%) ※ 본 용역은 손해배상책임보험(공제) 가입대상 용역입니다. ※ 본 사업예산은 부가가치세가 포함된 금액이므로 입찰자가 면세사업자인 경우 입찰금액은 반드시 부가가치세를 포함",
+          "base_evidence": "(단위: 원) 용 역 명 팔포팔락 플랫폼 건립공사 건축 비상주감리용역 기초금액 74,680,000 접 수 개 시 일 시 2026. 12. 17.(수) 10:00 접 수 마 감 일 시 2026. 12. 21.(월) 10:00 추정가격 67,890,909 개 찰 일 시 2026. 12. 21.(월) 11:00 부가가치세"
+        }
+      },
+      "eligibility_status": "참가 불가",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음",
+        "공고문 본점 소재지 서울 외 제한: 사천시",
+        "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
+      ],
+      "eligibility_missing": [
+        "업체 실적 필수조건 및 배점",
+        "감리원 등급/배치기간/경력"
+      ],
+      "price_analysis": {
+        "status": "계산 불가",
+        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
+        "base_amount": null,
+        "floor_rate": null,
+        "adjustment_rate": null
+      },
+      "region_assessment": {
+        "status": "excluded",
+        "evidence": "공고문 본점 소재지 서울 외 제한: 사천시",
+        "verified": true
+      }
+    },
+    {
+      "id": "R26BK01904570-000",
+      "number": "R26BK01904570",
+      "order": "000",
+      "category": "건축감리",
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "competition_type": null,
+      "workload_status": "과업·기간 원문 확인 필요",
+      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
+      "attachments": [
+        {
+          "name": "공고문(사남면 복합청사 건립사업 감리용역(건축)).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904570&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+        },
+        {
+          "name": "공고문(사남면 복합청사 건립사업 감리용역(건축)).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904570&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+        },
+        {
+          "name": "261116 과업지시서(사남면 복합청사 건립사업 건축공사 비상주 감리용역).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904570&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+        },
+        {
+          "name": "공내역서(사남면 복합청사 건립사업 건축공사 비상주 감리용역).xlsx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904570&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
+        }
+      ],
+      "base_amount": null,
+      "floor_rate": 88.0,
+      "raw_qualification": {
+        "industry": "",
+        "participation_region": "",
+        "limited_region": "",
+        "joint_venture": "(없음)공동수급불허",
+        "pq": ""
+      },
+      "title": "사남면 복합청사 건립사업 감리용역(건축)",
+      "agency": "경상남도 사천시",
+      "notice_at": "2026-12-15 10:15:27",
+      "deadline": "2026-12-21 10:00:00",
+      "budget": "58140000",
+      "budget_type": "배정예산",
+      "region": "정보 미확인",
+      "contract": "수의계약",
+      "method": "전자입찰",
+      "priority": "제외",
+      "reasons": [
+        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
+        "건축감리 관련 공고명",
+        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
+      ],
+      "eligibility": "원문 확인 필요",
+      "performance": "업체 감리실적 필수·배점 여부 미확인",
+      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01904570&bidPbancOrd=000",
+      "document_analysis": {
+        "status": "일부 텍스트 자동 추출",
+        "files": [
+          {
+            "name": "공고문(사남면 복합청사 건립사업 감리용역(건축)).hwpx",
+            "format": "HWPX/DOCX",
+            "status": "본문 추출됨"
+          }
+        ],
+        "evidence": {
+          "region_clause": "(낙찰자는 계약체결일까지) 법인등기부상(개인사업자인 경우에는 사업자 등록증 또는 관련 법령에 따른 허가․인가․면허․등록․신고 등에 관련된 서류에 기재된 사업장의 소재지를 말한다) 본점 소재지가 사천시 인 업체 2) 「건축사법」 제7조에 따른 건축사 면허를 소지 하고, 같은 법 제23조에 의한 건축사사무소(업종코드 :4817)를 개설하여 건축사업무신고를 필한 업체 ※ 「중소기업제품 구매촉진 및 판로지원에 관한 법률 시행령」 제2조의3 및 중소기업제품 공공구매제도 운영요령 제44조 규정에 따라 소기업, 소상공인 우선조달계약 예외가 적용되는 용역입니다. 나. ｢지방계약법｣ 제31조의5 및 같은법 시행령 제93조에 따라 ‘조세포탈 등을 한 자’로서 유죄판",
+          "license_clause": "이를 숙지하지 못한 모든 책임은 입찰참가자에게 있음을 알려드리오니 이점 유의하시기 바랍니다. 2. 견적제출 참가자격 가. 입찰공고일 현재 「지방자치단체를 당사자로 하는 계약에 관한 법률(이하 “지방계약법”이라 함) 시행령」 제13조 및 같은 법률 시행규칙 제14조에 따른 자격을 갖추고, 아래의 자격을 모두 갖춘 자 1) 입찰공고일 전일[신규사업자(법인인 경우 법인등기일, 개인사업자인 경우 사업자 등록일을 기준으로 한다)인 경우 입찰공고일 이후를 포함한다]부터 입찰일까지(낙찰자는 계약체결일까지) 법인등기부상(개인사업자인 경우에는 사업자 등록증 또는 관련 법령에 따른 허가․인가․면허․등록․신고 등에 관련된 서류에 기재된 사업장의 소재지를 말한다) 본점 소재지가 사천시 인 업체 2) 「건축사법」 제7조에 따른 건축사 면허를 소지 하고,",
+          "floor_evidence": "역 1식 발주부서 도시재생과 공공건축팀(☎055-831-3290) 입찰 및 낙찰방법 총액, 전자, 견적제출, 제한최저가낙찰 -낙찰하한율(88%) ※ 본 용역은 손해배상책임보험(공제) 가입대상 용역입니다. ※ 본 사업예산은 부가가치세가 포함된 금액이므로 입찰자가 면세사업자인 경우 입찰금액은 반드시 부가가치세를 포함",
+          "base_evidence": "사항 (단위: 원) 용 역 명 사남면 복합청사 건립사업 감리용역(건축) 기초금액 58,140,000 접 수 개 시 일 시 2026. 12. 17.(수) 10:00 접 수 마 감 일 시 2026. 12. 21.(월) 10:00 추정가격 52,854,545 개 찰 일 시 2026. 12. 21.(월) 11:00 부가가치세"
+        }
+      },
+      "eligibility_status": "참가 불가",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음",
+        "공고문 본점 소재지 서울 외 제한: 사천시",
+        "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
+      ],
+      "eligibility_missing": [
+        "업체 실적 필수조건 및 배점",
+        "감리원 등급/배치기간/경력"
+      ],
+      "price_analysis": {
+        "status": "계산 불가",
+        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
+        "base_amount": null,
+        "floor_rate": null,
+        "adjustment_rate": null
+      },
+      "region_assessment": {
+        "status": "excluded",
+        "evidence": "공고문 본점 소재지 서울 외 제한: 사천시",
+        "verified": true
+      }
+    },
+    {
+      "id": "R26BK01904964-000",
+      "number": "R26BK01904964",
+      "order": "000",
+      "category": "설계용역",
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "competition_type": null,
+      "workload_status": "과업·기간 원문 확인 필요",
+      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
+      "attachments": [
+        {
+          "name": "옥천 화당 마을만들기(자율개발)사업 건축공사 실시설계 (과업지시서).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904964&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+        },
+        {
+          "name": "용역_소액_옥천 화당 마을만들기(자율개발)사업 건축 실시설계 용역_재공고.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904964&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+        },
+        {
+          "name": "용역_소액_옥천 화당 마을만들기(자율개발)사업 건축 실시설계 용역_재공고.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904964&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+        }
+      ],
+      "base_amount": null,
+      "floor_rate": null,
+      "raw_qualification": {
+        "industry": "",
+        "participation_region": "",
+        "limited_region": "",
+        "joint_venture": "(없음)공동수급불허",
+        "pq": ""
+      },
+      "title": "옥천 화당 마을만들기(자율개발)사업 건축 실시설계 용역",
+      "agency": "전남광주통합특별시 해남군",
+      "notice_at": "2026-12-15 11:16:20",
+      "deadline": "2026-12-21 10:00:00",
+      "budget": "46000000",
+      "budget_type": "배정예산",
+      "region": "정보 미확인",
+      "contract": "수의계약",
+      "method": "전자입찰",
+      "priority": "지역 확인 우선",
+      "reasons": [
+        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
+        "설계용역 관련 공고명",
+        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
+      ],
+      "eligibility": "원문 확인 필요",
+      "performance": "설계실적 보유현황 및 필수·배점 조건 미확인 (감리실적과 별도)",
+      "staffing": "설계 참여인력·협업 분야 자격 확인",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01904964&bidPbancOrd=000",
+      "document_analysis": {
+        "status": "일부 텍스트 자동 추출",
+        "files": [
+          {
+            "name": "옥천 화당 마을만들기(자율개발)사업 건축공사 실시설계 (과업지시서).hwpx",
+            "format": "HWPX/DOCX",
+            "status": "본문 추출됨"
+          }
+        ],
+        "evidence": {
+          "license_clause": "에는 “국가를당사자로하는계약에관한법률” 시행령 제76조에 의거 1개월 이상 2년 미만의 범위내에서 정부사업 입찰참가자격 제한의 불이익을 당할 수 있다. ⑧ 계약상대자는 본 설계 용역을 다른 설계자에게 일괄하여 하도급 할 수 없으며, 계약상대자가 하도급으로 처리할 수 있는 사항은 다음과 같다. ○ 각종 조사, 측량 및 이와 유사한 작업 ○ 토질조사와 이에 부수되는 시험 등의 작업 ⑨ 계약상대자는 위항에서 규정하고 있는 하도급으로 처리할 수 있는 사항에 대하여 하도급을 하고자 할 경우 용역감독원의 승인을 득한 후 시행하여야 한다. ⑩ 계약상대자는 용역의 일부를 하도급한 경우에도 본 설계용역에 관하여 모든 책임을 진다. 그리고 하도급 관련 업무 수행에 있어 하도급거래 공정화에 관한 법률 등 관계 법령에 규정하고 있는 사항을 준수하여야 한다.",
+          "staffing_clause": "에 관한 조사, 계획, 검토 등의 업무 2.1 설계내용 2.1.1 제반법규 검토 2.1.2 건축계획서 2.1.3 건축계획 ○ 배치계획 ○ 평면계획 - 각 실별 SPACE PROGRAM 작성 - 각 실 면적 계획 - 상호 각 실 간의 동선계획 - 각 기능별 유기적 관련성 등을 고려 ○ 입면계획 - 주요 마감재료는 지역에서 생산되는 재료를 우선 적용하며, 환경친화적 재료 사용 ○ 단면계획 - 단면설계는 각종 계기에 대한 필요단면과 각 설비간의 관계 및 유지관리를 위한 공간을 충분히 고려하여 최소한의 높이로 한다. ○ 기계설비 계획서 ○ 전기설비 계획서 - 해당 법규검토, 설계방향 및 전기설비계획서 2.2 기타사항 2.2.1 설계대상이 되는 건축물에 공사비예산을 확정하기 위해 예상공사비 제출 ○ 개략설"
+        }
+      },
+      "eligibility_status": "자격 확인 필요",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음"
+      ],
+      "eligibility_missing": [
+        "서울 업체 참가 가능 지역",
+        "업체 실적 필수조건 및 배점"
+      ],
+      "price_analysis": {
+        "status": "계산 불가",
+        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
+        "base_amount": null,
+        "floor_rate": null,
+        "adjustment_rate": null
+      },
+      "region_assessment": {
+        "status": "unknown",
+        "evidence": "지역제한 정보가 API에 없음",
+        "verified": false
+      }
+    },
+    {
       "id": "R26BK01905555-000",
       "number": "R26BK01905555",
       "order": "000",
@@ -3409,6 +2841,93 @@
         "status": "unknown",
         "evidence": "지역제한 정보가 API에 없음",
         "verified": false
+      }
+    },
+    {
+      "id": "R26BK01898608-000",
+      "number": "R26BK01898608",
+      "order": "000",
+      "category": "건축감리",
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "competition_type": null,
+      "workload_status": "과업·기간 원문 확인 필요",
+      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
+      "attachments": [
+        {
+          "name": "공고문_광명남초 교사2호동 승강기 증축 및 환경개선공사 건축사 감리용역.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01898608&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+        },
+        {
+          "name": "수행지침서_광명남초 교사2호동 승강기 증축 및 환경개선공사 건축사 감리용역.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01898608&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+        }
+      ],
+      "base_amount": null,
+      "floor_rate": null,
+      "raw_qualification": {
+        "industry": "",
+        "participation_region": "",
+        "limited_region": "",
+        "joint_venture": "(없음)공동수급불허",
+        "pq": ""
+      },
+      "title": "광명남초 교사2호동 승강기 증축 및 환경개선공사 건축사 감리용역",
+      "agency": "경기도교육청 경기도광명교육지원청",
+      "notice_at": "2026-12-15 15:01:16",
+      "deadline": "2026-12-21 12:00:00",
+      "budget": "26309000",
+      "budget_type": "배정예산",
+      "region": "정보 미확인",
+      "contract": "수의계약",
+      "method": "전자입찰",
+      "priority": "제외",
+      "reasons": [
+        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
+        "건축감리 관련 공고명",
+        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
+      ],
+      "eligibility": "원문 확인 필요",
+      "performance": "업체 감리실적 필수·배점 여부 미확인",
+      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01898608&bidPbancOrd=000",
+      "document_analysis": {
+        "status": "일부 텍스트 자동 추출",
+        "files": [
+          {
+            "name": "공고문_광명남초 교사2호동 승강기 증축 및 환경개선공사 건축사 감리용역.pdf",
+            "format": "PDF",
+            "status": "본문 추출됨"
+          }
+        ],
+        "evidence": {
+          "region_clause": "가치세 (B) 26,309,000 23,917,273 2,391,727 2. 견적서 제출 및 계약방식 ◦ 입찰서에 산출내역서를 첨부하지 않는 총액(견적)입찰 대상 용역입니다. ◦ 지역제한(광명시, 부천시) 대상 용역이며, 공동도급이 허용되지 않습니다. ◦ 전자입찰, 전자계약, 전자청구 대상 용역입니다. ◦ 손해배상책임보험(공제) 가입 대상 용역입니다. 3. 견적 제출 참가자격 ◦ 지방자치단체를 당사자로 하는 계약에 관한 법률 시행령 제13조 및 동법 시행규칙 제14조의 규정에 따른 요건을 갖춘 자로서, 아래 기술된 해당 면허 및 조건을 모두 갖춰야 합니다. 가. 「건축사법」제7조 규정에 의한 건축사면허를 소지하고, 동법 제23조 규정에 의한 [",
+          "license_clause": ", 전자계약, 전자청구 대상 용역입니다. ◦ 손해배상책임보험(공제) 가입 대상 용역입니다. 3. 견적 제출 참가자격 ◦ 지방자치단체를 당사자로 하는 계약에 관한 법률 시행령 제13조 및 동법 시행규칙 제14조의 규정에 따른 요건을 갖춘 자로서, 아래 기술된 해당 면허 및 조건을 모두 갖춰야 합니다. 가. 「건축사법」제7조 규정에 의한 건축사면허를 소지하고, 동법 제23조 규정에 의한 [건축사 사무소] 개설 ‧ 등록을 필한 업체 나. 견적서 제출 안내 공고일 전일부터 입찰일(낙찰자는 계약체결일)까지 법인등기부상 본점 소재지(개인사업자인 경우에는 사업자등록증 또는 관련 법령에 따른 허가·인가·면허· 등록·신고 등에 관련된 서류에 기재된 사업장의 소재지)가 광명시, 부천시 내인 업체 ◦ 견적 제출 참가자는 입찰서 제출 마감일까지 상기 입",
+          "base_evidence": "하고 참관할 수 있습니다. ◦ 예정가격은 국가종합전자조달시스템에 의하여 기초금액의 ± 3% 상당금액의 범위 내에서 서로 다른 15개의 복수예비가격을 작성하고 랜덤정렬방식에 의해 배열된 복수예비가격을 입찰참가자가 2개씩 선택하여 가장 많이 선택된 4개의 예비가격을 산술평균한 가격으로 하고, 예정가격 대비 견적가격을 88%",
+          "score_clause": ", 하도급자와 수기로 하도급계약을 체결하는 경우에도 시스템에 등록하겠습니다.(PQ심사 및 적격심사 시 사용계획서 준수) 하도급 대금, 노무비, 장비·자재대금 등을 하도급지킴이를 이용하여 전자적으로 지급하겠습니다.(당사 몫 외의 지급은 “인출 제한” 기능 사용) 수요기관의 하도급 대금, 노무비, 장비·자재대금의 직접 지급 또는 적정 지급 여 부 확인에 적극 응하겠습니다. [ ] 예 [ ] 아니오 [ ] 해당없음 11 안전 및 보건 확보"
+        }
+      },
+      "eligibility_status": "참가 불가",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음",
+        "공고문 서울 외 지역제한: 광명시, 부천시",
+        "서울 소재 사무소 지역제한 불일치 (원문 재확인)"
+      ],
+      "eligibility_missing": [
+        "업체 실적 필수조건 및 배점",
+        "감리원 등급/배치기간/경력"
+      ],
+      "price_analysis": {
+        "status": "계산 불가",
+        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
+        "base_amount": null,
+        "floor_rate": null,
+        "adjustment_rate": null
+      },
+      "region_assessment": {
+        "status": "excluded",
+        "evidence": "공고문 서울 외 지역제한: 광명시, 부천시",
+        "verified": true
       }
     },
     {
@@ -4036,6 +3555,285 @@
         "건축사사무소 등록 및 협업 분야 자격",
         "업체 실적 필수조건 및 배점",
         "설계 참여인력·협업 분야·과업기간"
+      ],
+      "price_analysis": {
+        "status": "계산 불가",
+        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
+        "base_amount": null,
+        "floor_rate": null,
+        "adjustment_rate": null
+      },
+      "region_assessment": {
+        "status": "unknown",
+        "evidence": "지역제한 정보가 API에 없음",
+        "verified": false
+      }
+    },
+    {
+      "id": "R26BK01901065-001",
+      "number": "R26BK01901065",
+      "order": "001",
+      "category": "설계용역",
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "competition_type": null,
+      "workload_status": "과업·기간 원문 확인 필요",
+      "collaboration_status": "추가 분야 자격·분담 확인 필요",
+      "attachments": [
+        {
+          "name": "공고문_장안중 교사동 내진보강설계 및 기술감리용역.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901065&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=05"
+        },
+        {
+          "name": "공고문_장안중 교사동 내진보강설계 및 기술감리용역.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901065&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=05"
+        },
+        {
+          "name": "3. 내진보강설계 및 기술감리 용역비 산출내역서(장안중)(공고용).xlsx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901065&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=05"
+        },
+        {
+          "name": "4. 내진보강설계 및 기술감리 과업지시서(장안중).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901065&bidPbancOrd=001&fileType=&fileSeq=4&prcmBsneSeCd=05"
+        },
+        {
+          "name": "청렴이행다짐문(분임재무관).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901065&bidPbancOrd=001&fileType=&fileSeq=5&prcmBsneSeCd=05"
+        }
+      ],
+      "base_amount": null,
+      "floor_rate": null,
+      "raw_qualification": {
+        "industry": "",
+        "participation_region": "",
+        "limited_region": "",
+        "joint_venture": "(전자)분담이행",
+        "pq": ""
+      },
+      "title": "장안중 교사동 내진보강설계 및 기술감리용역",
+      "agency": "경기도교육청 경기도성남교육지원청",
+      "notice_at": "2026-12-15 14:22:09",
+      "deadline": "2026-12-21 12:00:00",
+      "budget": "39345000",
+      "budget_type": "배정예산",
+      "region": "정보 미확인",
+      "contract": "수의계약",
+      "method": "전자입찰",
+      "priority": "지역 확인 우선",
+      "reasons": [
+        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
+        "설계용역 관련 공고명",
+        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
+      ],
+      "eligibility": "원문 확인 필요",
+      "performance": "설계실적 보유현황 및 필수·배점 조건 미확인 (감리실적과 별도)",
+      "staffing": "설계 참여인력·협업 분야 자격 확인",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01901065&bidPbancOrd=001",
+      "document_analysis": {
+        "status": "일부 텍스트 자동 추출",
+        "files": [
+          {
+            "name": "공고문_장안중 교사동 내진보강설계 및 기술감리용역.hwpx",
+            "format": "HWPX/DOCX",
+            "status": "본문 추출됨"
+          }
+        ],
+        "evidence": {
+          "region_clause": "◦ 지방자치단체를 당사자로 하는 계약에 관한 법률 시행령 제13조에 따른 요건을 갖춘 자로서, 아래의 면허(허가·신고·등록) 등의 자격요건을 갖추고 , 입찰공고일 전일부터 본사(주된 영업소)의 소재지가 경기도 내인 업체 가. 기술사법 제6조에 의한 기술사사무소(구조) 또는 엔지니어링산업진흥법 제21조 및 동법 시행령 제33조 규정에 따라 엔지니어링사업(구조) 을 등록하고 건축구조기술사를 보유 하고, 나. 건축사법 제7조에 따라 건축사 면허를 소지 하고 동법 제23조에 따른 건축사사무소 개설 ·등록 을 한 자 ※ 입찰참가자는 입찰일(낙찰자는 계약체결일)까지 당해 자격을 계속 유지하여야 함 ※ 개찰 후 낙찰자는 위 참가자격의 관련한 서류를 제출하여야",
+          "license_clause": "공공 구매제도 운영요령 제44조에 따라 중소기업자 우선조달계약 제외 용역입니다. 3. 견적(입찰)서 제출 참가자격 ◦ 지방자치단체를 당사자로 하는 계약에 관한 법률 시행령 제13조에 따른 요건을 갖춘 자로서, 아래의 면허(허가·신고·등록) 등의 자격요건을 갖추고 , 입찰공고일 전일부터 본사(주된 영업소)의 소재지가 경기도 내인 업체 가. 기술사법 제6조에 의한 기술사사무소(구조) 또는 엔지니어링산업진흥법 제21조 및 동법 시행령 제33조 규정에 따라 엔지니어링사업(구조) 을 등록하고 건축구조기술사를 보유 하고, 나. 건축사법 제7조에 따라 건축사 면허를 소지 하고 동법 제23조에 따른 건축사사무소 개설 ·등록 을 한 자 ※ 입찰참가자는 입찰일(낙찰자는 계약체결일)까지 당해 자격을 계속 유지하여야 함 ※ 개찰 후 낙찰자는 위 참가자",
+          "base_evidence": "C) ◦ 본 견적(입찰)서는 지방자치단체 입찰 및 계약 집행기준에 의거 기초금액 ±3%내의 복수예비 가격 15개중 추첨된 4개를 산술평균한 예정가격의 88%이상 견적(입찰)서 제출자중 최저가 제출자 를 낙찰자로 선정합니다. ◦ 동일가격 견적서를 제출한 자가 2인 이상인 경우 국가종합전자조달시스템 전자입찰특별 유의서에 의"
+        }
+      },
+      "eligibility_status": "자격 확인 필요",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음",
+        "지역제한 대상 지역 미확정 — 원문 직접 확인"
+      ],
+      "eligibility_missing": [
+        "서울 업체 참가 가능 지역",
+        "업체 실적 필수조건 및 배점",
+        "설계 참여인력·협업 분야·과업기간"
+      ],
+      "price_analysis": {
+        "status": "계산 불가",
+        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
+        "base_amount": null,
+        "floor_rate": null,
+        "adjustment_rate": null
+      },
+      "region_assessment": {
+        "status": "unknown",
+        "evidence": "지역제한 정보가 API에 없음",
+        "verified": false
+      }
+    },
+    {
+      "id": "R26BK01904265-000",
+      "number": "R26BK01904265",
+      "order": "000",
+      "category": "건축감리",
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "competition_type": null,
+      "workload_status": "과업·기간 원문 확인 필요",
+      "collaboration_status": "추가 분야 자격·분담 확인 필요",
+      "attachments": [
+        {
+          "name": "청렴실천 선언문 (계약)_공고용.jpg",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904265&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+        },
+        {
+          "name": "1. 공고문_성남장안초 전기실 샌드위치패널 공사 외 1건(성남여중 본관 샌드위치패널 공사) 건축사 감리 용역.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904265&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+        },
+        {
+          "name": "1. 공고문_성남장안초 전기실 샌드위치패널 공사 외 1건(성남여중 본관 샌드위치패널 공사) 건축사 감리 용역.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904265&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+        },
+        {
+          "name": "2. 산출내역서(성남장안초 외1교(성남여중)샌드위치패널 개선공사).xls",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904265&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
+        },
+        {
+          "name": "3. 과업지시서(성남장안초 외1교(성남여중)샌드위치패널 개선공사).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904265&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=05"
+        }
+      ],
+      "base_amount": null,
+      "floor_rate": null,
+      "raw_qualification": {
+        "industry": "",
+        "participation_region": "",
+        "limited_region": "",
+        "joint_venture": "(없음)공동수급불허",
+        "pq": ""
+      },
+      "title": "성남장안초 전기실 샌드위치패널 공사 외 1건(성남여중 본관 샌드위치패널 공사) 건축사 감리 용역",
+      "agency": "경기도교육청 경기도성남교육지원청",
+      "notice_at": "2026-12-15 15:08:40",
+      "deadline": "2026-12-21 12:00:00",
+      "budget": "1576000",
+      "budget_type": "배정예산",
+      "region": "정보 미확인",
+      "contract": "수의계약",
+      "method": "전자입찰",
+      "priority": "지역 확인 우선",
+      "reasons": [
+        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
+        "건축감리 관련 공고명",
+        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
+      ],
+      "eligibility": "원문 확인 필요",
+      "performance": "업체 감리실적 필수·배점 여부 미확인",
+      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01904265&bidPbancOrd=000",
+      "document_analysis": {
+        "status": "첨부 자동 분석 실패 — 원문 직접 확인 필요",
+        "files": [
+          {
+            "name": "청렴실천 선언문 (계약)_공고용.jpg",
+            "format": "지원하지 않는 첨부 형식",
+            "status": "본문 추출 불가"
+          }
+        ],
+        "evidence": {}
+      },
+      "eligibility_status": "자격 확인 필요",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음"
+      ],
+      "eligibility_missing": [
+        "서울 업체 참가 가능 지역",
+        "건축사사무소/감리자 등록 자격",
+        "업체 실적 필수조건 및 배점",
+        "감리원 등급/배치기간/경력"
+      ],
+      "price_analysis": {
+        "status": "계산 불가",
+        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
+        "base_amount": null,
+        "floor_rate": null,
+        "adjustment_rate": null
+      },
+      "region_assessment": {
+        "status": "unknown",
+        "evidence": "지역제한 정보가 API에 없음",
+        "verified": false
+      }
+    },
+    {
+      "id": "R26BK01903689-000",
+      "number": "R26BK01903689",
+      "order": "000",
+      "category": "설계용역",
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "competition_type": null,
+      "workload_status": "과업·기간 원문 확인 필요",
+      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
+      "attachments": [
+        {
+          "name": "붙임 4. 함양지소 사옥신축 실시설계 과업지시서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01903689&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+        },
+        {
+          "name": "40. 공고문(함양지소 사옥 신축공사 세부설계 용역).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01903689&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+        },
+        {
+          "name": "40. 공고문(함양지소 사옥 신축공사 세부설계 용역).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01903689&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+        }
+      ],
+      "base_amount": null,
+      "floor_rate": null,
+      "raw_qualification": {
+        "industry": "",
+        "participation_region": "",
+        "limited_region": "",
+        "joint_venture": "(전자)분담이행",
+        "pq": ""
+      },
+      "title": "함양지소 사옥 신축공사 세부설계 용역",
+      "agency": "한국농어촌공사 경남지역본부 거창.함양지사",
+      "notice_at": "2026-12-15 15:24:42",
+      "deadline": "2026-12-21 14:00:00",
+      "budget": "72058000",
+      "budget_type": "배정예산",
+      "region": "정보 미확인",
+      "contract": "수의계약",
+      "method": "전자입찰",
+      "priority": "지역 확인 우선",
+      "reasons": [
+        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
+        "설계용역 관련 공고명",
+        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
+      ],
+      "eligibility": "원문 확인 필요",
+      "performance": "설계실적 보유현황 및 필수·배점 조건 미확인 (감리실적과 별도)",
+      "staffing": "설계 참여인력·협업 분야 자격 확인",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01903689&bidPbancOrd=000",
+      "document_analysis": {
+        "status": "일부 텍스트 자동 추출",
+        "files": [
+          {
+            "name": "붙임 4. 함양지소 사옥신축 실시설계 과업지시서.hwp",
+            "format": "HWP",
+            "status": "본문 추출됨"
+          }
+        ],
+        "evidence": {
+          "staffing_clause": ") 건축계획설계 가) 재료, 장비선정에 따른 개략 공사비 나) 제반법규검토, 인허가절차 파악 다) 설계구상안 라) 설계개요, 배치계획, 평면계획, 입면계획, 단면계획, 외장재료 비교분석 마) 투시도 바) 도면(배치도, 대지 종ㆍ횡단면도, 평면도, 입면도(2면이상), 단면도(종ㆍ횡단면도)) 사) 심의도서 1-2) 구조계획설계 가) 구조계획개요 나) 기본구조적용 시스템 및 대안, 경제적 타당성 검토 다) 심의도서 2-1) 건축중간설계 가) 일반사항 (1) 공사용 시방서(초안) (2) 설계 적용기준에 따른 개략공사비를 산정, 적용 (3) 공사개요, 건축물규모, 용도별 면적, 주차장규모, 배치계획, 주차계획, 평ㆍ입단면 계획 (4) 관련사항에 따른 법규검토 나) 도면 (1) 도면 목록표, 안내도, 구적도"
+        }
+      },
+      "eligibility_status": "자격 확인 필요",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음"
+      ],
+      "eligibility_missing": [
+        "서울 업체 참가 가능 지역",
+        "건축사사무소 등록 및 협업 분야 자격",
+        "업체 실적 필수조건 및 배점"
       ],
       "price_analysis": {
         "status": "계산 불가",
