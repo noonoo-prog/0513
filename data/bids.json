@@ -7,11 +7,11 @@
     "해체감리",
     "석면감리"
   ],
-  "updated_at": "2027-01-01T20:39:09+09:00",
+  "updated_at": "2027-01-02T19:41:58+09:00",
   "status": "ready",
   "source": "조달청 나라장터 입찰공고정보서비스",
-  "query_window": "2026-12-27 ~ 2027-01-01",
-  "total_matches": 72,
+  "query_window": "2026-12-28 ~ 2027-01-02",
+  "total_matches": 71,
   "items": [
     {
       "id": "R26BK01924972-000",
@@ -188,101 +188,6 @@
       ],
       "eligibility_missing": [
         "서울 업체 참가 가능 지역",
-        "설계 참여인력·협업 분야·과업기간"
-      ],
-      "price_analysis": {
-        "status": "계산 불가",
-        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
-        "base_amount": null,
-        "floor_rate": null,
-        "adjustment_rate": null
-      },
-      "region_assessment": {
-        "status": "unknown",
-        "evidence": "지역제한 정보가 API에 없음",
-        "verified": false
-      }
-    },
-    {
-      "id": "R26BK01925262-000",
-      "number": "R26BK01925262",
-      "order": "000",
-      "category": "설계공모",
-      "registration_deadline": null,
-      "submission_deadline": null,
-      "competition_type": "제안공모",
-      "workload_status": "제출물·설계비·면적·기간 원문 확인 필요",
-      "collaboration_status": "단독 수행 가능 여부 원문 확인 필요",
-      "attachments": [
-        {
-          "name": "[공고문] 태안고려문화관_제안공모_최종.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925262&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
-        },
-        {
-          "name": "[공고문] 태안고려문화관_제안공모_최종.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925262&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
-        },
-        {
-          "name": "(게시) 1. 태안고려문화관_제안공모_지침서_서식포함_공고용_최종.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925262&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
-        },
-        {
-          "name": "(게시) 2. 태안고려문화관_과업내용서_건축.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925262&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
-        },
-        {
-          "name": "(게시) 3. 태안고려문화관_과업내용서_전시.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925262&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=05"
-        }
-      ],
-      "base_amount": null,
-      "floor_rate": null,
-      "raw_qualification": {
-        "industry": "",
-        "participation_region": "",
-        "limited_region": "",
-        "joint_venture": "(수기)분담이행",
-        "pq": ""
-      },
-      "title": "「사신들의 바다순례길 조성사업」태안고려문화관 건축설계 및 전시설계(제작)용역(제안공모)",
-      "agency": "충청남도 태안군",
-      "notice_at": "2026-12-27 22:06:47",
-      "deadline": "",
-      "budget": "1500547000",
-      "budget_type": "배정예산",
-      "region": "정보 미확인",
-      "contract": "수의계약",
-      "method": "직찰",
-      "priority": "지역 확인 우선",
-      "reasons": [
-        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
-        "설계공모 관련 공고명",
-        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
-      ],
-      "eligibility": "원문 확인 필요",
-      "performance": "설계실적 보유현황 및 필수·배점 조건 미확인 (감리실적과 별도)",
-      "staffing": "설계 참여인력·협업 분야 자격 확인",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925262&bidPbancOrd=000",
-      "document_analysis": {
-        "status": "일부 텍스트 자동 추출",
-        "files": [
-          {
-            "name": "[공고문] 태안고려문화관_제안공모_최종.hwpx",
-            "format": "HWPX/DOCX",
-            "status": "본문 추출됨"
-          }
-        ],
-        "evidence": {
-          "license_clause": "행 및 2028년 준공을 목표로 설계(240일), 인허가 및 공사기간 등을 고려하여 공고기간 단축). 5. 참가자격 가. 건축설계 분야 1) 공고일 현재 건축사법 제7조에 의한 건축사 면허를 소지하고, 같은 법 제23조 에 의거 국토교통부 장관에게 건축사사무소의 개설 신고를 필한 업체로서 관계 법령에 결격 사유가 없는 자 이어야 한다. ※ 단, 외국건축사 자격을 취득한 자는 건축사법 시행령 제21조의2 규정에 따라 국내 건축사사무소를 개설한 자와 공동으로 수행하여야 하며, 이 경우 대표사는 국내 건축사로 한다.(모든 법적 권리와 의무 사항은 대표자에게 귀속된다.) 2) 공동응모(분담이행방식)는 ‘다. 응모 구성’과 ‘라. 공동도급 사항’에 해당하는 자격조건을 갖추어야 한다. ※ 대표자에게 본 설계공모와 관련하여 수반되는 모든 법적"
-        }
-      },
-      "eligibility_status": "자격 확인 필요",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음"
-      ],
-      "eligibility_missing": [
-        "서울 업체 참가 가능 지역",
-        "업체 실적 필수조건 및 배점",
         "설계 참여인력·협업 분야·과업기간"
       ],
       "price_analysis": {
@@ -637,97 +542,6 @@
         "건축사사무소 등록 및 협업 분야 자격",
         "업체 실적 필수조건 및 배점",
         "설계 참여인력·협업 분야·과업기간"
-      ],
-      "price_analysis": {
-        "status": "계산 불가",
-        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
-        "base_amount": null,
-        "floor_rate": null,
-        "adjustment_rate": null
-      },
-      "region_assessment": {
-        "status": "unknown",
-        "evidence": "지역제한 정보가 API에 없음",
-        "verified": false
-      }
-    },
-    {
-      "id": "R26BK01926332-000",
-      "number": "R26BK01926332",
-      "order": "000",
-      "category": "건축감리",
-      "registration_deadline": null,
-      "submission_deadline": null,
-      "competition_type": null,
-      "workload_status": "과업·기간 원문 확인 필요",
-      "collaboration_status": "추가 분야 자격·분담 확인 필요",
-      "attachments": [
-        {
-          "name": "공고서(검바위초 교사동 내진보강공사 건축사 감리용역).hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926332&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
-        },
-        {
-          "name": "공고서(검바위초 교사동 내진보강공사 건축사 감리용역).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926332&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
-        },
-        {
-          "name": "수행지침서(검바위초 교사동 내진보강공사)_건축사감리.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926332&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
-        }
-      ],
-      "base_amount": null,
-      "floor_rate": null,
-      "raw_qualification": {
-        "industry": "",
-        "participation_region": "",
-        "limited_region": "",
-        "joint_venture": "(없음)공동수급불허",
-        "pq": ""
-      },
-      "title": "검바위초 교사동 내진보강공사 건축사 감리용역",
-      "agency": "경기도교육청 경기도시흥교육지원청",
-      "notice_at": "2026-12-28 14:41:38",
-      "deadline": "2027-01-05 10:00:00",
-      "budget": "5096000",
-      "budget_type": "배정예산",
-      "region": "정보 미확인",
-      "contract": "수의계약",
-      "method": "전자입찰",
-      "priority": "지역 확인 우선",
-      "reasons": [
-        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
-        "건축감리 관련 공고명",
-        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
-      ],
-      "eligibility": "원문 확인 필요",
-      "performance": "업체 감리실적 필수·배점 여부 미확인",
-      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926332&bidPbancOrd=000",
-      "document_analysis": {
-        "status": "일부 텍스트 자동 추출",
-        "files": [
-          {
-            "name": "공고서(검바위초 교사동 내진보강공사 건축사 감리용역).hwp",
-            "format": "HWP",
-            "status": "본문 추출됨"
-          }
-        ],
-        "evidence": {
-          "region_clause": "계약 시에는 부가가치세를 제외하는 금액으로 계약을 체결합니다. 2. 견적(입찰)서 및 계약방식 가. 국가종합전자조달시스템의 전자입찰 ․ 전자계약 ․ 전자청구 대상용역입니다. 나. 지역제한[경기도 시흥시] 대상용역입니다. 다. 입찰서에 산출내역서를 첨부하지 않는 총액견적(입찰)입니다. 라. 본 용역은 경기도시흥교육지원청 청렴계약 시행대상 용역입니다. 마. 업체의 전자입찰에 의한 투찰을 견적(입찰)서 제출로 간주합니다. 바. 손해배상책임보험 가입 대상용역입니다. 사. 본 용역은 효율적 용역 관리를 위하여 공동도급을 허용하지 않습니다. 3. 현장설명 가. 「지방자치단체를 당사자로 하는 계약에 관한 법률 시행령」 제15조 제4항 규정에 의거 현장설명은",
-          "license_clause": "교육시설과 시설1팀 (031-488-2435) 용역 수행지침서 : 붙임 과업지시서 참조 4. 견적(입찰) 참가자격 가. 「지방자치단체를 당사자로 하는 계약에 관한 법률 시행령」 제13조 규정에 따른 요건을 갖춘 자(업체)로서 건축사법 제7조 규정에 의한 건축사 면허를 소지하고, 동법 제23조 규정에 의한 건축사사무소 개설등록을 필한 자로서, 나. 입찰공고일 전일[신규사업자(법인인 경우 법인등기일, 개인사업자인 경우 사업자등록일을 기준으로 한다)인 경우 입찰공고일 이후를 포함한다]부터 입찰일(다만 낙찰자는 계약체결일)까지 법인등기부상 본점 소재지(개인사업자인 경우에는 사업자등록증 또는 관련 법령에 따른 허가·인가·면허·등록·신고 등에 관련된 서류에 기재된 사업장의 소재지)를 경기도 시흥시에 소재한 업체이어야 하며, 그러하지 않을 경",
-          "base_evidence": "일시 및 장소 : 상기 “1항” 참조 나. 본 견적(입찰)서 제출 건은 기초금액 ±3%내의 복수예비가격 15개 중 추첨된 4개를 산술평균한 예정가격의 90%이상 견적서를 제출한 자 중에서 최저가 제출자로 합니다. 다. 전자입찰 개찰 결과 본 공고와 상이한 내용으로 개찰이 진행된 경우 개찰결과를 무효로 하고 재공고 입찰을",
-          "score_clause": ", 하도급자와 수기로 하도급계약을 체결하는 경우에도 시스템에 등록하겠습니다.(PQ심사 및 적격심사 시 사용계획서 준수) 하도급 대금, 노무비, 장비·자재대금 등을 하도급지킴이를 이용하여 전자적으로 지급하겠습니다.(당사 몫 외의 지급은 “인출 제한” 기능 사용) 수요기관의 하도급 대금, 노무비, 장비·자재대금의 직접 지급 또는 적정 지급 여부 확인에 적극 응하겠습니다. [ ] 예 [ ] 아니오 [ ] 해당없음 11 안전 및 보건 확보"
-        }
-      },
-      "eligibility_status": "자격 확인 필요",
-      "eligibility_evidence": [
-        "지역제한 정보가 API에 없음",
-        "지역제한 대상 지역 미확정 — 원문 직접 확인"
-      ],
-      "eligibility_missing": [
-        "서울 업체 참가 가능 지역",
-        "업체 실적 필수조건 및 배점",
-        "감리원 등급/배치기간/경력"
       ],
       "price_analysis": {
         "status": "계산 불가",
@@ -2230,6 +2044,97 @@
         "range_99_amount": 1596363133,
         "range_101_amount": 1628612893,
         "reason": "기초금액·하한율 원문 확인 필요. 사정률 100% 가정값이며 투찰추천가가 아닙니다."
+      },
+      "region_assessment": {
+        "status": "unknown",
+        "evidence": "지역제한 정보가 API에 없음",
+        "verified": false
+      }
+    },
+    {
+      "id": "R26BK01926332-000",
+      "number": "R26BK01926332",
+      "order": "000",
+      "category": "건축감리",
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "competition_type": null,
+      "workload_status": "과업·기간 원문 확인 필요",
+      "collaboration_status": "추가 분야 자격·분담 확인 필요",
+      "attachments": [
+        {
+          "name": "공고서(검바위초 교사동 내진보강공사 건축사 감리용역).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926332&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+        },
+        {
+          "name": "공고서(검바위초 교사동 내진보강공사 건축사 감리용역).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926332&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+        },
+        {
+          "name": "수행지침서(검바위초 교사동 내진보강공사)_건축사감리.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926332&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+        }
+      ],
+      "base_amount": null,
+      "floor_rate": null,
+      "raw_qualification": {
+        "industry": "",
+        "participation_region": "",
+        "limited_region": "",
+        "joint_venture": "(없음)공동수급불허",
+        "pq": ""
+      },
+      "title": "검바위초 교사동 내진보강공사 건축사 감리용역",
+      "agency": "경기도교육청 경기도시흥교육지원청",
+      "notice_at": "2026-12-28 14:41:38",
+      "deadline": "2027-01-05 10:00:00",
+      "budget": "5096000",
+      "budget_type": "배정예산",
+      "region": "정보 미확인",
+      "contract": "수의계약",
+      "method": "전자입찰",
+      "priority": "지역 확인 우선",
+      "reasons": [
+        "수의·소액계약 표기 — 실적 평가 여부 원문 확인",
+        "건축감리 관련 공고명",
+        "지역제한 정보 미기재 — 서울 업체 참여 가능 여부 확인"
+      ],
+      "eligibility": "원문 확인 필요",
+      "performance": "업체 감리실적 필수·배점 여부 미확인",
+      "staffing": "건축사·상주감리원 자격/기간 원문 확인",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926332&bidPbancOrd=000",
+      "document_analysis": {
+        "status": "일부 텍스트 자동 추출",
+        "files": [
+          {
+            "name": "공고서(검바위초 교사동 내진보강공사 건축사 감리용역).hwp",
+            "format": "HWP",
+            "status": "본문 추출됨"
+          }
+        ],
+        "evidence": {
+          "region_clause": "계약 시에는 부가가치세를 제외하는 금액으로 계약을 체결합니다. 2. 견적(입찰)서 및 계약방식 가. 국가종합전자조달시스템의 전자입찰 ․ 전자계약 ․ 전자청구 대상용역입니다. 나. 지역제한[경기도 시흥시] 대상용역입니다. 다. 입찰서에 산출내역서를 첨부하지 않는 총액견적(입찰)입니다. 라. 본 용역은 경기도시흥교육지원청 청렴계약 시행대상 용역입니다. 마. 업체의 전자입찰에 의한 투찰을 견적(입찰)서 제출로 간주합니다. 바. 손해배상책임보험 가입 대상용역입니다. 사. 본 용역은 효율적 용역 관리를 위하여 공동도급을 허용하지 않습니다. 3. 현장설명 가. 「지방자치단체를 당사자로 하는 계약에 관한 법률 시행령」 제15조 제4항 규정에 의거 현장설명은",
+          "license_clause": "교육시설과 시설1팀 (031-488-2435) 용역 수행지침서 : 붙임 과업지시서 참조 4. 견적(입찰) 참가자격 가. 「지방자치단체를 당사자로 하는 계약에 관한 법률 시행령」 제13조 규정에 따른 요건을 갖춘 자(업체)로서 건축사법 제7조 규정에 의한 건축사 면허를 소지하고, 동법 제23조 규정에 의한 건축사사무소 개설등록을 필한 자로서, 나. 입찰공고일 전일[신규사업자(법인인 경우 법인등기일, 개인사업자인 경우 사업자등록일을 기준으로 한다)인 경우 입찰공고일 이후를 포함한다]부터 입찰일(다만 낙찰자는 계약체결일)까지 법인등기부상 본점 소재지(개인사업자인 경우에는 사업자등록증 또는 관련 법령에 따른 허가·인가·면허·등록·신고 등에 관련된 서류에 기재된 사업장의 소재지)를 경기도 시흥시에 소재한 업체이어야 하며, 그러하지 않을 경",
+          "base_evidence": "일시 및 장소 : 상기 “1항” 참조 나. 본 견적(입찰)서 제출 건은 기초금액 ±3%내의 복수예비가격 15개 중 추첨된 4개를 산술평균한 예정가격의 90%이상 견적서를 제출한 자 중에서 최저가 제출자로 합니다. 다. 전자입찰 개찰 결과 본 공고와 상이한 내용으로 개찰이 진행된 경우 개찰결과를 무효로 하고 재공고 입찰을",
+          "score_clause": ", 하도급자와 수기로 하도급계약을 체결하는 경우에도 시스템에 등록하겠습니다.(PQ심사 및 적격심사 시 사용계획서 준수) 하도급 대금, 노무비, 장비·자재대금 등을 하도급지킴이를 이용하여 전자적으로 지급하겠습니다.(당사 몫 외의 지급은 “인출 제한” 기능 사용) 수요기관의 하도급 대금, 노무비, 장비·자재대금의 직접 지급 또는 적정 지급 여부 확인에 적극 응하겠습니다. [ ] 예 [ ] 아니오 [ ] 해당없음 11 안전 및 보건 확보"
+        }
+      },
+      "eligibility_status": "자격 확인 필요",
+      "eligibility_evidence": [
+        "지역제한 정보가 API에 없음",
+        "지역제한 대상 지역 미확정 — 원문 직접 확인"
+      ],
+      "eligibility_missing": [
+        "서울 업체 참가 가능 지역",
+        "업체 실적 필수조건 및 배점",
+        "감리원 등급/배치기간/경력"
+      ],
+      "price_analysis": {
+        "status": "계산 불가",
+        "reason": "공고 기초금액·낙찰하한율·참가자격 확인 필요",
+        "base_amount": null,
+        "floor_rate": null,
+        "adjustment_rate": null
       },
       "region_assessment": {
         "status": "unknown",
